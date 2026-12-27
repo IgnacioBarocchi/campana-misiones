@@ -1,0 +1,3828 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T03:44:31-03:00",
+  "updatedAtLabel": "27/12/2026 03:44 (UTC-3)",
+  "campaign": {
+    "title": "Demons Must Die — Campaña de 12 Misiones",
+    "subtitle": "Atlas vivo de locaciones, assets, fichas de diseño y lógica Observer",
+    "year": 1213,
+    "linearWorkspace": "arpgboliviano",
+    "repo": "IgnacioBarocchi/demons-must-die",
+    "totalManifestAssets": 301,
+    "totalMissionSvgs": 25,
+    "totalWorldMapSvgs": 8
+  },
+  "worldMap": {
+    "mainSvg": {
+      "id": "mapa-del-juego",
+      "label": "Mapa General del Mundo Abierto",
+      "description": "Plano completo 1400 × 820 m con las 15 regiones y el recorrido de las 12 misiones.",
+      "path": "./svgs/mapa/mapa-del-juego.svg",
+      "sizeKb": 86.8
+    },
+    "fragments": [
+      {
+        "id": "fragmento-01-norte-capitulos-4-5",
+        "label": "Fragmento 01 · Norte (Capítulos 4–5)",
+        "description": "Sector norte: Lazareto, Osario y accesos superiores.",
+        "path": "./svgs/mapa/fragmento-01-norte-capitulos-4-5.svg",
+        "sizeKb": 87.5
+      },
+      {
+        "id": "fragmento-02-zona-maderera",
+        "label": "Fragmento 02 · Zona Maderera",
+        "description": "Bosque de tala, corral del Despeñadero y Valle de Maderópolis.",
+        "path": "./svgs/mapa/fragmento-02-zona-maderera.svg",
+        "sizeKb": 87.6
+      },
+      {
+        "id": "fragmento-03-torre-maldita-y-cementerio",
+        "label": "Fragmento 03 · Torre Maldita y Cementerio",
+        "description": "Camino de cruces, Torre Maldita y cementerio viejo.",
+        "path": "./svgs/mapa/fragmento-03-torre-maldita-y-cementerio.svg",
+        "sizeKb": 87.5
+      },
+      {
+        "id": "fragmento-04-fuerte-inicial-y-entorno",
+        "label": "Fragmento 04 · Fuerte Inicial y Entorno",
+        "description": "Fuerte de alistamiento, muelle, puente levadizo y cercanías.",
+        "path": "./svgs/mapa/fragmento-04-fuerte-inicial-y-entorno.svg",
+        "sizeKb": 87.6
+      },
+      {
+        "id": "fragmento-05-este-hacia-iglesia-decapitada",
+        "label": "Fragmento 05 · Este hacia la Iglesia Decapitada",
+        "description": "Cuesta del Calvario, Viaducto de Piedra y Cumbre.",
+        "path": "./svgs/mapa/fragmento-05-este-hacia-iglesia-decapitada.svg",
+        "sizeKb": 87.6
+      },
+      {
+        "id": "fragmento-06-bosque-de-recoleccion",
+        "label": "Fragmento 06 · Bosque de Recolección",
+        "description": "Claro de cuerpos, empalados y camino hacia el río.",
+        "path": "./svgs/mapa/fragmento-06-bosque-de-recoleccion.svg",
+        "sizeKb": 87.5
+      },
+      {
+        "id": "fragmento-07-leyenda",
+        "label": "Fragmento 07 · Leyenda del Mapa",
+        "description": "Referencias, convenciones topográficas y símbolos del plano.",
+        "path": "./svgs/mapa/fragmento-07-leyenda.svg",
+        "sizeKb": 87.5
+      }
+    ],
+    "journey": {
+      "chapters": [
+        {
+          "id": "01",
+          "opens": [
+            "old-bridge"
+          ],
+          "lands": [
+            "first-fort"
+          ]
+        },
+        {
+          "id": "02",
+          "opens": [
+            "first-river-crossing"
+          ],
+          "lands": [
+            "gathering-forest"
+          ]
+        },
+        {
+          "id": "03",
+          "opens": [
+            "fort-west-gate"
+          ],
+          "lands": [
+            "cursed-tower"
+          ]
+        },
+        {
+          "id": "04",
+          "opens": [
+            "tower-ravine"
+          ],
+          "lands": [
+            "logging-forest"
+          ]
+        },
+        {
+          "id": "05",
+          "opens": [
+            "logging-gap"
+          ],
+          "lands": [
+            "mill-bank"
+          ]
+        },
+        {
+          "id": "06",
+          "opens": [
+            "ford"
+          ],
+          "lands": [
+            "timber-valley"
+          ]
+        },
+        {
+          "id": "07",
+          "opens": [
+            "valley-north-gap",
+            "fort-shortcut"
+          ],
+          "lands": [
+            "valdelodo"
+          ]
+        },
+        {
+          "id": "08",
+          "opens": [
+            "mud-road"
+          ],
+          "lands": [
+            "ossuary"
+          ]
+        },
+        {
+          "id": "09",
+          "opens": [
+            "ossuary-gap"
+          ],
+          "lands": [
+            "north"
+          ]
+        },
+        {
+          "id": "10",
+          "opens": [
+            "fort-east-gate",
+            "north-shortcut"
+          ],
+          "lands": [
+            "east-bank",
+            "far-bank"
+          ]
+        },
+        {
+          "id": "11",
+          "opens": [
+            "slope-gorge"
+          ],
+          "lands": [
+            "slope"
+          ]
+        },
+        {
+          "id": "12",
+          "opens": [
+            "viaduct"
+          ],
+          "lands": [
+            "summit"
+          ]
+        }
+      ],
+      "clearings": [
+        {
+          "at": [
+            -100,
+            180
+          ],
+          "radius": 26
+        },
+        {
+          "at": [
+            -300,
+            325
+          ],
+          "radius": 28
+        },
+        {
+          "at": [
+            -470,
+            200
+          ],
+          "radius": 25
+        },
+        {
+          "at": [
+            -410,
+            -170
+          ],
+          "radius": 34
+        },
+        {
+          "at": [
+            -290,
+            -10
+          ],
+          "radius": 24
+        },
+        {
+          "at": [
+            -10,
+            -60
+          ],
+          "radius": 30
+        },
+        {
+          "at": [
+            170,
+            -100
+          ],
+          "radius": 22
+        },
+        {
+          "at": [
+            -120,
+            -260
+          ],
+          "radius": 24
+        },
+        {
+          "at": [
+            115,
+            -325
+          ],
+          "radius": 20
+        },
+        {
+          "at": [
+            300,
+            -190
+          ],
+          "radius": 24
+        },
+        {
+          "at": [
+            380,
+            -60
+          ],
+          "radius": 24
+        },
+        {
+          "at": [
+            160,
+            110
+          ],
+          "radius": 24
+        },
+        {
+          "at": [
+            300,
+            180
+          ],
+          "radius": 20
+        },
+        {
+          "at": [
+            470,
+            230
+          ],
+          "radius": 30
+        },
+        {
+          "at": [
+            510,
+            70
+          ],
+          "radius": 20
+        },
+        {
+          "at": [
+            600,
+            -185
+          ],
+          "radius": 28
+        }
+      ]
+    }
+  },
+  "missions": [
+    {
+      "index": 1,
+      "number": "01",
+      "title": "Siete Pesos con Cincuenta",
+      "subtitle": "El Camino al Campamento",
+      "chapter": 1,
+      "chapterLabel": "Capítulo 1",
+      "act": "Acto I — La carne y el contrato",
+      "biblicalRef": "contrato picaresco / Lazarillo negro",
+      "classification": "Campo abierto",
+      "classificationTags": [
+        "Campo abierto"
+      ],
+      "classificationNote": "Se juega íntegramente en el mapa de mundo abierto.",
+      "region": "first-fort",
+      "regions": [
+        "first-fort"
+      ],
+      "opens": [
+        "old-bridge"
+      ],
+      "linearProjectId": "P-ARP-77",
+      "linearProjectName": "Quest 01 · Siete Pesos con Cincuenta",
+      "stillUrl": "https://res.cloudinary.com/igniukas/image/upload/v1798319972/public-assets/references/campana-quests/mision-01.jpg",
+      "description": "En el salón de alistamiento en ruinas acabás de firmar un contrato absurdo: te prestan una espada mellada, un escudo rajado y te prometen 7,50 pesos al terminar la campaña (con una cláusula al pie donde \"renunciás voluntariamente al pago por amor a la Corona y a Dios\"). El cielo lleva semanas tapado por un eclipse negro. El escriba te señala la puerta: \"A dos leguas está el campamento del padre Mateo. Si llegás entero, ayudalo. Si no llegás, devolvé la espada.\"",
+      "playableStructure": [
+        "Camino lineal muy cerrado entre tapias de adobe, cercas rotas y charcos.",
+        "3 encuentros escalonados con Poseídos famélicos (1 solo → 1 distraído comiendo carroña → 2 juntos junto a un carro volcado).",
+        "Llegada a la empalizada del campamento y primer contacto con Mateo (adolescente rígido, mirada perdida, recitando el Salmo 91 en voz baja mientras acomoda clavos por tamaño en la carreta)."
+      ],
+      "coreMechanic": "combate cuerpo a cuerpo, estamina, farol de cadera, vulnerabilidad",
+      "challengeType": "onboarding físico",
+      "knowledgeChecks": [
+        "Los poseídos desnudos son rápidos pero frágiles: si los dejás dar el primer golpe contra tu escudo en lugar de intercambiar golpes, se desequilibran y quedan abiertos.",
+        "El segundo poseído está agachado devorando un montón de huesos y carne; no se sabe a qué ser vivo pertenecían. Si caminás despacio y le pegás por la espalda, cae en un golpe limpio sin alertar al siguiente."
+      ],
+      "ramboTrap": "Apretar ataque sin mirar la estamina o enfrentar a los 2 poseídos de frente en el barro te cuesta media vida o una luxación de hombro antes de llegar al campamento.",
+      "dialogueSnippet": "Guardia del portón (tosiendo): \"¿Firmaste? Qué pelotudo. Pasá. El cura está allá atrás, hablando solo con las tablas. No lo toques en el hombro cuando reza porque se muerde la lengua y perdemos medio día.\"",
+      "historiaBaseNotes": "Historia base (Capítulo 1): año 1213; Juan llega por el río, cruza un muelle, sube a la puerta trasera del fuerte; los guardias le piden que se desvista y lo mandan a una caja con armas y armaduras; firma un contrato extorsivo con un único pago magro. No sabe leer ni escribir: deja apenas una J. Sale al patio, donde un grupo reza a una cruz; a los mercenarios se los desprecia. En el camino de entrada se abrió paso entre poseídos famélicos, uno agachado devorando huesos y carne. Capítulo 1 de quests: el jugador firma el documento de enlistamiento, sale al patio del fuerte, los habitantes lo evitan, y en la zona de amortiguación un oficial ordena bajar el puente levadizo. El epílogo de la misión 12 cierra con la liquidación: 7,50 devengados, 7,50 de deducción por espada mellada y escudo perdido, saldo 0,00.",
+      "svgs": [
+        {
+          "id": "exterior-fuerte-camino-planta",
+          "label": "Exterior fuerte camino planta",
+          "kind": "exterior",
+          "priority": 0,
+          "path": "./svgs/mision-01/exterior-fuerte-camino-planta.svg",
+          "sizeKb": 42.2
+        },
+        {
+          "id": "interior-fuerte-alistamiento-planta",
+          "label": "Interior fuerte alistamiento planta",
+          "kind": "interior",
+          "priority": 1,
+          "path": "./svgs/mision-01/interior-fuerte-alistamiento-planta.svg",
+          "sizeKb": 30.9
+        },
+        {
+          "id": "audit__repo-enlistment-plan",
+          "label": "Referencia repo (Enlistment)",
+          "kind": "referencia",
+          "priority": 2,
+          "path": "./svgs/mision-01/audit__repo-enlistment-plan.svg",
+          "sizeKb": 5.7
+        }
+      ],
+      "assetsExisting": [
+        {
+          "id": "props.adobe-wall",
+          "category": "props"
+        },
+        {
+          "id": "props.bone-pile",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-cart",
+          "category": "props"
+        },
+        {
+          "id": "props.courtyard-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.crate",
+          "category": "props"
+        },
+        {
+          "id": "props.crate-open",
+          "category": "props"
+        },
+        {
+          "id": "props.drawbridge",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-gate",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-door",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-door-open",
+          "category": "props"
+        },
+        {
+          "id": "props.hanging-lantern-post",
+          "category": "props"
+        },
+        {
+          "id": "props.iron-brazier",
+          "category": "props"
+        },
+        {
+          "id": "props.mooring-post",
+          "category": "props"
+        },
+        {
+          "id": "props.paper-sheet",
+          "category": "props"
+        },
+        {
+          "id": "props.pier",
+          "category": "props"
+        },
+        {
+          "id": "props.standing-torch",
+          "category": "props"
+        },
+        {
+          "id": "props.wattle-fence",
+          "category": "props"
+        },
+        {
+          "id": "props.wooden-fence-broken",
+          "category": "props"
+        },
+        {
+          "id": "textures.cold-mud",
+          "category": "textures"
+        },
+        {
+          "id": "textures.trampled-mud-relief",
+          "category": "textures"
+        }
+      ],
+      "assetsMissing": [
+        {
+          "name": "Hoja abatible para portón oeste del fuerte",
+          "note": "Falta asset nuevo de puerta con hoja para cerrar/abrir el portón oeste de first-fort.",
+          "priority": "alta"
+        },
+        {
+          "name": "Farol de cadera (pendiente canon)",
+          "note": "Mencionado en el borrador; sin asset propio ni issue asignado todavía.",
+          "priority": "media"
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Juan (el jugador)",
+          "summary": "Rol:** protagonista. Civil que llega a alistarse y sale soldado. · Estado inicial:** en el salón es el arquetipo civilian (spawn player de enlistment-hall), solo puede caminar y lleva una caja. En el patio es human, con espada y escudo de madera (wooden). · Datos del repo:** vida 20; estamina máx. 100; escudo de madera"
+        },
+        {
+          "name": "El escriba del salón",
+          "summary": "Spawn: scribe (enlistment-hall, arquetipo scholar). Ya implementado.** · Rol:** ofrece el contrato. Es el único del salón con quien se puede interactuar. · Comportamiento:**"
+        },
+        {
+          "name": "Guardias de la puerta del salón (dos)",
+          "summary": "Spawns: guard-north y guard-south (arquetipo human). Ya implementados** (ARP-612). · Rol:** tapan la salida hasta que se firma. Son los guardias que, en la historia base, reciben al viajero en la puerta trasera. · Comportamiento:**"
+        },
+        {
+          "name": "Testigo, borracho y herido del salón",
+          "summary": "Spawns: witness, drunk, wounded (arquetipo bystander). Ya implementados** (ARP-613). · Rol:** ambiente. Muestran que el salón es un lugar roto y habitado. · Comportamiento:** quietos. No atacan, no se los puede atacar y no se los puede controlar. Acercarse no muestra aviso de hablar."
+        },
+        {
+          "name": "Civiles del patio (doce)",
+          "summary": "Spawns (repo, regions/first-fort.json):** · Seis que deambulan, cada uno una persona: villager-devout (the-devout), villager-mourner, villager-gossip, villager-handyman, villager-fire-keeper, villager-distrustful. · Cuatro que rezan alrededor de la cruz (fort-courtyard-cross-1): villager-prayer-1 a villager-prayer-4, r"
+        },
+        {
+          "name": "Guardia de la salida del fuerte",
+          "summary": "Spawn: (spawn nuevo)**. No existe en first-fort.json. · Rol:** el guardia seco de la salida (ARP-783). Reemplaza al «guardia del portón» del borrador, sin la parte de Mateo. · Comportamiento:** quieto junto a la salida. No bloquea: la salida es un trigger (ARP-733). Mira pasar al jugador."
+        },
+        {
+          "name": "Poseído famélico solo (encuentro 1)",
+          "summary": "Spawn: el repo tiene first-fort-possessed-1 (arquetipo possessed, junto al puente levadizo, patrulla corta). ARP-734 dice que «los dos primeros poseídos del capítulo 1 ya están solos en el mapa». Confirmar cuál es el del encuentro 1.** · Rol:** enseñar a esperar con el escudo. · Datos:** vida 10 (la mitad de un soldado"
+        },
+        {
+          "name": "Poseído agachado comiendo carroña (encuentro 2)",
+          "summary": "Spawn: (spawn nuevo o reasignar gathering-forest-possessed-1, el del umbral de árboles)**. A confirmar. · Rol:** enseñar a acercarse despacio y pegar por la espalda. · Comportamiento:**"
+        },
+        {
+          "name": "Ficha 9 y 10 — Los dos poseídos junto al carro volcado (encuentro 3)",
+          "summary": "Spawns: (spawns nuevos)**, grupo nuevo, por ejemplo quest-01-cart-pair. · Rol:** enseñar a moverse para no quedar en el medio. · Comportamiento:**"
+        },
+        {
+          "name": "Ezequiel, el recolector de cadáveres",
+          "summary": "Spawn: (spawn nuevo)**. No está en first-fort.json. · Rol:** el único que no ignora a Juan. Ofrece el trabajo que cierra la Misión 01 y abre la 02 (ARP-740). · Comportamiento:**"
+        },
+        {
+          "name": "Personajes que NO entran en la Misión 01",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "Fuera de alcance",
+          "summary": "Textos finales en inglés (ARP-783). · Voces. · El viaje con el carro (Misión 02)."
+        }
+      ],
+      "interactables": [
+        {
+          "name": "Objetivo",
+          "assetId": "",
+          "summary": "Objeto interactuable documentado en borrador."
+        },
+        {
+          "name": "Nota técnica",
+          "assetId": "",
+          "summary": "Objeto interactuable documentado en borrador."
+        },
+        {
+          "name": "Contrato de alistamiento",
+          "assetId": "props.paper-sheet",
+          "summary": "Asset:** props.paper-sheet existe (hoja suelta loose-paper en el salón). El contrato se muestra en el panel de UI, no como objeto del mundo. · Interacción:** acercarse al escriba y usar la tecla de interactuar. Eventos existentes: interactionRequested, interactionCompleted (acción enlistment-contract). · Estados:** sin"
+        },
+        {
+          "name": "Caja con armas y armaduras",
+          "assetId": "props.crate",
+          "summary": "Asset:** no hay asset de caja llevada en el manifest. En el salón hay props.crate y props.crate-open como decorado. · Estados:** llevada por el civil → ya no está al salir al patio como soldado (ARP-614). · Interacción:** ninguna."
+        },
+        {
+          "name": "Puerta del salón",
+          "assetId": "props.hall-door",
+          "summary": "Asset:** props.hall-door (cerrada, exit-door-closed) y props.hall-door-open (exit-door-open). · Estados:** cerrada → abierta, por contract-signed. · Efecto:** la salida to-courtyard exige contract-signed. Cruzarla emite exitReached y carga el patio."
+        },
+        {
+          "name": "Cruz del patio",
+          "assetId": "props.courtyard-cross",
+          "summary": "Asset:** props.courtyard-cross (prop fort-courtyard-cross-1). · Estados:** uno solo. · Interacción:** ninguna. Los cuatro civiles que rezan miran hacia ella."
+        },
+        {
+          "name": "Salida del fuerte",
+          "assetId": "props.fort-gate",
+          "summary": "Asset:** props.fort-gate. · Tipo:** trigger de lugar (ARP-719, todavía no existe; ARP-733 dice «la salida es un trigger»). · Efecto:** al cruzarla se completa la etapa del patio. Hecho propuesto: place.entered con el id del trigger."
+        },
+        {
+          "name": "Montón de carroña",
+          "assetId": "props.bone-pile",
+          "summary": "Asset:** props.bone-pile (hay dos en first-fort; scat-first-fort-54 es uno). · Estados:** uno solo. · Interacción:** ninguna. Es lo que come el poseído del encuentro 2. La historia base dice que no se sabía a qué ser vivo pertenecían los restos: no hace falta explicarlo con un texto."
+        },
+        {
+          "name": "Carro volcado",
+          "assetId": "props.broken-cart",
+          "summary": "Asset: props.broken-cart. En first-fort no hay ninguno; el más cercano está en gathering-forest (gathering-ambush-5-1). Hay que ubicarlo** en el encuentro 3. · Estados:** uno solo. · Interacción:** ninguna. Sirve de obstáculo: achica el espacio y obliga a moverse para no quedar entre los dos poseídos."
+        },
+        {
+          "name": "Tapias, cercas y barro",
+          "assetId": "props.adobe-wall",
+          "summary": "Assets:** props.adobe-wall, props.wooden-fence-broken, props.wattle-fence. Barro: textures.cold-mud, textures.trampled-mud-relief. · Interacción:** ninguna. Cierran el camino sin paredes invisibles (ARP-734: «El orden lo da el camino»). · Nota:** el barro que frena es mecánica de la Misión 05 (ARP-737). En la Misión 01"
+        },
+        {
+          "name": "Luces del camino",
+          "assetId": "props.hanging-lantern-post",
+          "summary": "Assets:** props.hanging-lantern-post, props.standing-torch, props.iron-brazier. · Interacción:** ninguna. La iluminación es de presentación."
+        },
+        {
+          "name": "Farol de cadera",
+          "assetId": "",
+          "summary": "Asset: Asset nuevo a crear.** No hay farol de cadera en el manifest. · Estado: mecánica nueva que el borrador asigna a la Misión 01, pero ningún issue de la Misión 01 la menciona. Abierta:** decidir si entra."
+        },
+        {
+          "name": "Puente levadizo",
+          "assetId": "props.drawbridge",
+          "summary": "Asset:** props.drawbridge (prop first-river-crossing). Barrera first-river-crossing, startsOpen: true. · Misión 01:** no se usa. places.json lo asigna a quest-02."
+        },
+        {
+          "name": "Carro de Ezequiel",
+          "assetId": "",
+          "summary": "Asset: Asset nuevo a crear.** No hay carro de dos ruedas en el manifest. · Misión 01:** está quieto junto a Ezequiel. No se interactúa con él."
+        },
+        {
+          "name": "Criterios de aceptación",
+          "assetId": "",
+          "summary": "[ ] Cada objeto tiene id real del manifest o la marca «Asset nuevo a crear». · [ ] Se distingue lo interactuable de lo que es decorado o trigger. · [ ] Los objetos ya implementados del salón están marcados como hechos."
+        },
+        {
+          "name": "Fuera de alcance",
+          "assetId": "",
+          "summary": "Implementar smart objects (ARP-720, ARP-724). · Modelos finales (ARP-796)."
+        }
+      ],
+      "observerNotes": {
+        "events": [
+          "talk.chosen",
+          "hint.show",
+          "villagers.stranger.1",
+          "villagers.stranger.3",
+          "villagers.stranger.4",
+          "villagers.stranger-distrustful.1",
+          "villagers.stranger-devout.2",
+          "villagers.stranger-gossip.1",
+          "villagers.talk-mercenary.1",
+          "villagers.talk-swordsman.1",
+          "place.entered",
+          "unit.died",
+          "group.cleared",
+          "place.left",
+          "object.changed",
+          "talk.finished",
+          "talk.chose",
+          "barrier.opened",
+          "barrier.closed",
+          "signal.raised",
+          "signal.raise",
+          "barrier.open",
+          "group.appear",
+          "talk.start",
+          "flag.set"
+        ],
+        "stages": [
+          "Etapas y tramos propuestos",
+          "Paso a paso por tramo"
+        ],
+        "sourceFiles": [
+          "mision-01/fichas-y-logica-linear.md"
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "number": "02",
+      "title": "Dejad que los Muertos Entierren a los Muertos",
+      "subtitle": "El Cuerpo en las Afueras",
+      "chapter": 1,
+      "chapterLabel": "Capítulo 1",
+      "act": "Acto I — La carne y el contrato",
+      "biblicalRef": "Mateo 8:22 / Libro de Tobías.",
+      "classification": "Campo abierto",
+      "classificationTags": [
+        "Campo abierto"
+      ],
+      "classificationNote": "Se juega íntegramente en el mapa de mundo abierto.",
+      "region": "gathering-forest",
+      "regions": [
+        "gathering-forest"
+      ],
+      "opens": [
+        "first-river-crossing"
+      ],
+      "linearProjectId": "P-ARP-78",
+      "linearProjectName": "Quest 02 · Dejad que los Muertos Entierren a los Muertos",
+      "stillUrl": "https://res.cloudinary.com/igniukas/image/upload/v1798319974/public-assets/references/campana-quests/mision-02.jpg",
+      "description": "En el campamento, una mujer seca y demacrada (Marta, lavandera) le ruega al capitán que nadie quiere ir a buscar el cuerpo de su hermano Gaspar, caído a 300 metros del portón cuando salió a juntar nabos. El capitán se ríe: \"No voy a perder un vivo por un fiambre.\" Mateo escucha, agarra las varas de su carrito relicario sin pedir permiso y empieza a caminar solo hacia la oscuridad. No te queda otra que escoltarlo.",
+      "playableStructure": [
+        "Salís con Mateo tirando el carrito (su luz es tu único refugio real en el barro).",
+        "Combate corto contra 4–5 poseídos merodeadores en las huertas arruinadas.",
+        "Encontrás el cadáver de Gaspar (todavía apretando una bolsa de nabos podridos contra el pecho).",
+        "Mecánica de carga física: Levantás el cuerpo (caminás lento, no podés atacar ni bloquear). Tenés que llevarlo hasta el carrito, subirlo y volver al campamento mientras 2 poseídos salen de las sombras atraídos por la sangre.",
+        "Al volver, Marta cava la fosa en silencio bajo la lluvia fina, Mateo reza 12 segundos exactos y Marta agarra una pica vieja y un farol: \"Ya no tengo a nadie que cuidar acá. Voy con ustedes.\" (Reclutamiento del primer aliado)."
+      ],
+      "coreMechanic": "misiones, escolta del cura + carrito, cargar peso físico (cadáver), reclutar aliados",
+      "challengeType": "escolta + carga",
+      "knowledgeChecks": [
+        "Si soltás el cadáver para pelear, dejalo dentro del círculo de luz del carrito: en la oscuridad, los poseídos arrastran cadáveres para devorarlos (si se llevan a Gaspar, fallás la misión y Marta jamás se une).",
+        "Podés pedirle a Mateo que muestre la cruz un segundo para frenar a los poseídos mientras terminás de subir el cuerpo al carro.",
+        "Nota oscura/absurda: Cuando subís el cadáver al carrito, se le cae de la mano un nabo podrido. Nadie lo tira: Marta lo limpia con la pollera y se lo guarda en el bolsillo porque en el campamento hace cuatro días que comen sopa de corteza."
+      ],
+      "ramboTrap": "Alejarte corriendo del carrito para perseguir poseídos deja a Mateo solo en la oscuridad; si lo golpean mientras carga el carro, se paraliza en crisis y no avanza hasta que lo cubrís.",
+      "dialogueSnippet": "",
+      "historiaBaseNotes": "Difiere fuerte de lo vigente. Historia base: solo Ezequiel, recolector de cadáveres, no ignora a Juan; tira de un carro de dos ruedas y le aterra el bosque. Juan lo acompaña. Más allá de un umbral de árboles encuentra primero el cuerpo de un cura y lo carga; después un soldado decapitado (casco cerca, cabeza no). Al volver, Ezequiel está muerto, despedazado por un poseído que sostiene la cabeza buscada; Juan lo mata con la espada. Sube los cuerpos de Ezequiel, del cura y del soldado, junto con la cabeza; se desmaya y despierta en el fuerte. Dos ataúdes, no tres: el cura solo estaba inconsciente. Pedro, soldado y padre del decapitado, agradece el entierro; el cura ofrece ayuda; Pedro quiere conseguir un rifle y sabe dónde hay uno.\nCapítulo 1 de quests (Wiki/Campana/Quests/Capítulo 1.md): escolta de un recogedor de cuerpos; el recogedor se niega a cruzar el umbral de árboles; primer cuerpo: soldado decapitado, HUD 1/2; segundo: un cura; al volver, un poseído devora al recogedor, con la cabeza del soldado clavada en un palo; pelea con espada; HUD 2,86/3 y luego 3/3 al recuperar la cabeza; otros NPC se hacen cargo; desmayo; entierro; se suman el cura y el padre del soldado, que propone la torre maldita por un rifle. Abierto: el cura desmayado es guion (no hay estado inconsciente, RF-CAR-07); el contador fraccionario supone pesos distintos por parte; lista cerrada RF-CAR-02.\nSistemas de misiones vigente: \"No hay misiones de escolta.\"",
+      "svgs": [
+        {
+          "id": "mision-02-exterior-interior-planta",
+          "label": "Misión 02 exterior interior planta",
+          "kind": "interior",
+          "priority": 1,
+          "path": "./svgs/mision-02/mision-02-exterior-interior-planta.svg",
+          "sizeKb": 101.4
+        }
+      ],
+      "assetsExisting": [
+        {
+          "id": "models.civilian",
+          "category": "models"
+        },
+        {
+          "id": "models.possessed",
+          "category": "models"
+        },
+        {
+          "id": "props.beheaded-possessed",
+          "category": "props"
+        },
+        {
+          "id": "props.bone-pile",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-cart",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-cartwheel",
+          "category": "props"
+        },
+        {
+          "id": "props.coffin",
+          "category": "props"
+        },
+        {
+          "id": "props.courtyard-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.dead-body-prop",
+          "category": "props"
+        },
+        {
+          "id": "props.dead-tree",
+          "category": "props"
+        },
+        {
+          "id": "props.fallen-dead",
+          "category": "props"
+        },
+        {
+          "id": "props.fallen-gear",
+          "category": "props"
+        },
+        {
+          "id": "props.forest-tree",
+          "category": "props"
+        },
+        {
+          "id": "props.forest-tree-b",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-gate",
+          "category": "props"
+        },
+        {
+          "id": "props.road-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.sharpened-stakes",
+          "category": "props"
+        },
+        {
+          "id": "props.shrouded-corpses",
+          "category": "props"
+        },
+        {
+          "id": "props.turnip-sack",
+          "category": "props"
+        }
+      ],
+      "assetsMissing": [
+        {
+          "name": "Carro entero y empujable de Ezequiel",
+          "note": "Prioritario: hoy solo existe props.broken-cart como provisorio.",
+          "priority": "alta"
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Canon de la Misión 02 y divergencias",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "Lo que dice la historia base (manda)",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "Tabla de divergencias (no se resuelven acá; decide Ignacio)",
+          "summary": "Sobre D6 (escolta): Sistemas de misiones.md dice «No hay misiones de escolta. El cura no se escolta». En esta propuesta Ezequiel acompaña y después espera** en el umbral; no es un objetivo que haya que proteger, los enemigos no lo eligen como blanco (ARP-742) y su muerte es de guion. Ninguna etapa depende de mantenerlo"
+        },
+        {
+          "name": "Propuesta",
+          "summary": "| Crear | Lógica de la quest 02: eventos, Observer y diagrama de flujo | 1. Se juega con bloques grises | ninguno | Sección 4, con el diagrama Mermaid | · Relaciones sugeridas para los nuevos: fichas de personajes → related ARP-784; interactuables → related ARP-735, ARP-742, ARP-751; lógica → related ARP-750, ARP-751, "
+        },
+        {
+          "name": "Juan (protagonista)",
+          "summary": "Nombre y rol:** Juan, mercenario que firma con una «J». Protagonista. En la Misión 02 acepta acompañar a Ezequiel, carga los cuerpos, mata al poseído con la espada y se desmaya al ver la carga. · Comportamiento:** lo maneja el jugador. Estados relevantes para la quest: libre, cargando (camina lento, no ataca ni bloquea"
+        },
+        {
+          "name": "Ezequiel (recolector de cadáveres)",
+          "summary": "Nombre y rol:** Ezequiel, recolector de cadáveres del estrato más bajo. El único que no ignoró a Juan. Ofrece el trabajo al final de la quest 01 (ARP-740) y tira del carro de dos ruedas. Muere fuera de la vista del jugador mientras Juan está junto al soldado. · Comportamiento (máquina de estados):** · Reacciones: no pe"
+        },
+        {
+          "name": "Mateo (el cura hallado inconsciente)",
+          "summary": "Nombre y rol: Mateo, el cura. En la salida es el primer cuerpo** que Juan encuentra y carga: parece muerto, pero solo está inconsciente. En el entierro está vivo, de pie, y despide a los muertos. Se suma al grupo. · Comportamiento:** · RF-CAR-07: «No existe el estado inconsciente.» El cura desmayado es guion**: se carg"
+        },
+        {
+          "name": "El soldado decapitado (cuerpo / entidad)",
+          "summary": "Nombre y rol:** hijo de Pedro. Cuerpo sin cabeza, más allá del cura. No actúa. Es una carga de la quest. · Comportamiento:** objeto cargable (clase «se carga»). Estados: en-el-suelo → cargado → en-el-suelo (si se suelta) → en-el-carro. Si queda lejos del carro, un poseído puede arrastrarlo (ARP-751). · Diálogos:** ning"
+        },
+        {
+          "name": "El poseído devorador (emboscador)",
+          "summary": "Nombre y rol:** el poseído que despedaza a Ezequiel y sostiene la cabeza del soldado. Primer enemigo con peso de historia (Poseidos.md: «El primer enemigo del jugador es un poseído que devora al recogedor de cuerpos»). · Comportamiento:** · | pelea | Poseído común: puños, golpes contundentes, media vida de un soldado |"
+        },
+        {
+          "name": "Pedro (soldado, padre del decapitado)",
+          "summary": "Nombre y rol:** Pedro, soldado y padre del soldado decapitado. Aparece en el entierro. Agradece el entierro digno de su hijo y habla de un rifle que sabe dónde encontrar. Se suma al grupo y abre la Misión 03. · Comportamiento:** · Diálogos propuestos:**"
+        },
+        {
+          "name": "La gente del fuerte y del entierro",
+          "summary": "Nombre y rol:** los doce aldeanos del patio (first-fort: devoto, doliente, chismoso, habilidoso, cuidador del fuego, desconfiado, cuatro que rezan, dos que cargan cajas). En el entierro rodean los dos ataúdes en silencio. · Comportamiento:** en la quest 01 evitan al jugador. En el entierro están quietos, mirando los at"
+        },
+        {
+          "name": "NPCs que traen el carro (solo Capítulo 1, D5)",
+          "summary": "El Capítulo 1 dice que otros NPC llegan y se hacen cargo de los cuerpos, y que el jugador no necesita llevar la carretilla al fuerte. La historia base dice que Juan sube los cuerpos y se desmaya ahí. No se crea ficha: queda como divergencia. Si Ignacio elige la versión del Capítulo 1, serían aldeanos del fuerte sin diá"
+        },
+        {
+          "name": "Marta y Gaspar (borrador, divergencia no canónica)",
+          "summary": "Marta, lavandera, y Gaspar**, su hermano, existen solo en Borrador del guion.md. En esa versión Marta pide recuperar el cuerpo, cava la fosa y se suma como primer aliado; Gaspar es el único cadáver, con una bolsa de nabos. · No se escriben fichas activas.** Si Ignacio quisiera recuperar algún detalle (por ejemplo el na"
+        }
+      ],
+      "interactables": [
+        {
+          "name": "--",
+          "assetId": "",
+          "summary": "Objeto interactuable."
+        },
+        {
+          "name": "3.1",
+          "assetId": "props.broken-cart",
+          "summary": "Carro de dos ruedas de Ezequiel · ezequiel-cart · Asset nuevo a crear: carro de dos ruedas entero. Existen props.broken-cart y props.broken-cartwheel (carro roto y rueda suelta), que no sirven como carro usable; props.broken-cartwheel ya está en el bosque (forest-cartwheel) como ambientación"
+        },
+        {
+          "name": "3.2",
+          "assetId": "props.dead-body-prop",
+          "summary": "Cuerpo del cura (Mateo inconsciente) · priest-body · Asset nuevo a crear: cuerpo de cura con ropas religiosas. Aproximaciones existentes que no son un cura: props.dead-body-prop, props.fallen-dead, props.shrouded-corpses"
+        },
+        {
+          "name": "3.3",
+          "assetId": "props.beheaded-possessed",
+          "summary": "Cuerpo del soldado decapitado · beheaded-soldier-body · Asset nuevo a crear: torso de soldado sin cabeza. props.beheaded-possessed es un poseído sin cabeza, no un soldado"
+        },
+        {
+          "name": "3.4",
+          "assetId": "props.fallen-gear",
+          "summary": "Casco del soldado · soldier-helmet · Pieza de equipo que ya existe en el juego como objeto en el suelo (LyingPiece, pieza helmet, src/sim/carry). No hay prop de casco en el manifest. props.fallen-gear (equipo caído, ya en el bosque como forest-gear) sirve de ambientación"
+        },
+        {
+          "name": "3.5",
+          "assetId": "",
+          "summary": "Cabeza del soldado · soldier-head · Cabeza cortada: ARP-750 dice «las cabezas cortadas ya existen en el juego» (desmembramiento). No hay prop propio en el manifest"
+        },
+        {
+          "name": "3.6",
+          "assetId": "props.sharpened-stakes",
+          "summary": "Palo con la cabeza · — · Solo Capítulo 1 (D4). props.sharpened-stakes existe, pero no lleva cabeza. No se usa si se sigue la historia base"
+        },
+        {
+          "name": "3.7",
+          "assetId": "models.civilian",
+          "summary": "Cuerpo de Ezequiel despedazado · ezequiel-body · Asset nuevo a crear: cuerpo despedazado de Ezequiel. Mientras está vivo, Ezequiel es una unidad (models.civilian como base posible; a confirmar)"
+        },
+        {
+          "name": "3.8",
+          "assetId": "props.dead-tree",
+          "summary": "Umbral de árboles · trigger tree-threshold (la llegada tree-threshold ya existe en gathering-forest) · props.dead-tree (ya puestos: forest-tree-1 y forest-tree-2 marcan el umbral), props.forest-tree, props.forest-tree-b/c/d"
+        },
+        {
+          "name": "3.9",
+          "assetId": "models.possessed",
+          "summary": "Poseídos que arrastran cuerpos · grupo propuesto body-draggers · models.possessed"
+        },
+        {
+          "name": "3.10",
+          "assetId": "props.coffin",
+          "summary": "Ataúdes del entierro · coffin-ezequiel, coffin-soldier · props.coffin (ya hay dos en el patio: fort-coffin-1, fort-coffin-2)"
+        },
+        {
+          "name": "3.11",
+          "assetId": "props.fort-gate",
+          "summary": "Puerta oeste del fuerte · barrera fort-west-gate (ya existe en journey.json) · props.fort-gate existe, pero el brief dice que no hay modelo con puerta para la oeste (ARP-610)"
+        },
+        {
+          "name": "3.12",
+          "assetId": "props.courtyard-cross",
+          "summary": "Cruz del patio · — (decorado) · props.courtyard-cross, props.road-cross (fort-cross)"
+        },
+        {
+          "name": "Carro de dos ruedas de Ezequiel",
+          "assetId": "",
+          "summary": "Asset:** nuevo a crear (ver tabla). · Clase:** recibe (y unidad que no pelea, según ARP-742). · Estados:** vacio → con-cura → con-cura-y-soldado (orden libre en la práctica, pero el canon encuentra primero al cura) → … → completo (cura, soldado, Ezequiel y cabeza). Variante más simple: un solo estado cargado más la cue"
+        },
+        {
+          "name": "Cuerpo del cura (Mateo inconsciente)",
+          "assetId": "",
+          "summary": "Asset:** nuevo a crear. · Clase:** se carga. · Estados:** en-el-suelo → cargado → en-el-suelo → arrastrado (si un poseído lo agarra lejos del carro) → en-el-carro."
+        },
+        {
+          "name": "Cuerpo del soldado decapitado",
+          "assetId": "",
+          "summary": "Asset:** nuevo a crear. · Clase:** se carga. · Estados:** iguales a 3.2."
+        },
+        {
+          "name": "Casco del soldado",
+          "assetId": "",
+          "summary": "Asset:** pieza helmet en el suelo (sistema de equipo existente). · Estados:** en-el-suelo. · Interacción:** mirarlo o levantarlo como pieza de equipo. La historia base solo dice que «estaba a pocos metros del torso»."
+        },
+        {
+          "name": "Cabeza del soldado",
+          "assetId": "",
+          "summary": "Asset:** cabeza cortada existente (sin prop en el manifest). · Clase:** se carga. · Estados:** en-manos-del-poseido → en-el-suelo (al morir el poseído) → cargada → en-el-carro."
+        },
+        {
+          "name": "Palo con la cabeza (solo Capítulo 1)",
+          "assetId": "",
+          "summary": "No se incluye como interactuable canónico. Queda anotado por D4."
+        },
+        {
+          "name": "Cuerpo de Ezequiel despedazado",
+          "assetId": "",
+          "summary": "Asset:** nuevo a crear. · Clase:** se carga. · Estados:** no-presente (mientras Ezequiel vive) → junto-al-carro (comando de escena) → cargado → en-el-carro."
+        },
+        {
+          "name": "Umbral de árboles",
+          "assetId": "props.dead-tree",
+          "summary": "Asset:** props.dead-tree y árboles del bosque (existentes). · Tipo:** trigger de lugar (who: player), no objeto que se usa. La llegada tree-threshold ya existe en (-245, 302). · Estados:** no tiene."
+        },
+        {
+          "name": "Cuerpos dejados en el suelo y arrastre",
+          "assetId": "",
+          "summary": "No es un objeto nuevo: es un estado de 3.2, 3.3, 3.5 y 3.7. · Regla (ARP-751):** un poseído puede agarrar un cuerpo lejos del carro y arrastrarlo. Si lo matan, lo suelta ahí. Si llega al bosque, el cuerpo vuelve a aparecer en el borde. Lo que está en el carro no lo tocan. · Efecto visual:** marca en el piso (ARP-797)."
+        },
+        {
+          "name": "Ataúdes del entierro",
+          "assetId": "props.coffin",
+          "summary": "Asset:** props.coffin (existente; dos ya puestos en el patio). · Estados:** cerrado. · Interacción:** ninguna necesaria. Se miran."
+        },
+        {
+          "name": "Puerta oeste del fuerte",
+          "assetId": "",
+          "summary": "Asset:** barrera fort-west-gate; modelo con puerta pendiente (ARP-610). Mientras tanto alcanza con abrir la barrera (ARP-765). · Estados:** cerrada → abierta. · Interacción:** ninguna del jugador; la abre la quest."
+        }
+      ],
+      "observerNotes": {
+        "events": [
+          "carry.picked",
+          "carry.dropped",
+          "carry.delivered",
+          "group.appear",
+          "cargo.delivered",
+          "place.entered",
+          "barrier.open",
+          "unit.died",
+          "kind.died",
+          "group.cleared",
+          "place.left",
+          "object.changed",
+          "talk.finished",
+          "talk.chose",
+          "barrier.opened",
+          "barrier.closed",
+          "signal.raised",
+          "object.used",
+          "barrier.close",
+          "signal.raise",
+          "group.leave",
+          "object.set",
+          "talk.start",
+          "squad.move",
+          "flag.set"
+        ],
+        "stages": [
+          "4.2 Etapas y tramos propuestos para quest-02",
+          "4.3 Tabla Observer por tramo",
+          "4.2 Etapas y tramos propuestos para \\quest-02\\"
+        ],
+        "sourceFiles": [
+          "mision-02/linear-fichas-y-mecanicas.md",
+          "mision-02/partes/04-logica.md"
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "number": "03",
+      "title": "La Torre del Arcabuz",
+      "subtitle": "Emboscada y el Primer Gran Demonio",
+      "chapter": 1,
+      "chapterLabel": "Capítulo 1",
+      "act": "Acto I — La carne y el contrato",
+      "biblicalRef": "Lucas 14:28.",
+      "classification": "Campo abierto",
+      "classificationTags": [
+        "Campo abierto"
+      ],
+      "classificationNote": "Se juega en mundo abierto; la cúspide de la torre es otro punto del mapa con fundido (ARP-766).",
+      "region": "cursed-tower",
+      "regions": [
+        "cursed-tower"
+      ],
+      "opens": [
+        "fort-west-gate"
+      ],
+      "linearProjectId": "P-ARP-79",
+      "linearProjectName": "Quest 03 · La Torre del Arcabuz",
+      "stillUrl": "https://res.cloudinary.com/igniukas/image/upload/v1798319975/public-assets/references/campana-quests/mision-03.jpg",
+      "description": "A media legua hay una torre de vigilancia de ladrillo donde la guarnición guardaba pólvora y un arcabuz largo. Cayó hace cinco días. Mateo quiere bendecirla para abrir el primer claro de luz solar fuera del campamento. - Recompensa opcional de exploración en el campamento: Si hablás con los NPCs antes de partir (no hay signo de exclamación), un viejo ballestero manco te cuenta que su sobrino Benito —un desertor escondido detrás de los toneles de la letrina— sabe cargar pólvora. Si lo convencés (o le prometés que no lo delatás), se suma como segundo aliado opcional.",
+      "playableStructure": [
+        "Avance hasta la torre limpiando poseídos en las ruinas del patio.",
+        "Dentro de la torre encontrás cadáveres de soldados con las mandíbulas desencajadas, armaduras abolladas y el arcabuz + 8 cargas de pólvora.",
+        "Emboscada y bendición (60 segundos): Apenas agarrás el arcabuz, se escuchan alaridos. Mateo clava la cruz en el centro y comienza el rezo continuo. Oleadas de poseídos suben por las brechas mientras aprendés a disparar y recargar el arcabuz (lento, ruidoso, humo denso).",
+        "Clímax — Primer Gran Demonio: En los últimos 20 segundos irrumpe un Demonio Carnicero (híbrido de cabra y mastín, piel gris-bermellón opaca). Un solo zarpazo manda volando a un soldado."
+      ],
+      "coreMechanic": "reclutamiento opcional por diálogo, combate a distancia (pólvora/recarga lenta), bendición por oleadas, Gran Demonio",
+      "challengeType": "defensa + tiers de enemigo",
+      "knowledgeChecks": [
+        "Disciplina de pólvora: Guardar al menos 3–4 balas para el demonio; los poseídos se frenan en la puerta angosta con espada y la pica de Marta.",
+        "Anatomía: Dispararle al torso apenas lo frena; un tiro a la rodilla lo hace renguear y caer dentro del radio de la cruz plantada de Mateo.",
+        "Victoria realista: No hace falta matar al demonio si te quedás sin balas; si aguantás con vida los últimos 20 segundos protegiendo a Mateo, el cielo se abre y el demonio huye quemándose la piel."
+      ],
+      "ramboTrap": "Gastar las 8 balas en poseídos débiles te deja seco frente al demonio; intentar tanquearlo con escudo te rompe el brazo.",
+      "dialogueSnippet": "",
+      "historiaBaseNotes": "Historia base (Capítulo 2): Juan, el cura y Pedro salen por una puerta del fuerte que estaba cerrada. Cruz grande en el carro; el cura tira del carro. Cruces rotas en el camino. Para entrar y subir hay que bendecir la torre. El cura clava la cruz y reza, expuesto, mientras Juan y Pedro contienen a los demonios. En los últimos momentos irrumpe un demonio grande, híbrido de cabra y mastín. Juan le dispara a la rodilla con el rifle que acababa de encontrar; el demonio cae dentro del alcance de la cruz. Al terminar, un haz de sol cae sobre la torre; el demonio huye quemándose y los demás retroceden. Arriba, Pedro encuentra el rifle y pólvora, se lo entrega a Juan (era el rifle favorito de su hijo) y se arroja al vacío. Bajan y encuentran el cuerpo de Pedro junto a la pólvora. Los tiros atraen a un grupo que pide ir al pueblo maderero. Desvío opcional 1, El Enterrador de Plomo, en el cementerio viejo.\nCapítulo 2 de quests: escenas salida, camino con poseídos menores junto a aliados, torre, bendición de un minuto (al empezar se guarda; si se fracasa se vuelve ahí, RF-CAM-16a), rifle en la cúspide dado por el padre del decapitado, el padre se tira, pólvora del cuerpo, tiros que atraen a otro grupo, viaje rápido al próximo pueblo. Decidido: bendición de guion (RF-CAM-08b); la cruz grande la clava el cura (RF-CAR-05a). El decapitado es el hijo; el que se suma es su padre (2026-12-20).",
+      "svgs": [
+        {
+          "id": "torre-exterior-planta",
+          "label": "Torre Maldita exterior planta",
+          "kind": "exterior",
+          "priority": 0,
+          "path": "./svgs/mision-03/torre-exterior-planta.svg",
+          "sizeKb": 28.8
+        },
+        {
+          "id": "torre-interior-planta",
+          "label": "Torre Maldita interior planta",
+          "kind": "interior",
+          "priority": 1,
+          "path": "./svgs/mision-03/torre-interior-planta.svg",
+          "sizeKb": 27.3
+        }
+      ],
+      "assetsExisting": [
+        {
+          "id": "models.civilian",
+          "category": "models"
+        },
+        {
+          "id": "models.horned-demon",
+          "category": "models"
+        },
+        {
+          "id": "models.human",
+          "category": "models"
+        },
+        {
+          "id": "models.one-horned-demon",
+          "category": "models"
+        },
+        {
+          "id": "models.possessed",
+          "category": "models"
+        },
+        {
+          "id": "models.scholar",
+          "category": "models"
+        },
+        {
+          "id": "models.stump-horned-demon",
+          "category": "models"
+        },
+        {
+          "id": "props.arquebus",
+          "category": "props"
+        },
+        {
+          "id": "props.cursed-tower",
+          "category": "props"
+        },
+        {
+          "id": "props.dead-body-prop",
+          "category": "props"
+        },
+        {
+          "id": "props.jaeger-rifle",
+          "category": "props"
+        },
+        {
+          "id": "props.latrine",
+          "category": "props"
+        },
+        {
+          "id": "props.powder-horn",
+          "category": "props"
+        }
+      ],
+      "assetsMissing": [
+        {
+          "name": "Variante visual de la cúspide/mirador de la torre",
+          "note": "ARP-766 resuelve la cúspide como otro punto del mapa con fundido.",
+          "priority": "media"
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Juan — protagonista",
+          "summary": "Nombre y rol:** Juan, mercenario que firma con una «J». Jugador. Llega a la torre con espada y escudo, sin arma de fuego (decisión 7 de la auditoría: el rifle se consigue en la torre). · Modelo:** models.human (el jugador). · Comportamiento:**"
+        },
+        {
+          "name": "Padre Mateo — el cura",
+          "summary": "Nombre y rol:** Mateo, el cura. En el capítulo 2 todavía no se sabe su nombre (Juan se entera en el capítulo 3); en pantalla puede figurar como «el cura». Tira del carro con la cruz grande, la clava y reza expuesto. · Modelo: sin modelo propio en el manifest; hoy se usa models.human / models.scholar como base. Confirma"
+        },
+        {
+          "name": "Pedro — soldado, padre del decapitado",
+          "summary": "Nombre y rol:** Pedro, soldado, padre del soldado decapitado del capítulo 1 (decidido 2026-12-20). Se suma porque Juan le dio a su hijo un entierro digno; busca el rifle que era de su hijo. Aliado en la defensa. En la cúspide entrega el rifle y se arroja al vacío. · Modelo:** models.human con equipo de soldado (confirm"
+        },
+        {
+          "name": "Grupo de sobrevivientes atraído por los tiros",
+          "summary": "Nombre y rol:** grupo de personas sin cura (decisión 7: «el otro cura» se sacó). Llegan por el ruido de los disparos de Juan y piden que los acompañen al próximo pueblo, el pueblo maderero. · Modelo:** models.civilian (confirmar). · Comportamiento:**"
+        },
+        {
+          "name": "Poseídos menores",
+          "summary": "Nombre y rol:** poseídos sueltos del camino y oleadas durante la bendición. Enemigo de tier bajo. · Modelo / arquetipo:** models.possessed, arquetipo possessed (vida 10). En la región cursed-tower ya hay packs: vandalized-crosses (8), cursed-west-pack (6), old-cemetery (7). · Comportamiento:**"
+        },
+        {
+          "name": "Demonio Carnicero — el primer demonio grande",
+          "summary": "Nombre y rol:** demonio grande, híbrido de cabra y mastín. Irrumpe en los últimos momentos del rezo. «Demonio Carnicero» y «piel gris-bermellón opaca» son del borrador; la Historia base dice solo «demonio grande, híbrido de cabra y mastín». · Modelo: ARP-752: elegir uno de los más de veinte demonios existentes, no hace"
+        },
+        {
+          "name": "Presencia fuera de escena: el demonio gigante (opcional)",
+          "summary": "Desde el bosque ve el haz de sol sobre la torre, ve salir al demonio quemado, levanta la cabeza con los disparos y se vuelve al norte, hacia las sierras. No entra en juego. Solo si se quiere una silueta lejana; no tiene ficha jugable."
+        }
+      ],
+      "interactables": [],
+      "observerNotes": {
+        "events": [
+          "barrier.open",
+          "signal.raise",
+          "group.appear",
+          "object.set",
+          "squad.move",
+          "flag.set",
+          "place.entered",
+          "place.left",
+          "object.changed",
+          "group.cleared",
+          "unit.died",
+          "barrier.opened",
+          "signal.raised",
+          "blessing.finished",
+          "talk.finished",
+          "blessing.started",
+          "shot.fired",
+          "part.hit",
+          "part.dislocated",
+          "ally.down",
+          "tower.foot-cleared",
+          "tower.blessed",
+          "tower.pedro-jumped",
+          "blessing.near-end"
+        ],
+        "stages": [
+          "Tramos"
+        ],
+        "sourceFiles": [
+          "mision-03/publish/fichas.md",
+          "mision-03/publish/logica.md"
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "number": "04",
+      "title": "El Despeñadero",
+      "subtitle": "Estampida al Acantilado — Manipulación de terreno",
+      "chapter": 1,
+      "chapterLabel": "Capítulo 1",
+      "act": "Acto II — El ingenio de los míseros",
+      "biblicalRef": "Marcos 5:1–13.",
+      "classification": "Campo abierto",
+      "classificationTags": [
+        "Campo abierto"
+      ],
+      "classificationNote": "Se juega íntegramente en el mapa de mundo abierto.",
+      "region": "logging-forest",
+      "regions": [
+        "logging-forest"
+      ],
+      "opens": [
+        "tower-ravine"
+      ],
+      "linearProjectId": "P-ARP-80",
+      "linearProjectName": "Quest 04 · El Despeñadero",
+      "stillUrl": "https://res.cloudinary.com/igniukas/image/upload/v1798319976/public-assets/references/campana-quests/mision-04.jpg",
+      "description": "La ruta norte hacia el valle está bloqueada por una manada de más de veinte demonios menores cuadrúpedos (bestias hocicudas con crestas de pez, sucias de barro y sangre) que anidan en un cercado abandonado de carros y madera al borde de un barranco. En el campamento nadie tiene suficientes balas ni acero para matar veinte juntos.",
+      "playableStructure": [
+        "Explorás la ladera alta alrededor del cercado sin alertar a toda la manada.",
+        "Observás el terreno: un corral de cercas rotas que forma un embudo hacia un acantilado, fardos de paja seca, una campana de bronce rajada colgada de una viga y restos de leñadores muertos todavía frescos.",
+        "Solución por manipulación de terreno:",
+        "1. Cerrás o apuntalás dos brechas laterales de la cerca (cargando tablones pesados) para sellar las salidas falsas.",
+        "2. Empapás con aceite de farol los fardos de la retaguardia para crear una barrera de fuego y humo que solo deje abierto el corredor hacia el barranco.",
+        "3. Arrastrás un muñeco de paja empapado en aceite de farol, con un farol encendido encima, hasta el borde del precipicio, hacés sonar la campana y prendés el rastrojo.",
+        "4. La horda enloquece entre el humo y la cruz de Mateo detrás de ellos, corre en estampida por el embudo y se despeña. Solo quedan 2–3 rezagados cojos que rematás a mano."
+      ],
+      "coreMechanic": "manipulación de terreno + acústica + fuego (embudo al acantilado)",
+      "challengeType": "terreno / estampida",
+      "knowledgeChecks": [
+        "Mateo mira el barranco y repite en voz baja \"Marcos cinco, trece. Barranco.\" — pista diegética directa.",
+        "Si olvidás cerrar la brecha oeste de la cerca, media manada se escapa por el flanco y te encierra contra el fuego que vos mismo prendiste."
+      ],
+      "ramboTrap": "Disparar desde lejos atrae a los 20 a la vez por las brechas abiertas; muerte garantizada en 15 segundos.",
+      "dialogueSnippet": "",
+      "historiaBaseNotes": "Historia base (Capítulo 3): en el camino al norte Juan se entera de que el cura se llama Mateo; los demonios de ese bosque son más grandes y rápidos, y Juan estrena el rifle. La ruta está bloqueada por la manada de más de veinte. Juan cierra las brechas de la cerca con tablones, prende los fardos de paja y arrastra hasta el borde un muñeco de paja con un farol encendido. Mateo: «Marcos cinco, trece. Barranco.» La manada se despeña.",
+      "svgs": [
+        {
+          "id": "el-despenadero-exterior-planta",
+          "label": "El Despeñadero exterior planta",
+          "kind": "exterior",
+          "priority": 0,
+          "path": "./svgs/mision-04/el-despenadero-exterior-planta.svg",
+          "sizeKb": 49.6
+        },
+        {
+          "id": "work__ow-plan",
+          "label": "Planta open-world",
+          "kind": "referencia",
+          "priority": 2,
+          "path": "./svgs/mision-04/work__ow-plan.svg",
+          "sizeKb": 3622.2
+        },
+        {
+          "id": "work__ow-crop",
+          "label": "Recorte open-world",
+          "kind": "referencia",
+          "priority": 2,
+          "path": "./svgs/mision-04/work__ow-crop.svg",
+          "sizeKb": 3622.2
+        },
+        {
+          "id": "work__ow-wide",
+          "label": "Vista amplia open-world",
+          "kind": "referencia",
+          "priority": 2,
+          "path": "./svgs/mision-04/work__ow-wide.svg",
+          "sizeKb": 3622.2
+        }
+      ],
+      "assetsExisting": [
+        {
+          "id": "flipbooks.campfire-flame-loop",
+          "category": "flipbooks"
+        },
+        {
+          "id": "flipbooks.campfire-smoke-loop",
+          "category": "flipbooks"
+        },
+        {
+          "id": "models.snouted-demon",
+          "category": "models"
+        },
+        {
+          "id": "models.trumpet-fish-demon",
+          "category": "models"
+        },
+        {
+          "id": "props.bronze-bell",
+          "category": "props"
+        },
+        {
+          "id": "props.bronze-bell-cracked",
+          "category": "props"
+        },
+        {
+          "id": "props.cliff-edge",
+          "category": "props"
+        },
+        {
+          "id": "props.courtyard-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.dead-body-prop",
+          "category": "props"
+        },
+        {
+          "id": "props.dead-crops",
+          "category": "props"
+        },
+        {
+          "id": "props.fallen-dead",
+          "category": "props"
+        },
+        {
+          "id": "props.hanging-lantern-post",
+          "category": "props"
+        },
+        {
+          "id": "props.plank-stack",
+          "category": "props"
+        },
+        {
+          "id": "props.road-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.straw-bale",
+          "category": "props"
+        },
+        {
+          "id": "props.straw-dummy",
+          "category": "props"
+        },
+        {
+          "id": "props.wooden-fence",
+          "category": "props"
+        },
+        {
+          "id": "props.wooden-fence-broken",
+          "category": "props"
+        }
+      ],
+      "assetsMissing": [
+        {
+          "name": "Prop de corral con tranca móvil",
+          "note": "El corral está armado con cercas; falta compuerta interactuable para soltar la manada.",
+          "priority": "media"
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Descripción propuesta",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "Juan (protagonista, referencia de estado)",
+          "summary": "Rol:** el jugador. Mercenario que firma con una «J». En este bosque estrena el rifle (Historia base, cap. 3). No es NPC. · Estados relevantes para la misión:** · sigilo: se mueve por la ladera alta sin alertar a la manada."
+        },
+        {
+          "name": "Mateo, el cura",
+          "summary": "Rol:** aliado de la historia. Da la pista diegética («Marcos cinco, trece. Barranco.») y, según el borrador, queda con la cruz detrás de la manada cuando arranca la estampida. En el camino al norte Juan se entera de que se llama Mateo (Historia base). · Rutina:** acompaña al grupo como cualquier aliado de la historia. "
+        },
+        {
+          "name": "Aliados soldados del grupo (condicional, ver D7)",
+          "summary": "Rol:** los cuatro aliados con los que arranca el grupo (the-impulsive, the-superstitious, the-pragmatic, the-secret-coward en dialogue/persons.json). ARP-744 dice que un aliado ayuda a llevar tablas; ARP-786, que los aliados hablan bajo antes. · Estados:** espera_afuera (en la ladera, sin entrar al cercado), lleva_tabl"
+        },
+        {
+          "name": "Manada de demonios menores cuadrúpedos",
+          "summary": "Rol:** más de veinte bestias hocicudas con crestas de pez, sucias de barro y sangre, que anidan en el cercado y cortan la ruta norte (borrador). · Modelo: el proyecto propone usar un demonio del catálogo, sin modelar uno nuevo. Candidatos por nombre: models.snouted-demon (hocicudo) y models.trumpet-fish-demon (cresta d"
+        },
+        {
+          "name": "Rezagados cojos (2–3)",
+          "summary": "Rol:** los que quedan vivos arriba después de la caída; se rematan a mano (borrador, ARP-745). Pendiente D4. · Estados:** rezagado (cojea, lento), acorralado, muerto. · Reacciones:** atacan si el jugador se acerca, pero son pocos y se pueden pelear de frente."
+        },
+        {
+          "name": "Leñadores muertos (cadáveres, sin comportamiento)",
+          "summary": "Rol:** restos todavía frescos dentro o junto al cercado (borrador). Sirven de pista ambiental: la manada ya mató a gente armada de herramientas. · Estados:** ninguno. Pueden ser objeto que se mira (ver Borrador B). · Asset:** props.fallen-dead o props.dead-body-prop existen; hoy no hay ninguno puesto en logging-forest."
+        },
+        {
+          "name": "B1. Brecha oeste de la cerca — pen-gap-west",
+          "summary": "Asset:** props.wooden-fence-broken (abierta) → props.wooden-fence (tapada). · Clase:** recibe (smart object que recibe tablones). · Estados:** abierta → tapada."
+        },
+        {
+          "name": "B2. Brecha este de la cerca — pen-gap-east",
+          "summary": "Igual que B1. Si queda abierta, parte de la manada se escapa por ahí (ARP-745: «Si queda una brecha, van por la brecha»)."
+        },
+        {
+          "name": "B4. Tablón cargado",
+          "summary": "Asset: nuevo a crear** (tablón suelto en mano). Mientras tanto puede verse con una pieza de props.plank-stack. · Estados:** en_pila → en_mano → colocado. · Interacción:** soltar o colocar en una brecha. Si al jugador le pegan, lo suelta."
+        },
+        {
+          "name": "B5. Fardos de paja seca de la retaguardia — pen-bale-1..4",
+          "summary": "Asset:** props.straw-bale. Doodads ravine-bale-1 a ravine-bale-4. · Clase:** se prende y se apaga (primera quest que la necesita: la 04). · Estados:** seco → empapado (con aceite, D2) → prendido → quemado. Mojado no se prende (ARP-736)."
+        },
+        {
+          "name": "B6. Aceite de farol — lamp-oil",
+          "summary": "Asset: nuevo a crear** si es un objeto visible. Si es un recurso del farol del jugador, no necesita modelo. · Estados:** disponible → usado. · Interacción:** empapar fardos o el muñeco."
+        },
+        {
+          "name": "B7. Muñeco de paja con farol — straw-lure",
+          "summary": "Asset:** props.straw-dummy. Hay tres en el mapa, todos con lit: true. Hay que elegir cuál es el señuelo. · Clase:** se carga (objeto cargable que atrae, ARP-754). · Estados:** quieto → empapado → arrastrado → en_el_borde → ardiendo."
+        },
+        {
+          "name": "B8. Campana de bronce rajada — pen-bell",
+          "summary": "Asset:** props.bronze-bell-cracked. En el mapa, ravine-bell-1 usa props.bronze-bell. · Clase:** se acciona. · Estados:** quieta → sonando."
+        },
+        {
+          "name": "B9. Leñadores muertos — logger-corpses",
+          "summary": "Asset:** props.fallen-dead o props.dead-body-prop. No hay ninguno puesto hoy. · Clase:** se lee / se mira. · Estados:** sin_mirar → mirado."
+        },
+        {
+          "name": "B10. Borde del barranco — ravine-edge",
+          "summary": "Asset:** terreno; props.cliff-edge como apoyo visual. · Tipo:** zona de caída (ARP-745: la simulación es plana; el que entra, muere; la vista hace la caída). · Estados:** siempre activa para la manada."
+        },
+        {
+          "name": "B11. Rastrojo — pen-stubble",
+          "summary": "Asset:** props.dead-crops. · Estados:** seco → prendido → quemado. · Interacción:** prender (borrador: «prendés el rastrojo»)."
+        },
+        {
+          "name": "B12. Portillo trasero — pen-rear-gate",
+          "summary": "Asset:** props.wooden-fence-broken. · Rol:** entrada del camino al cercado, por donde Mateo queda detrás de la manada (plano del pipeline). No es una de las dos brechas laterales. · Estados:** abierto."
+        }
+      ],
+      "interactables": [
+        {
+          "name": "Descripción propuesta",
+          "assetId": "",
+          "summary": "Objeto interactuable documentado en borrador."
+        },
+        {
+          "name": "--",
+          "assetId": "",
+          "summary": "Objeto interactuable."
+        },
+        {
+          "name": "Brecha oeste",
+          "assetId": "props.wooden-fence-broken",
+          "summary": "props.wooden-fence-broken → props.wooden-fence · Ver nota de lados abajo · pen-gap-west · Sí"
+        },
+        {
+          "name": "Brecha este",
+          "assetId": "props.wooden-fence-broken",
+          "summary": "props.wooden-fence-broken → props.wooden-fence · Ver nota de lados abajo · pen-gap-east · Sí"
+        },
+        {
+          "name": "Pila de tablones",
+          "assetId": "props.plank-stack",
+          "summary": "props.plank-stack · ravine-planks-1 (y logging-camp-2-1 en el campamento) · pen-planks · Sí"
+        },
+        {
+          "name": "Tablón cargado",
+          "assetId": "",
+          "summary": "— · — · pieza en mano · Nuevo a crear (tablón suelto)"
+        },
+        {
+          "name": "Fardos de paja seca",
+          "assetId": "props.straw-bale",
+          "summary": "props.straw-bale · ravine-bale-1 … ravine-bale-4 · pen-bale-1..4 · Sí (falta variante prendida/quemada)"
+        },
+        {
+          "name": "Aceite de farol",
+          "assetId": "",
+          "summary": "— · — · lamp-oil · Nuevo a crear (o tratarlo como recurso sin modelo)"
+        },
+        {
+          "name": "Muñeco de paja",
+          "assetId": "props.straw-dummy",
+          "summary": "props.straw-dummy · ravine-dummy-1, ravine-dummy-2, ravine-dummy-3 (los tres con lit: true) · straw-lure · Sí"
+        },
+        {
+          "name": "Farol del muñeco",
+          "assetId": "props.hanging-lantern-post",
+          "summary": "props.hanging-lantern-post es un poste con farol, no un farol suelto · — · parte de straw-lure · Nuevo a crear si hace falta un farol suelto"
+        },
+        {
+          "name": "Campana de bronce rajada",
+          "assetId": "props.bronze-bell-cracked",
+          "summary": "props.bronze-bell-cracked · ravine-bell-1 usa props.bronze-bell (sin rajar) · pen-bell · Sí, pero en el mapa está la otra"
+        },
+        {
+          "name": "Viga y postes de la campana",
+          "assetId": "",
+          "summary": "— · — · parte de pen-bell · Nuevo a crear (o armado con postes existentes)"
+        },
+        {
+          "name": "Leñadores muertos",
+          "assetId": "props.fallen-dead",
+          "summary": "props.fallen-dead / props.dead-body-prop · ninguno puesto · logger-corpses · Sí"
+        },
+        {
+          "name": "Borde del barranco",
+          "assetId": "props.cliff-edge",
+          "summary": "props.cliff-edge (apoyo visual) · ninguno puesto junto al cercado · ravine-edge (zona de caída) · Sí"
+        },
+        {
+          "name": "Rastrojo",
+          "assetId": "props.dead-crops",
+          "summary": "props.dead-crops · ninguno puesto · pen-stubble · Sí"
+        },
+        {
+          "name": "Portillo trasero",
+          "assetId": "props.wooden-fence-broken",
+          "summary": "props.wooden-fence-broken · no identificado · pen-rear-gate · Sí"
+        },
+        {
+          "name": "Cruz de Mateo",
+          "assetId": "props.courtyard-cross",
+          "summary": "props.courtyard-cross / props.road-cross · — · escena por guion · Sí"
+        }
+      ],
+      "observerNotes": {
+        "events": [
+          "place.entered",
+          "object.changed",
+          "barrier.closed",
+          "object.used",
+          "unit.died",
+          "group.cleared",
+          "noise.made",
+          "herd.alerted",
+          "herd.stampeded",
+          "unit.fell",
+          "object.read"
+        ],
+        "stages": [
+          "Tramos",
+          "Etapas como datos (propuesta)",
+          "Tramo T1 · Mirar y cerrar",
+          "Tramo T2 · Preparar y disparar la estampida",
+          "Tramo T3 · Rematar rezagados"
+        ],
+        "sourceFiles": [
+          "mision-04/linear-fichas-y-logica-borrador.md"
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "number": "05",
+      "title": "Las Ruedas del Faraón",
+      "subtitle": "El Molino y el Barro — Manipulación de terreno",
+      "chapter": 2,
+      "chapterLabel": "Capítulo 2",
+      "act": "Acto II — El ingenio de los míseros",
+      "biblicalRef": "Éxodo 14:25.",
+      "classification": "Campo abierto",
+      "classificationTags": [
+        "Campo abierto"
+      ],
+      "classificationNote": "Se juega íntegramente en el mapa de mundo abierto.",
+      "region": "mill-bank",
+      "regions": [
+        "mill-bank"
+      ],
+      "opens": [
+        "logging-gap"
+      ],
+      "linearProjectId": "P-ARP-81",
+      "linearProjectName": "Quest 05 · Las Ruedas del Faraón",
+      "stillUrl": "https://res.cloudinary.com/igniukas/image/upload/v1798319977/public-assets/references/campana-quests/mision-05.jpg",
+      "description": "El vado seco del río está custodiado por tres Demonios Acorazados (enormes, lentos en el barro pero imparables cargando en suelo firme; embisten como toros y parten escudos).",
+      "playableStructure": [
+        "El camino directo al vado es un suicidio. Un sendero embarrado sube hacia un molino hidráulico viejo que retiene el agua estancada del arroyo en una presa de tablones podridos.",
+        "Encuentro absurdo/oscuro: Adentro vive Fermín, un molinero sordo y medio ciego que sigue moliendo huesos secos y corteza \"porque el duque cobra el diezmo el viernes\" (el duque murió hace tres semanas). Se niega a dejarte tocar la compuerta.",
+        "Resolución moral/táctica: Podés (a) traerle un saco de grano podrido de una choza cercana para distraerlo, (b) empujarlo/atarlo para abrir el dique sin matarlo, o (c) matarlo (tu escuadra pierde moral/fe y Marta te recrimina el resto del viaje).",
+        "Al reventar la compuerta con un hacha o un tiro a la traba, el agua negra inunda el cauce seco. Los demonios pesados quedan enterrados hasta las rodillas en el lodo (su velocidad cae al 25%, pierden la embestida), permitiéndote cruzar con el carrito por la pasarela alta o rematarlos con lanzas/tiros a distancia.",
+        "Knowledge check: En las orillas hay marcas de crecida y un cadáver de demonio viejo atrapado en el lodo seco con la lanza de un campesino clavada en la nuca: la prueba visual de que el barro los inmoviliza."
+      ],
+      "coreMechanic": "inundación controlada / barro profundo (destruir esclusa del molino)",
+      "challengeType": "terreno + dilema moral",
+      "knowledgeChecks": [],
+      "ramboTrap": "",
+      "dialogueSnippet": "",
+      "historiaBaseNotes": "Historia base (Capítulo 3): el vado seco está custodiado por tres demonios acorazados. Fermín, molinero sordo y medio ciego, sigue moliendo huesos secos y corteza porque el duque, muerto hacía tres semanas, cobraba el diezmo el viernes. Juan consigue abrir la compuerta, el agua inunda el cauce y los demonios quedan hundidos en el lodo.",
+      "svgs": [
+        {
+          "id": "vado-y-molino-exterior-planta",
+          "label": "Vado y Molino exterior planta",
+          "kind": "exterior",
+          "priority": 0,
+          "path": "./svgs/mision-05/vado-y-molino-exterior-planta.svg",
+          "sizeKb": 23.9
+        },
+        {
+          "id": "molino-interior-planta",
+          "label": "Molino interior planta",
+          "kind": "interior",
+          "priority": 1,
+          "path": "./svgs/mision-05/molino-interior-planta.svg",
+          "sizeKb": 19.2
+        }
+      ],
+      "assetsExisting": [
+        {
+          "id": "models.civilian",
+          "category": "models"
+        },
+        {
+          "id": "models.windmill-demon",
+          "category": "models"
+        },
+        {
+          "id": "props.broken-cart",
+          "category": "props"
+        },
+        {
+          "id": "props.burlap-sacks",
+          "category": "props"
+        },
+        {
+          "id": "props.cow-demon",
+          "category": "props"
+        },
+        {
+          "id": "props.dead-body-prop",
+          "category": "props"
+        },
+        {
+          "id": "props.fallen-dead",
+          "category": "props"
+        },
+        {
+          "id": "props.high-walkway",
+          "category": "props"
+        },
+        {
+          "id": "props.house-door",
+          "category": "props"
+        },
+        {
+          "id": "props.house-door-open",
+          "category": "props"
+        },
+        {
+          "id": "props.mill-gate",
+          "category": "props"
+        },
+        {
+          "id": "props.old-pike",
+          "category": "props"
+        },
+        {
+          "id": "props.palisade",
+          "category": "props"
+        },
+        {
+          "id": "props.ruined-hovel",
+          "category": "props"
+        },
+        {
+          "id": "props.turnip-sack",
+          "category": "props"
+        },
+        {
+          "id": "props.water-mill",
+          "category": "props"
+        },
+        {
+          "id": "textures.cold-mud",
+          "category": "textures"
+        },
+        {
+          "id": "textures.trampled-mud-relief",
+          "category": "textures"
+        }
+      ],
+      "assetsMissing": [
+        {
+          "name": "props.mill-gate-open (compuerta abierta)",
+          "note": "Falta estado abierto de la compuerta de la presa / molino (hoy existe props.mill-gate).",
+          "priority": "alta"
+        },
+        {
+          "name": "Palanca / mecanismo de compuerta interactuable",
+          "note": "Para accionar la inundación desde la pasarela alta o la presa.",
+          "priority": "media"
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Fermín, el molinero",
+          "summary": "Destino propuesto: actualizar ARP-787** «Fermín, sordo y medio ciego: sus diálogos y lo que se recuerda» (hito *2. Personajes y diálogos*), con enlace a ARP-755."
+        },
+        {
+          "name": "Nombre y rol",
+          "summary": "Nombre:** Fermín. · Rol:** molinero del molino hidráulico de arriba del vado (open-world/mill, «Molino de Fermín»). Es el obstáculo humano entre el jugador y la compuerta: no quiere que nadie la toque porque sigue moliendo para el diezmo del duque. · Canon (historia base):** «un molinero sordo y medio ciego que seguía "
+        },
+        {
+          "name": "Comportamiento",
+          "summary": "Rutina:** está junto a la tolva y la piedra, echando huesos secos y corteza. La rueda gira mientras la presa retiene agua (ARP-800: «el molino trabaja hasta que se corta el agua»). No sale del molino. · Sentidos: sordo, así que no reacciona a ruidos** (disparos, golpes, pasos). Medio ciego: solo nota a alguien si está "
+        },
+        {
+          "name": "Diálogos",
+          "summary": "Tono: crudo, corto, campesino de 1213. Fermín habla fuerte y a destiempo, como quien no se oye. Las líneas son propuestas para que Ignacio las lea (ARP-787 pide español e inglés). · | F10 | Opcional (ARP-787): alguien descubrió que el duque murió y se lo dice | Juan o aliado | «El duque murió hace tres semanas, viejo.»"
+        },
+        {
+          "name": "Los tres Demonios Acorazados",
+          "summary": "Destino propuesto: actualizar ARP-746** «Los tres demonios con armadura en el vado» (hito *1. Se juega con bloques grises*)."
+        },
+        {
+          "name": "Acompañantes: Mateo y los aliados",
+          "summary": "Destino propuesto: nota dentro de ARP-787** (ya pide que «los aliados opinan distinto»). No hace falta un issue nuevo. · Mateo, el cura.** Canon: acompaña a Juan en el camino al norte (historia base, capítulo 3). Rol en M05: presencia y comentarios. No se lo escolta (Sistemas de misiones.md: «el cura no se escolta»). N"
+        },
+        {
+          "name": "En ARP-787 (agregar al final de la descripción)",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "Ficha — Fermín",
+          "summary": "Rol:** molinero sordo y medio ciego del molino de arriba del vado. Se planta delante de la compuerta porque sigue moliendo para el diezmo del duque, que murió hace tres semanas. · Sentidos:** no reacciona a ruidos. Solo nota a quien tiene cerca y delante. · Estados:** moliendo → custodiando → distraído (saco depositado"
+        },
+        {
+          "name": "Líneas propuestas",
+          "summary": "> ⚠ Nombre de la bandera: mill.fermin (ARP-755, ARP-787) o fermin.fate (Tech notes 2). Unificar."
+        },
+        {
+          "name": "En ARP-746 (agregar al final de la descripción)",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "Ficha — Los tres Demonios Acorazados",
+          "summary": "Grupo:** ford-armored (apariciones ford-armored-1..3, ids propuestos). · Estados:** custodiando → embistiendo (alguien entra al cauce seco) → hundido (cauce en barro: 25 % de velocidad, sin embestida, nuca expuesta) → muerto. · No persiguen lejos:** si el grupo sube al molino, vuelven al puesto."
+        }
+      ],
+      "interactables": [
+        {
+          "name": "Convenciones del repo que usan estas fichas",
+          "assetId": "props.mill-gate",
+          "summary": "Un smart object es un doodad con estado (Tech notes 5). Cambiar de estado emite objectChanged y el observer publica object.changed con sujeto objeto:estado. Una quest puede cambiarlo con object.set. · Usar, leer y romper publican object.used, object.read y object.changed (ARP-724). · Los objetos que se cargan siguen el"
+        },
+        {
+          "name": "Doodad",
+          "assetId": "",
+          "summary": "Modelo · Nota"
+        },
+        {
+          "name": "--",
+          "assetId": "",
+          "summary": "Objeto interactuable."
+        },
+        {
+          "name": "watermill-1",
+          "assetId": "props.water-mill",
+          "summary": "props.water-mill · El molino"
+        },
+        {
+          "name": "mill-gate-1",
+          "assetId": "props.mill-gate",
+          "summary": "props.mill-gate · Junto al molino (−245, −201)"
+        },
+        {
+          "name": "ford-gate-1",
+          "assetId": "props.mill-gate",
+          "summary": "props.mill-gate · Junto al vado (−202, −71). Hay que decidir cuál de las dos es la compuerta de la presa."
+        },
+        {
+          "name": "ford-walkway-1",
+          "assetId": "props.high-walkway",
+          "summary": "props.high-walkway · Pasarela alta sobre el vado"
+        },
+        {
+          "name": "mill-sacks",
+          "assetId": "props.burlap-sacks",
+          "summary": "props.burlap-sacks · Sacos junto al molino"
+        },
+        {
+          "name": "mill-yard-3-1",
+          "assetId": "props.burlap-sacks",
+          "summary": "props.burlap-sacks · Sacos en el patio de grano (mill-yard)"
+        },
+        {
+          "name": "mill-yard-4-1",
+          "assetId": "props.turnip-sack",
+          "summary": "props.turnip-sack · Saco de nabos en el patio de grano"
+        },
+        {
+          "name": "mill-camp-1-1",
+          "assetId": "props.ruined-hovel",
+          "summary": "props.ruined-hovel · Choza en ruinas al oeste"
+        },
+        {
+          "name": "ford-stake-1..7",
+          "assetId": "props.palisade",
+          "summary": "props.palisade · Estacas con closes: \"ford\": la barrera del paso ford"
+        },
+        {
+          "name": "Compuerta de la presa y su traba",
+          "assetId": "props.mill-gate",
+          "summary": "Asset: props.mill-gate (existe). Estado abierto: Asset nuevo a crear** (props.mill-gate-open es solo un nombre de ejemplo en Tech notes 5; mientras falte, se muestra el mismo modelo corrido o escondido). · Doodad:** mill-gate-1 o ford-gate-1 (decidir). Id smart propuesto por Tech notes 5: mill-sluice. · Clase:** se acc"
+        },
+        {
+          "name": "Saco de grano podrido",
+          "assetId": "props.burlap-sacks",
+          "summary": "Asset: base existente props.burlap-sacks o props.turnip-sack. Saco de grano podrido reconocible (manchas, hongos, grano negro asomando): Asset nuevo a crear** si se quiere distinguirlo. · Dónde:** la choza cercana del borrador. Candidatos del mapa: mill-camp-1-1 (props.ruined-hovel) o el patio de grano mill-yard. El pl"
+        },
+        {
+          "name": "Tolva y piedra de moler",
+          "assetId": "props.water-mill",
+          "summary": "Asset: forma parte de props.water-mill o Asset nuevo a crear** (tolva de madera con huesos y corteza). Id propuesto: fermin-hopper (Tech notes 2). · Estados:** huesos (inicio) → full (con el saco de grano; nombre de estado tomado de Tech notes 2: fermin-hopper:full). · Interacción:** depositar el saco cargado. Inspecci"
+        },
+        {
+          "name": "Fermín como objeto de empujar o atar",
+          "assetId": "",
+          "summary": "Asset: Fermín es una unidad (ver ficha 1 en 01-fichas-npcs.md). Para atarlo hace falta una atadura: soga, Asset nuevo a crear** (no hay soga en el manifest), o se ata con lo que lleve puesto sin objeto nuevo. Decisión de Ignacio. · Estados:** los de la ficha 1 (apartado, atado). Tech notes 2 usa fermin:tied. · Interacc"
+        },
+        {
+          "name": "Cadáver del demonio viejo en el lodo seco, con la lanza campesina",
+          "assetId": "props.dead-body-prop",
+          "summary": "Asset: Asset nuevo a crear** (demonio viejo hundido hasta el pecho en barro seco y agrietado, lanza clavada en la nuca). Referencias existentes que no alcanzan solas: props.dead-body-prop, props.fallen-dead, props.old-pike (la pica podría combinarse). · Dónde:** orilla oeste del cauce (plano de diseño local). ARP-746: "
+        },
+        {
+          "name": "Marcas de crecida",
+          "assetId": "",
+          "summary": "Asset: Asset nuevo a crear** (franja de barro seco y restos colgados en la orilla y en los postes, a la altura de la rodilla o más). No es un modelo del manifest. · Dónde:** ambas orillas del cauce. · Clase:** se lee (opcional; puede ser solo visual)."
+        },
+        {
+          "name": "Pasarela alta",
+          "assetId": "props.high-walkway",
+          "summary": "Asset:** props.high-walkway (existe). Doodad ford-walkway-1. · Estados:** siempre igual; no cambia. · Interacción:** caminar por encima. No es un uso con tecla."
+        },
+        {
+          "name": "Carro",
+          "assetId": "props.broken-cart",
+          "summary": "Asset: no hay modelo de carro entero en el manifest (props.broken-cart es un carro roto, doodad mill-yard-5-1, decorado). El carro jugable es el de ARP-742 (Quest 02): «una unidad que no pelea, con un lugar de carga». Modelo del carro jugable: a confirmar / asset nuevo si falta**. · Estados:** siguiendo al grupo / espe"
+        },
+        {
+          "name": "Puerta y acceso al molino",
+          "assetId": "props.house-door",
+          "summary": "Asset:** props.house-door / props.house-door-open existen. El plano de diseño local marca la puerta como portal de transición a un interior aparte. · Estados:** cerrada → abierta, o portal directo. · Interacción:** abrir / entrar."
+        },
+        {
+          "name": "Barrera del paso del vado",
+          "assetId": "props.palisade",
+          "summary": "Asset:** props.palisade, doodads ford-stake-1..7 con closes: \"ford\". · Estados:** cerrada al empezar → abierta. · Interacción:** ninguna directa. La abre la quest."
+        },
+        {
+          "name": "Zona de suelo del cauce (no es un objeto, pero tiene estados)",
+          "assetId": "textures.cold-mud",
+          "summary": "Asset:** textures.cold-mud y textures.trampled-mud-relief existen para el barro. El agua es un plano con material (ARP-800). · Estados:** seca → inundada → barro (ARP-737). Opcional: barro-seco para que el carro cruce por el cauce (ARP-767). · Efectos:** en barro, velocidad al 25 % y sin embestir ni rodar, para todos. "
+        },
+        {
+          "name": "Compuerta y traba (mill-sluice)",
+          "assetId": "props.mill-gate",
+          "summary": "props.mill-gate (abierta: nuevo) · closed → open · Hacha o tiro a la traba; o la abre Fermín si se lo ayudó · Sale el agua, el cauce queda en barro, la rueda se para"
+        }
+      ],
+      "observerNotes": {
+        "events": [
+          "mill.fermin",
+          "object.set",
+          "fermin.fate",
+          "object.changed",
+          "object.used",
+          "object.read",
+          "cargo.delivered",
+          "barrier.open"
+        ],
+        "stages": [],
+        "sourceFiles": [
+          "mision-05/linear-specs/01-fichas-npcs.md",
+          "mision-05/linear-specs/02-fichas-interactuables.md"
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "number": "06",
+      "title": "Las Tres Piezas de la Ira",
+      "subtitle": "Ensamblar el Cañón — Herramienta única",
+      "chapter": 2,
+      "chapterLabel": "Capítulo 2",
+      "act": "Acto II — El ingenio de los míseros",
+      "biblicalRef": "1 Samuel 17 / Josué 6.",
+      "classification": "Campo abierto",
+      "classificationTags": [
+        "Campo abierto"
+      ],
+      "classificationNote": "Se juega íntegramente en el mapa de mundo abierto.",
+      "region": "timber-valley",
+      "regions": [
+        "timber-valley"
+      ],
+      "opens": [
+        "ford"
+      ],
+      "linearProjectId": "P-ARP-82",
+      "linearProjectName": "Quest 06 · Las Tres Piezas de la Ira",
+      "stillUrl": "https://res.cloudinary.com/igniukas/image/upload/v1798319978/public-assets/references/campana-quests/mision-06.jpg",
+      "description": "En la encrucijada de la Ermita Quemada acampa El Muro de Carne (un Gran Demonio descomunal de piel calcificada como piedra volcánica). En el camino hay seis soldados empalados con sus espadas partidas: el acero normal rebota y el arcabuz apenas le arranca chispas.",
+      "playableStructure": [
+        "Un artillero moribundo en una zanja explica que una columna militar traía una culebrina ligera de bronce (cañón de campaña); la caravana fue masacrada y las piezas quedaron en 3 zonas:",
+        "1. El Tubo de Bronce: hundido en el carro volcado de la barranca (pesa una barbaridad: cargarlo entre dos o subirlo al carrito relicario de Mateo).",
+        "2. La Cureña y Eje: en la herrería en ruinas al oeste, rodeada de poseídos y trampas de hierro.",
+        "3. Barril de Pólvora Seca + Bala de Hierro: en la bodega subterránea del fortín quemado (Mateo puede bendecir la bala antes de cargarla).",
+        "Armado y disparo: Llevás las tres piezas a la loma que domina la encrucijada, montás el cañón, cargás pólvora + bala y atraés al gigante al ángulo de tiro usando a un aliado como cebo o el farol. Prendés la mecha lenta (3 segundos) y lo partís al medio de un solo cañonazo."
+      ],
+      "coreMechanic": "herramienta única ensamblable (cañón) + transporte en carrito + pólvora seca",
+      "challengeType": "logística + boss imposible a espada",
+      "knowledgeChecks": [
+        "Pólvora mojada: Si cruzás el arroyo cargando el barril sin el rodeo por el puente de piedra roto, el barril se humedece y la mecha hace \"pssssh\" y falla. Hay que revisar la pólvora o secarla en un brasero.",
+        "Retroceso y puntería: Si no calzás las ruedas de la cureña con piedras/cuñas, el cañón se ladea y el tiro pasa rozando (solo lo hiere y obliga a recargar bajo persecución).",
+        "Nota absurda: Cuando el gigante explota, todos quedan sordos dos segundos. Mateo: \"Eso no está en la Biblia. Pero funcionó.\""
+      ],
+      "ramboTrap": "Pelearle cuerpo a cuerpo o vaciar las balas de arcabuz.",
+      "dialogueSnippet": "",
+      "historiaBaseNotes": "Decisión de Ignacio 2026-12-22: el demonio de la misión 06 es el demonio gigante, el cañonazo lo hiere y logra escapar. NO lo parte al medio.\nHistoria base (Capítulo 3): el pueblo maderero, Maderópolis, está cercado y casi vacío; un demonio gigante ronda la zona. El capitán a cargo del cañón tiene pocos hombres y poca pólvora, y al gigante no se le puede apuntar mientras se mueve. Piezas repartidas: tubo de bronce en un carro volcado de la barranca, cureña y eje en una herrería en ruinas, pólvora seca y bala en la bodega de un fortín quemado. Juan las lleva a la loma; Mateo bendice la bala. Un carpintero propone hacer caer el árbol más grande para inmovilizarlo. Mateo bendice el árbol mientras Juan contiene demonios. Juan busca en el aserradero las herramientas del carpintero. Condición del carpintero: que nadie deje que se lo comieran vivo. El chirrido atrae al gigante; Juan le dispara en la cara para llevarlo a la línea de caída. El árbol le aplasta el lomo. El cañón le arranca un pedazo del costado. El monstruo se zafa y huye sangrando. No murió. Desvío opcional 2, El Campanero de los Tres Dedos.\nCapítulo 3 de quests (el árbol): el pueblo explica el monstruo gigante; el carpintero propone serruchar un árbol y le falta una sierra; el jugador la busca peleando mini jefes; el carpintero tumba el árbol; el demonio queda inmovilizado y recibe un cañonazo que lo daña pero no lo mata. Abierto: la sierra es objeto de misión (RF-CAR-02), se carga con las dos manos; quién dispara el cañón; bendición opcional del pueblo (RF-CAM-08).",
+      "svgs": [
+        {
+          "id": "maderopolis-exterior-planta",
+          "label": "Maderópolis exterior planta",
+          "kind": "exterior",
+          "priority": 0,
+          "path": "./svgs/mision-06/maderopolis-exterior-planta.svg",
+          "sizeKb": 65.9
+        },
+        {
+          "id": "bodega-fortin-interior-planta",
+          "label": "Bodega fortin interior planta",
+          "kind": "interior",
+          "priority": 1,
+          "path": "./svgs/mision-06/bodega-fortin-interior-planta.svg",
+          "sizeKb": 29.8
+        }
+      ],
+      "assetsExisting": [
+        {
+          "id": "flipbooks.cannon-muzzle",
+          "category": "flipbooks"
+        },
+        {
+          "id": "flipbooks.cannon-residual-smoke",
+          "category": "flipbooks"
+        },
+        {
+          "id": "flipbooks.cannon-smoke",
+          "category": "flipbooks"
+        },
+        {
+          "id": "flipbooks.cannon-sparks",
+          "category": "flipbooks"
+        },
+        {
+          "id": "props.broken-cart",
+          "category": "props"
+        },
+        {
+          "id": "props.burnt-fort",
+          "category": "props"
+        },
+        {
+          "id": "props.caltrops",
+          "category": "props"
+        },
+        {
+          "id": "props.cannon",
+          "category": "props"
+        },
+        {
+          "id": "props.cannon-axle",
+          "category": "props"
+        },
+        {
+          "id": "props.cannon-barrel",
+          "category": "props"
+        },
+        {
+          "id": "props.cannon-carriage",
+          "category": "props"
+        },
+        {
+          "id": "props.cannonball",
+          "category": "props"
+        },
+        {
+          "id": "props.carpenter-tools",
+          "category": "props"
+        },
+        {
+          "id": "props.cask",
+          "category": "props"
+        },
+        {
+          "id": "props.dead-body-prop",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-brazier",
+          "category": "props"
+        },
+        {
+          "id": "props.fallen-dead",
+          "category": "props"
+        },
+        {
+          "id": "props.great-tree",
+          "category": "props"
+        },
+        {
+          "id": "props.great-tree-fallen",
+          "category": "props"
+        },
+        {
+          "id": "props.impaled-dead",
+          "category": "props"
+        },
+        {
+          "id": "props.impaled-dead-b",
+          "category": "props"
+        },
+        {
+          "id": "props.iron-brazier",
+          "category": "props"
+        },
+        {
+          "id": "props.loose-rocks",
+          "category": "props"
+        },
+        {
+          "id": "props.loose-rocks-b",
+          "category": "props"
+        },
+        {
+          "id": "props.loose-rocks-c",
+          "category": "props"
+        },
+        {
+          "id": "props.old-stone-bridge",
+          "category": "props"
+        },
+        {
+          "id": "props.palisade",
+          "category": "props"
+        },
+        {
+          "id": "props.powder-keg",
+          "category": "props"
+        },
+        {
+          "id": "props.refugee-cabin",
+          "category": "props"
+        },
+        {
+          "id": "props.road-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.standing-torch",
+          "category": "props"
+        },
+        {
+          "id": "props.tin-crosses",
+          "category": "props"
+        },
+        {
+          "id": "props.wheel-wedge",
+          "category": "props"
+        }
+      ],
+      "assetsMissing": [
+        {
+          "name": "Cañón ensamblado completo (estado final)",
+          "note": "Existen piezas separadas (barrel, carriage, axle); falta variante ensamblada disparable.",
+          "priority": "media"
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Juan",
+          "summary": "Nombre y rol: Juan, el mercenario que firma con una «J». Es el protagonista que controla el jugador. Recupera las tres piezas, trae las herramientas del carpintero, contiene a los demonios mientras Mateo bendice, atrae al gigante con un tiro en la cara, corre a la loma y da la señal** del cañonazo (ARP-775: «El jugador"
+        },
+        {
+          "name": "Mateo",
+          "summary": "Nombre y rol:** Mateo, el cura. Bendice la bala de hierro en la loma, bendice el árbol grande mientras Juan contiene a los demonios que atrae la oración y, al final, bendice una por una las cruces de madera que arma el carpintero. · Comportamiento:** · No se escolta.** Aparece por guion en el lugar de cada bendición y "
+        },
+        {
+          "name": "Capitán del cañón",
+          "summary": "Nombre y rol: capitán a cargo del cañón en Maderópolis. Tiene «pocos hombres y poca pólvora» y sabe que al gigante «no se le podía apuntar mientras se moviera entre el monte». Explica qué falta y dónde puede estar cada pieza. Propuesta:** es quien dispara cuando Juan da la señal desde la loma (encaja con ARP-775). Qued"
+        },
+        {
+          "name": "Artilleros del capitán",
+          "summary": "Nombre y rol:** los pocos hombres que le quedan al capitán. Ayudan a montar el cañón en la loma y lo sirven cuando llega la señal. No tienen nombre en ninguna fuente. · Comportamiento:** · Rutina: en la loma o junto al capitán. No siguen al jugador y no se escoltan."
+        },
+        {
+          "name": "Carpintero de Maderópolis",
+          "summary": "Nombre y rol:** carpintero del pueblo. Propone hacer caer el árbol más grande del claro sobre el gigante para inmovilizarlo y dejarlo a tiro de cañón. Le faltan sus herramientas, que están en el aserradero abandonado. Pone una condición: «que nadie dejara que se lo comieran vivo». Al final arma cruces de madera. · Comp"
+        },
+        {
+          "name": "Aserradores",
+          "summary": "Nombre y rol: ayudantes que terminan el corte del árbol. Solo aparecen en Linear (ARP-768: «Los aserradores terminan cuando el gigante está debajo»).** La historia base y el Capítulo 3 dicen que tala el carpintero. · Comportamiento (si se mantienen):** acompañan al carpintero en el árbol; terminan el corte cuando el gi"
+        },
+        {
+          "name": "Gente de Maderópolis",
+          "summary": "Nombre y rol:** los pocos vecinos que quedan en el pueblo cercado. Trabajan, y cambian cuando se escucha al gigante (ARP-792). En el Capítulo 3, «los NPC explican que hay un monstruo gigante». · Comportamiento:** · Rutina: tareas del pueblo (leña, taller, casas). Reusar modelos e IA de los civiles del fuerte (ARP-792)."
+        },
+        {
+          "name": "Soldados refugiados de la cabaña",
+          "summary": "Nombre y rol:** soldados refugiados en una cabaña del bosque. Después del cañonazo, Juan y Mateo los buscan y los llevan de vuelta al pueblo (historia base). Cuentan de dónde vienen (ARP-792). · Comportamiento:** · Rutina: escondidos en la cabaña (refugee-cabin)."
+        },
+        {
+          "name": "Demonio gigante",
+          "summary": "Nombre y rol:** el demonio gigante que ronda Maderópolis. Es el mismo gigante que vuelve en las quests 09, 10, 11 y 12 con las heridas que le dejaron (ARP-738). En esta misión recibe la herida del árbol en el lomo y la del costado (flag giant.side). · Comportamiento:** · Antes de la tala: ronda el monte; se lo escucha "
+        },
+        {
+          "name": "Poseídos del valle y del aserradero (mini jefes)",
+          "summary": "Nombre y rol:** poseídos que custodian las piezas y el aserradero. El Capítulo 3 pide «mini jefes» en el camino a la sierra: breeds más fuertes que los demonios comunes. El borrador suma poseídos y «trampas de hierro» en la herrería. · Datos del mapa (timber-valley.json):** packs timberland-possessed-8 a 13 (pack sawmi"
+        },
+        {
+          "name": "Desvío opcional 2 — Aldeano de la ermita, Campanero de los Tres Dedos y poseído del campanario",
+          "summary": "Aldeano de la ermita.** Rol: pide a Juan que mate al campanero, un viejo deforme que, según él, recita latín de noche desde el campanario (historia base). Comportamiento: quieto junto a la ermita; ofrece la acusación. Su pedido no decide nada por sí solo. · Campanero de los Tres Dedos.** Rol: viejo deforme, el único qu"
+        },
+        {
+          "name": "Artillero moribundo de la zanja (solo borrador)",
+          "summary": "Nombre y rol:** en el borrador, un artillero moribundo escondido en una zanja explica que la columna traía una culebrina de bronce y dónde quedaron las piezas. · Contraste: la historia base y Linear ponen esa explicación en boca del capitán** en Maderópolis. Propuesta: no sumarlo, salvo que Ignacio quiera un rastro en "
+        }
+      ],
+      "interactables": [
+        {
+          "name": "Cómo leer las fichas",
+          "assetId": "",
+          "summary": "ID de asset: id exacto de src/content/assets/manifest.json en IgnacioBarocchi/demons-must-die. Si no existe, dice NUEVO — por crear**. · Doodad en el mapa:** id del prop en src/content/scenarios/open-world/regions/timber-valley.json, cuando está puesto. · Clase smart:** clase de smart object según *Tech notes 5* (se ca"
+        },
+        {
+          "name": "--",
+          "assetId": "",
+          "summary": "Objeto interactuable."
+        },
+        {
+          "name": "Tubo de bronce",
+          "assetId": "props.cannon-barrel",
+          "summary": "props.cannon-barrel · Ojo: smithy-barrel-1 está en la herrería; ver nota · Se carga"
+        },
+        {
+          "name": "Carro volcado de la barranca",
+          "assetId": "props.broken-cart",
+          "summary": "props.broken-cart · cart-wreck-1 · Recibe / decorado"
+        },
+        {
+          "name": "Carro de transporte",
+          "assetId": "",
+          "summary": "NUEVO — por crear (el carro de ARP-742) · — · Recibe"
+        },
+        {
+          "name": "Cureña",
+          "assetId": "props.cannon-carriage",
+          "summary": "props.cannon-carriage · Ojo: cart-carriage-1 está en el carro volcado; ver nota · Se carga"
+        },
+        {
+          "name": "Eje",
+          "assetId": "props.cannon-axle",
+          "summary": "props.cannon-axle · smithy-axle-1 (herrería) · Se carga"
+        },
+        {
+          "name": "Barril de pólvora seca",
+          "assetId": "props.powder-keg",
+          "summary": "props.powder-keg · burnt-keg-1, burnt-keg-2 (fortín quemado) · Se carga"
+        },
+        {
+          "name": "Pólvora de repuesto",
+          "assetId": "props.powder-keg",
+          "summary": "props.powder-keg · valley-supply-convoy-5-1 (convoy de suministros) · Se carga"
+        },
+        {
+          "name": "Brasero de secado",
+          "assetId": "props.iron-brazier",
+          "summary": "props.iron-brazier · town-brazier (pueblo), valley-supply-convoy-8-1, roadside-timber-valley-1 · Se prende"
+        },
+        {
+          "name": "Bala de hierro",
+          "assetId": "props.cannonball",
+          "summary": "props.cannonball · burnt-balls-1, burnt-balls-2 (fortín) · Se carga / se bendice"
+        },
+        {
+          "name": "Cuñas para las ruedas",
+          "assetId": "props.wheel-wedge",
+          "summary": "props.wheel-wedge · hill-wedge-1, hill-wedge-2 (loma) · Se carga / se acciona"
+        },
+        {
+          "name": "Piedras para calzar",
+          "assetId": "props.loose-rocks",
+          "summary": "props.loose-rocks, props.loose-rocks-b, props.loose-rocks-c · cart-rocks-*, hill-boulder-1 · Se carga (si se usan)"
+        },
+        {
+          "name": "Cañón armado en la loma",
+          "assetId": "props.cannon",
+          "summary": "props.cannon · hill-cannon-1 · Recibe / se acciona"
+        },
+        {
+          "name": "Puesto de señal",
+          "assetId": "",
+          "summary": "NUEVO — por crear · — · Se acciona"
+        },
+        {
+          "name": "Mecha",
+          "assetId": "",
+          "summary": "NUEVO — por crear (si se muestra) · — · Se acciona"
+        },
+        {
+          "name": "Herramientas del carpintero (incluye la sierra)",
+          "assetId": "props.carpenter-tools",
+          "summary": "props.carpenter-tools · sawmill-tools-1, sawmill-tools-2 (aserradero) · Se carga"
+        },
+        {
+          "name": "Sierra suelta",
+          "assetId": "",
+          "summary": "NUEVO — por crear (si se separa de las herramientas) · — · Se carga"
+        },
+        {
+          "name": "Árbol grande",
+          "assetId": "props.great-tree",
+          "summary": "props.great-tree / props.great-tree-fallen · clearing-tree-1 / clearing-fallen-tree-1 · Se acciona / se bendice"
+        },
+        {
+          "name": "Sombra de caída",
+          "assetId": "",
+          "summary": "NUEVO — por crear (decal o marca en el suelo) · — · Trigger"
+        },
+        {
+          "name": "Arroyo y puente de piedra roto",
+          "assetId": "props.old-stone-bridge",
+          "summary": "props.old-stone-bridge (existe, pero en la región old-bridge) · No hay puente ni arroyo en timber-valley · Trigger de agua"
+        },
+        {
+          "name": "Abrojos de la herrería",
+          "assetId": "props.caltrops",
+          "summary": "props.caltrops · smithy-caltrops-1, smithy-caltrops-2 · Peligro"
+        },
+        {
+          "name": "Cruces de madera",
+          "assetId": "props.tin-crosses",
+          "summary": "props.tin-crosses o props.road-cross (no hay cruz de madera propia) · — · Se bendice"
+        },
+        {
+          "name": "Cabaña de refugiados",
+          "assetId": "props.refugee-cabin",
+          "summary": "props.refugee-cabin · refugeecabin-1 · Lugar / trigger"
+        }
+      ],
+      "observerNotes": {
+        "events": [],
+        "stages": [],
+        "sourceFiles": [
+          "mision-06/linear-specs/01-fichas-npcs.md",
+          "mision-06/linear-specs/02-fichas-interactuables.md",
+          "mision-06/linear-specs/00-plan-linear.md"
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "number": "07",
+      "title": "El Chivo de Azazel",
+      "subtitle": "La Aldea que Sacrifica Inocentes",
+      "chapter": 2,
+      "chapterLabel": "Capítulo 2",
+      "act": "Acto III — La miseria humana",
+      "biblicalRef": "Levítico 16:8–10.",
+      "classification": "Campo abierto",
+      "classificationTags": [
+        "Campo abierto"
+      ],
+      "classificationNote": "Se juega íntegramente en el mapa de mundo abierto.",
+      "region": "valdelodo",
+      "regions": [
+        "valdelodo"
+      ],
+      "opens": [
+        "valley-north-gap",
+        "fort-shortcut"
+      ],
+      "linearProjectId": "P-ARP-83",
+      "linearProjectName": "Quest 07 · El Chivo de Azazel",
+      "stillUrl": "https://res.cloudinary.com/igniukas/image/upload/v1798319979/public-assets/references/campana-quests/mision-07.jpg",
+      "description": "Llegás a Valdelodo, una aldea sin bendecir que inexplicablemente sigue habitada. Nadie sonríe. En la plaza hay un poste con cadenas limpias y un farol colgado encima. Un viejo alcalde obeso te ofrece sopa caliente y cama seca... mientras sus vecinos atrancan el portón detrás del carrito. - La verdad oscura: Cada noche atan a un forastero, a un mendigo o a un niño enfermo al poste con el farol encendido para que el Acechador del Bosque (ciego al sonido leve pero obsesionado con la luz y la sangre) se lleve esa presa. Esta noche te toca a vos — o a Mateo.",
+      "playableStructure": [
+        "Te despiertan golpes en la puerta: se llevaron al cautivo de esa noche (un chico mudo o uno de tus reclutas si bajaste la guardia) al poste.",
+        "Mecánica nueva — Control de oscuridad: Apagás todos los faroles (Lantern=0, Cart=0), navegás usando solo las rendijas de luz de las casas y la memoria espacial."
+      ],
+      "coreMechanic": "apagar faroles / sigilo por luz y olor + conflicto con humanos desesperados",
+      "challengeType": "sigilo / moral oscura",
+      "knowledgeChecks": [
+        "En la casa del sacristán muerto hay una nota: \"La bestia no busca almas; busca grasa quemada y sangre tibia. Si el poste brilla y huele, no mira las casas.\"",
+        "Podés liberar al cautivo en silencio, atar al poste el cadáver de una víctima anterior de la aldea, con una antorcha, y escapar con el carrito apagado mientras el Acechador devora el señuelo.",
+        "Alternativa violenta: prender fuego las casas de los aldeanos para romper el encierro — te salva la noche, pero Marta/Mateo quedan marcados por el horror y el campamento se entera."
+      ],
+      "ramboTrap": "",
+      "dialogueSnippet": "",
+      "historiaBaseNotes": "Historia base (Capítulo 4): en Maderópolis hay un convento de monjas eruditas que solo hablan con aforismos. En el camino, Juan llega a Valdelodo, aldea sin bendecir donde cada noche ataban a un forastero a un poste para que se lo llevara un demonio del bosque. Juan libera al cautivo y ata al poste el cadáver de una víctima anterior, con una antorcha, para escapar mientras el demonio devora el señuelo.",
+      "svgs": [
+        {
+          "id": "valdelodo-planta",
+          "label": "Valdelodo planta",
+          "kind": "exterior",
+          "priority": 0,
+          "path": "./svgs/mision-07/valdelodo-planta.svg",
+          "sizeKb": 82.0
+        },
+        {
+          "id": "valdelodo-interiores-planta",
+          "label": "Valdelodo interiores planta",
+          "kind": "interior",
+          "priority": 1,
+          "path": "./svgs/mision-07/valdelodo-interiores-planta.svg",
+          "sizeKb": 21.3
+        }
+      ],
+      "assetsExisting": [
+        {
+          "id": "models.civilian",
+          "category": "models"
+        },
+        {
+          "id": "models.gaunt-demon",
+          "category": "models"
+        },
+        {
+          "id": "models.human",
+          "category": "models"
+        },
+        {
+          "id": "models.long-nosed-demon",
+          "category": "models"
+        },
+        {
+          "id": "models.mossy-demon",
+          "category": "models"
+        },
+        {
+          "id": "props.broken-bed",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-cart",
+          "category": "props"
+        },
+        {
+          "id": "props.clay-jug",
+          "category": "props"
+        },
+        {
+          "id": "props.dead-body-prop",
+          "category": "props"
+        },
+        {
+          "id": "props.dead-crops",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-shackles",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-gate",
+          "category": "props"
+        },
+        {
+          "id": "props.hanging-lantern-post",
+          "category": "props"
+        },
+        {
+          "id": "props.house-door",
+          "category": "props"
+        },
+        {
+          "id": "props.house-door-open",
+          "category": "props"
+        },
+        {
+          "id": "props.mill-gate",
+          "category": "props"
+        },
+        {
+          "id": "props.old-pike",
+          "category": "props"
+        },
+        {
+          "id": "props.palisade",
+          "category": "props"
+        },
+        {
+          "id": "props.paper-sheet",
+          "category": "props"
+        },
+        {
+          "id": "props.plaza-post",
+          "category": "props"
+        },
+        {
+          "id": "props.shrouded-corpses",
+          "category": "props"
+        },
+        {
+          "id": "props.standing-torch",
+          "category": "props"
+        },
+        {
+          "id": "props.table-bench",
+          "category": "props"
+        },
+        {
+          "id": "props.tin-crosses",
+          "category": "props"
+        },
+        {
+          "id": "props.turnip-sack",
+          "category": "props"
+        },
+        {
+          "id": "props.village-house",
+          "category": "props"
+        },
+        {
+          "id": "props.village-house-b",
+          "category": "props"
+        },
+        {
+          "id": "props.wall-torch",
+          "category": "props"
+        },
+        {
+          "id": "props.wayside-shrine",
+          "category": "props"
+        }
+      ],
+      "assetsMissing": [
+        {
+          "name": "Cadenas interactuables para el poste de Valdelodo",
+          "note": "Prioritario: props.plaza-post existe pero sin cadenas/grilletes rompibles.",
+          "priority": "alta"
+        }
+      ],
+      "npcs": [
+        {
+          "name": "NPC 1 — Don Ramiro (El Alcalde de Valdelodo)",
+          "summary": "ID sugerido:** valdelodo-mayor · Asset / Modelo:** models.civilian (variante corpulenta/mayor si existe en pulido de ARP-802; bloques grises usa models.civilian) · Rol en la misión:** Rostro amable de la aldea al llegar. Ofrece sopa caliente y cama seca para retener al grupo hasta que caiga la noche y sus vecinos atran"
+        },
+        {
+          "name": "NPC 2 — Inés (La Mujer de la Sopa)",
+          "summary": "ID sugerido:** valdelodo-hostess · Asset / Modelo:** models.civilian · Rol en la misión:** Refuerza la hospitalidad incómoda de Valdelodo durante el día; sirve el caldo junto a village-table-1 y desvía la mirada cuando se mira hacia el poste o el cementerio/fosa."
+        },
+        {
+          "name": "NPC 3 y NPC 4 — Tomás y Lope (Los Guardias / Vecinos del Portón)",
+          "summary": "IDs sugeridos:** valdelodo-gatekeeper-1, valdelodo-gatekeeper-2 · Asset / Modelo:** models.civilian (Tomás porta props.old-pike como referencia visual de milicia improvisada, ya presente en valdelodo.json) · Rol en la misión: Los encargados de atrancar el portón de Valdelodo detrás del carrito y vigilar de noche que na"
+        },
+        {
+          "name": "NPC 5 — Baltasar (Vecino Culpable / Testigo de Salida)",
+          "summary": "ID sugerido:** valdelodo-witness · Asset / Modelo:** models.civilian · Rol en la misión: Encarna la culpa silenciosa de Valdelodo. De día reza o mira el suelo cerca de los cruces de madera (props.wayside-shrine / props.tin-crosses). Al final, cuando Juan abre el portón y escapa con el cautivo, es el vecino que dice la "
+        },
+        {
+          "name": "NPC 6 — Martín (Vecino Temeroso / Labriego)",
+          "summary": "ID sugerido:** valdelodo-villager-1 · Asset / Modelo:** models.civilian · Rol en la misión:** Completa el mínimo de 5 vecinos con rutina día/noche exigido por ARP-788. Trabaja junto a los cultivos muertos (props.dead-crops) y los fardos de paja de día; de noche atranca ventanas y desaparece. Da una pista ambiental indi"
+        },
+        {
+          "name": "NPC 7 — El Cautivo (Forastero Mudo)",
+          "summary": "ID sugerido:** valdelodo-captive · Asset / Modelo:** models.civilian (desarmado, sin equipo) · Rol en la misión:** La víctima atada al poste de la plaza (village-post-1) al comenzar la noche. Es mudo y se comunica únicamente mediante gestos (ARP-788)."
+        },
+        {
+          "name": "NPC 8 — Mateo (El Cura — Aliado de Campaña)",
+          "summary": "ID sugerido:** mateo (ya existente en la campaña) · Asset / Modelo:** models.human (arquetipo de cura / proyecto *Implementación del cura*) · Rol en la misión: Acompaña a Juan en el viaje desde Maderópolis. Reacciona con líneas sueltas (banter vía src/sim/dialogue, sin frenar el juego) ante la hospitalidad sospechosa, "
+        },
+        {
+          "name": "NPC 9 — El Sacristán Muerto (Referencia Ambiental / Cadáver)",
+          "summary": "ID sugerido:** valdelodo-sexton-corpse (referencia de escenario, sin IA ni entidad viva) · Asset / Modelo:** Decorado narrativo en la casa/ruina donde yace la nota village-papers-1 (puede usar props.shrouded-corpses o quedar implícito por la casa abandonada + village-papers-1, mientras village-body-1 es el cadáver reci"
+        },
+        {
+          "name": "Entidad / Criatura — El Acechador del Bosque (El Demonio de Valdelodo)",
+          "summary": "ID sugerido:** valdelodo-stalker · Asset / Modelo:** A confirmar con Ignacio entre los modelos de demonio ya existentes en manifest.json (candidatos más acordes a acechador nocturno del bosque: models.mossy-demon, models.gaunt-demon o models.long-nosed-demon) o un nuevo asset dedicado en ARP-802. · Rol en la misión:** "
+        }
+      ],
+      "interactables": [
+        {
+          "name": ":---",
+          "assetId": "",
+          "summary": "Objeto interactuable."
+        },
+        {
+          "name": "Poste de sacrificio de la plaza",
+          "assetId": "props.plaza-post",
+          "summary": "village-post-1 *(ya existe en (3.06, -300.22))* · props.plaza-post *(decorado opcional: props.dungeon-shackles)* · sacrifice-post *(Recibe / Se acciona)* · empty_day → captive_tied → empty_night → decoy_unlit → decoy_lit → devoured · 1) En captive_tied: verbo untie (3 s, se corta si te movés o te pe"
+        },
+        {
+          "name": "Faroles colgantes de la aldea",
+          "assetId": "props.hanging-lantern-post",
+          "summary": "village-lantern (9.2, -301.7), roadside-valdelodo-3 (11.5, -282.5) *(+ 2–3 nuevos en pasillos de la aldea)* · props.hanging-lantern-post · lantern-post *(Se prende y se apaga)* · unlit (día) ↔ lit (noche) · Verbo extinguish (1 s) / light (1,5 s). · - Emite object.changed: <id>:unlit o lit y object.u"
+        },
+        {
+          "name": "Antorchas de pie (fuente de antorcha para el señuelo)",
+          "assetId": "props.standing-torch",
+          "summary": "village-torch-1 (2.61, -307.6), village-torch-2 (7.6, -301.13), village-torch-3 (2, -295.53) · props.standing-torch *(para llevar en mano: props.wall-torch o Nuevo asset a crear: antorcha portátil equipable)* · torch-stand *(Se prende/apaga + entrega ítem)* · lit ↔ unlit / taken · Verbo extinguish ("
+        },
+        {
+          "name": "Farol personal y farol del carrito (Lantern=0, Cart=0)",
+          "assetId": "props.broken-cart",
+          "summary": "Equipo del jugador + entidad cart *(sistema de carro de Quest 02)* · Decorado estático existente: props.broken-cart. Para el carro jugable con farol: sistema de carro de Quest 02 + Nuevo asset/variante de farol apagado · Sistema de equipo / smart slot del carro · lit ↔ unlit · Tecla/verbo genérico d"
+        },
+        {
+          "name": "Portón atrancado de Valdelodo",
+          "assetId": "props.fort-gate",
+          "summary": "valdelodo-gate *(a agregar en el cierre de mud-road-stake-1..7)* · props.fort-gate o props.mill-gate *(flanqueado por props.palisade ya presentes en valdelodo.json)* · barred-gate *(Se acciona + cierra barrera)* · open_day → barred_night (cierra barrera valdelodo-main-gate) → unbarred_escape (abre b"
+        },
+        {
+          "name": "Nota del sacristán muerto",
+          "assetId": "props.paper-sheet",
+          "summary": "village-papers-1 *(ya existe en (8.2, -299.33))* · props.paper-sheet · readable-note *(Se lee — ARP-747)* · unread → read · Verbo read (bloqueado si hay enemigos cerca, ARP-747). Abre vista de papel y cierra con la misma tecla. · - Emite object.read: village-papers-1 y guarda la nota en el diario.<b"
+        },
+        {
+          "name": "Cadáver de víctima anterior",
+          "assetId": "props.dead-body-prop",
+          "summary": "village-body-1 *(ya existe en (6.4, -308.6); respaldo ambiental en fosa: valdelodo-plague-camp-2-1)* · props.dead-body-prop *(alternativa de fosa: props.shrouded-corpses)* · carryable-corpse *(Se carga — usa sistema src/sim/carry de Quest 02)* · lying → carried → placed · Pedido genérico de cargar ("
+        },
+        {
+          "name": "Mesa de la sopa y cama ofrecida",
+          "assetId": "props.broken-bed",
+          "summary": "village-table-1 (6.4, -308.93) + cama en casa de huéspedes valdelodo-guest-bed *(en valdelodo.json existe valdelodo-plague-camp-6-1 props.broken-bed)* · props.table-bench, props.clay-jug; para la cama de huéspedes: props.broken-bed temporal o Nuevo asset a crear: cama de paja intacta · rest-spot *(S"
+        },
+        {
+          "name": "Puerta de la casa de huéspedes",
+          "assetId": "props.house-door",
+          "summary": "village-door-1 (-1.15, -300.73), village-door-open-1 (14.82, -301.63) · props.house-door / props.house-door-open · simple-door *(Se acciona)* · closed ↔ open · Verbo open / close (1 s). · - Al iniciar la noche, golpes en village-door-1 despiertan al grupo; abrirla permite salir a la plaza a oscuras."
+        },
+        {
+          "name": "Rendijas de luz de las casas *(referencia espacial, no interactuable)*",
+          "assetId": "props.village-house",
+          "summary": "village-house-1, village-house-2, village-house-barred-1, village-house-barred-2 · props.village-house, props.village-house-b · No smart (guía visual de ARP-802) · Noche: luz interior tenue sin radio de detección · Ninguna (orientación espacial pura cuando Lantern=0). · - Guían la memoria espacial s"
+        }
+      ],
+      "observerNotes": {
+        "events": [
+          "object.read",
+          "talk.chose",
+          "talk.finished",
+          "valdelodo.night_started",
+          "barrier.opened",
+          "unit.died",
+          "object.changed",
+          "object.used",
+          "squad.move",
+          "place.entered",
+          "signal.raised",
+          "object.set",
+          "kind.died",
+          "squad.wiped"
+        ],
+        "stages": [
+          "3.1 Arquitectura de datos y Tramos (Sistemas de misiones.md + Tech notes 0/1)",
+          "Tramo 1 — La hospitalidad y la trampa (Día → Noche)",
+          "Tramo 2 — Noche en Valdelodo: control de oscuridad y liberación",
+          "Tramo 3 — El señuelo, el portón y la huida"
+        ],
+        "sourceFiles": [
+          "mision-07/linear-fichas-y-logica.md"
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "number": "08",
+      "title": "Las Tinajas de Gedeón",
+      "subtitle": "El Osario — Herramienta única: cal viva y brea",
+      "chapter": 2,
+      "chapterLabel": "Capítulo 2",
+      "act": "Acto III — La miseria humana",
+      "biblicalRef": "Jueces 7:16–20.",
+      "classification": "Campo abierto",
+      "classificationTags": [
+        "Campo abierto"
+      ],
+      "classificationNote": "En mundo abierto; pendiente ARP-770 para definir si los pasillos internos son sin techo o un stage cerrado aparte.",
+      "region": "ossuary",
+      "regions": [
+        "ossuary"
+      ],
+      "opens": [
+        "mud-road"
+      ],
+      "linearProjectId": "P-ARP-84",
+      "linearProjectName": "Quest 08 · Las Tinajas de Gedeón",
+      "stillUrl": "https://res.cloudinary.com/igniukas/image/upload/v1798319980/public-assets/references/campana-quests/mision-08.jpg",
+      "description": "Para conectar la ruta al santuario del norte, Mateo debe bendecir el Osario de San Lorenzo, tomado por un aquelarre de poseídos desnudos (como las Pinturas Negras de Goya) custodiados por dos demonios medianos.",
+      "playableStructure": [
+        "El osario es un laberinto de nichos de caliza y pasillos angostos. Antes de despertar el aquelarre, podés explorar el depósito del sepulturero y encontrar cántaros de cal viva en polvo y cántaros de brea/aceite de lámpara.",
+        "Fase de preparación: Colocás los cántaros en los cuellos de botella y volcás la brea frente a la entrada de la cripta.",
+        "Ejecución: Al iniciar la bendición, los poseídos cargan a ciegas por el pasillo. Rompés un cántaro de cal viva: una nube blanca los ciega (pierden puntería y en su frenesí se acuchillan entre ellos). Cuando entran los demonios, tirás una antorcha a la brea.",
+        "Knowledge check: Si entrás gritando o con el carro encendido de golpe, los dos demonios te flanquean por los arcos laterales antes de que Mateo pueda empezar a rezar. Si bloqueás un arco con un carro roto antes de empezar, solo queda un frente defendible."
+      ],
+      "coreMechanic": "preparación de trampas (cal viva cegadora + brea inflamable en pasillos)",
+      "challengeType": "trampas previas",
+      "knowledgeChecks": [],
+      "ramboTrap": "",
+      "dialogueSnippet": "",
+      "historiaBaseNotes": "Historia base (Capítulo 4): para abrir la ruta hacia el norte, Mateo debe bendecir el Osario de San Lorenzo, ocupado por un aquelarre de poseídos. Antes del rezo, Juan coloca cántaros de cal viva y de brea en los pasillos, y cuando los poseídos cargan, los ciega con la cal y prende la brea.",
+      "svgs": [
+        {
+          "id": "osario-san-lorenzo-exterior-planta",
+          "label": "Osario de San Lorenzo exterior planta",
+          "kind": "exterior",
+          "priority": 0,
+          "path": "./svgs/mision-08/osario-san-lorenzo-exterior-planta.svg",
+          "sizeKb": 33.8
+        },
+        {
+          "id": "osario-san-lorenzo-interior-planta",
+          "label": "Osario de San Lorenzo interior planta",
+          "kind": "interior",
+          "priority": 1,
+          "path": "./svgs/mision-08/osario-san-lorenzo-interior-planta.svg",
+          "sizeKb": 65.7
+        }
+      ],
+      "assetsExisting": [
+        {
+          "id": "flipbooks.campfire-flame-loop",
+          "category": "flipbooks"
+        },
+        {
+          "id": "flipbooks.campfire-flame-start",
+          "category": "flipbooks"
+        },
+        {
+          "id": "flipbooks.campfire-scorch",
+          "category": "flipbooks"
+        },
+        {
+          "id": "flipbooks.campfire-smoke-loop",
+          "category": "flipbooks"
+        },
+        {
+          "id": "flipbooks.shieldblock-dust",
+          "category": "flipbooks"
+        },
+        {
+          "id": "models.human",
+          "category": "models"
+        },
+        {
+          "id": "models.possessed",
+          "category": "models"
+        },
+        {
+          "id": "props.bone-pile",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-cart",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-cartwheel",
+          "category": "props"
+        },
+        {
+          "id": "props.burlap-sacks",
+          "category": "props"
+        },
+        {
+          "id": "props.clay-jug",
+          "category": "props"
+        },
+        {
+          "id": "props.crooked-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.dead-body-prop",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-amphora",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-archway",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-door",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-doorway",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-stairs",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-wall-torch",
+          "category": "props"
+        },
+        {
+          "id": "props.hanging-lantern-post",
+          "category": "props"
+        },
+        {
+          "id": "props.house-door",
+          "category": "props"
+        },
+        {
+          "id": "props.iron-brazier",
+          "category": "props"
+        },
+        {
+          "id": "props.jar-shelf",
+          "category": "props"
+        },
+        {
+          "id": "props.ossuary-niche",
+          "category": "props"
+        },
+        {
+          "id": "props.saint-lorenzo-ossuary",
+          "category": "props"
+        },
+        {
+          "id": "props.standing-torch",
+          "category": "props"
+        },
+        {
+          "id": "props.wall-torch",
+          "category": "props"
+        }
+      ],
+      "assetsMissing": [
+        {
+          "name": "Tinajas rompibles con aceite/luz y pasillos de osario",
+          "note": "Definir en ARP-770 si los pasillos internos son sin techo o stage cerrado aparte.",
+          "priority": "media"
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Mateo, el cura",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "Nombre y rol",
+          "summary": "Nombre:** Mateo. En la historia base, Juan se entera de su nombre recién en el Capítulo 3. · Rol en la misión:** es quien tiene que bendecir el Osario de San Lorenzo para abrir la ruta hacia el norte. Espera en el atrio (Zona 1 del plano, «lugar de rezo de Mateo») mientras Juan prepara las trampas. Cuando se le avisa, "
+        },
+        {
+          "name": "Comportamiento",
+          "summary": "Reacción al jugador:** si Juan le habla durante la preparación, le cuenta en dos líneas la historia de Gedeón (ARP-789). Esa charla no cambia ninguna etapa. · Reacción al entorno:** durante la preparación no comenta las trampas; eso lo hacen los aliados (ARP-789). Si Juan despierta al aquelarre antes de tiempo, Mateo e"
+        },
+        {
+          "name": "Diálogos (propuesta)",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "El aquelarre de poseídos",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "Diálogos",
+          "summary": "No hablan. Hacen ruidos: el murmullo del ritual, un grito cuando se despiertan, alaridos cuando quedan ciegos. · Los aliados sí comentan lo que hace el aquelarre (ver ficha 3)."
+        },
+        {
+          "name": "Los aliados (soldados sin nombre)",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "Diálogos (propuesta, en susurros durante la preparación)",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "Decisión pendiente para Ignacio",
+          "summary": "¿Se quedan los dos demonios medianos del borrador o se sigue la historia base, que solo tiene el aquelarre?"
+        },
+        {
+          "name": "El sepulturero (ausente)",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "Juan, el protagonista (nota de referencia)",
+          "summary": "Juan no es un NPC: es el personaje que maneja el jugador. En la historia base es el mercenario que firma con una «J». · En la historia base es Juan quien «colocó cántaros de cal viva y cántaros de brea en los pasillos» y quien, «cuando los poseídos cargaron, los cegó con la cal y prendió la brea». · Puede quedar ciego "
+        }
+      ],
+      "interactables": [
+        {
+          "name": "Tinaja / cántaro de cal viva",
+          "assetId": "props.clay-jug",
+          "summary": "lime-jar-N · Base props.clay-jug (ya hay 3 en la región ossuary); variante de cal: Asset nuevo a crear · 2, luego donde la apoye el jugador"
+        },
+        {
+          "name": "Tinaja / cántaro de brea o aceite de lámpara",
+          "assetId": "props.clay-jug",
+          "summary": "pitch-jar-N · Base props.clay-jug o props.dungeon-amphora; variante oscura: Asset nuevo a crear · 2, luego donde la apoye el jugador"
+        },
+        {
+          "name": "Charco de brea vertida",
+          "assetId": "",
+          "summary": "pitch-pool-N · Asset nuevo a crear (decal oscuro que brilla; prendido puede usar flipbooks.campfire-*) · Frente a la boca de la cripta, o donde se rompa la tinaja"
+        },
+        {
+          "name": "Antorcha / fuente de fuego",
+          "assetId": "props.standing-torch",
+          "summary": "ossuary-torch-N · props.standing-torch (ya hay en la región, lit: true); antorcha de mano: Asset nuevo a crear si hace falta · Atrio, junto al osario"
+        },
+        {
+          "name": "Carro roto que bloquea un arco",
+          "assetId": "props.broken-cart",
+          "summary": "broken-cart · props.broken-cart (ya hay uno en la región, ossuary-mourner-camp-4-1) · Junto al arco oeste"
+        },
+        {
+          "name": "Carro ritual con cruz y faroles",
+          "assetId": "",
+          "summary": "ritual-cart · Asset nuevo a crear · 6, cripta"
+        },
+        {
+          "name": "Depósito del sepulturero",
+          "assetId": "props.jar-shelf",
+          "summary": "gravedigger-store · Estantes: props.jar-shelf; lámpara: props.hanging-lantern-post; puerta: props.dungeon-door / props.house-door · 2"
+        },
+        {
+          "name": "Boca / entrada de la cripta",
+          "assetId": "props.dungeon-archway",
+          "summary": "crypt-mouth · props.dungeon-archway o props.dungeon-doorway · Entre 5 y 6"
+        },
+        {
+          "name": "Arcos laterales",
+          "assetId": "props.dungeon-archway",
+          "summary": "west-arch, east-arch · props.dungeon-archway · 4A y 4B hacia el atrio"
+        },
+        {
+          "name": "Lugar de rezo / punto de bendición",
+          "assetId": "props.saint-lorenzo-ossuary",
+          "summary": "ossuary-prayer-spot · props.saint-lorenzo-ossuary (el edificio, ya en la región) o props.crooked-cross · 1, atrio"
+        },
+        {
+          "name": "Salida al norte",
+          "assetId": "props.dungeon-stairs",
+          "summary": "north-exit · props.dungeon-stairs o props.dungeon-doorway · Norte de la cripta"
+        },
+        {
+          "name": "Nube de cal (efecto, no se interactúa)",
+          "assetId": "",
+          "summary": "— · Asset nuevo a crear (flipbook de nube blanca) · Donde se rompe una tinaja de cal"
+        },
+        {
+          "name": "Arcos laterales (oeste y este)",
+          "assetId": "props.dungeon-archway",
+          "summary": "Asset:** props.dungeon-archway. · Estados:** open / blocked (bloqueado por el carro roto). · Interacción del jugador:** ninguna directa. Se bloquean empujando el carro roto."
+        },
+        {
+          "name": "Nube de cal (efecto)",
+          "assetId": "flipbooks.shieldblock-dust",
+          "summary": "Asset: Asset nuevo a crear**: nube blanca y densa (ARP-803). Polvo de referencia existente: flipbooks.shieldblock-dust, que no es una nube. · Estados:** active unos segundos → gone. · Interacción:** ninguna. Aparece donde se rompe una tinaja de cal."
+        }
+      ],
+      "observerNotes": {
+        "events": [
+          "group.cleared",
+          "object.changed",
+          "object.used",
+          "object.read",
+          "barrier.closed",
+          "place.entered",
+          "barrier.opened",
+          "blessing.finished"
+        ],
+        "stages": [],
+        "sourceFiles": [
+          "mision-08/fichas-npcs.md",
+          "mision-08/fichas-interactuables.md"
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "number": "09",
+      "title": "La Sal de la Mujer de Lot",
+      "subtitle": "El Lazareto — Knowledge check anatómico",
+      "chapter": 3,
+      "chapterLabel": "Capítulo 3",
+      "act": "Acto III — La miseria humana",
+      "biblicalRef": "Génesis 19:26 / Mateo 27:34.",
+      "classification": "Mixto (Campo abierto + Campo cerrado)",
+      "classificationTags": [
+        "Campo abierto",
+        "Campo cerrado",
+        "Mixto"
+      ],
+      "classificationNote": "Exterior en mundo abierto (ARP-808) + interior en stage cerrado propio (ARP-809).",
+      "region": "north",
+      "regions": [
+        "north"
+      ],
+      "opens": [
+        "ossuary-gap"
+      ],
+      "linearProjectId": "P-ARP-85",
+      "linearProjectName": "Quest 09 · La Sal de la Mujer de Lot",
+      "stillUrl": "https://res.cloudinary.com/igniukas/image/upload/v1798319981/public-assets/references/campana-quests/mision-09.jpg",
+      "description": "La escuadra necesita pólvora fina, vendas limpias y alcohol/sal antes de subir a la sierra. El último depósito está en el Lazareto de las Monjas, hoy matadero de demonios escupidores de fuego/bilis y cuerpos infectados.",
+      "playableStructure": [
+        "Pasillos estrechos con camas podridas, tinas de sal gruesa y un médico charlatán encerrado en la botica vendiendo frascos falsos."
+      ],
+      "coreMechanic": "anatomía crítica (corte de mandíbula/miembros + cauterización con sal/fuego)",
+      "challengeType": "knowledge check anatómico",
+      "knowledgeChecks": [
+        "Los Escupidores te derriten la armadura si bloqueás su vómito ígneo: hay que apuntar a la cabeza/mandíbula antes de que inhalen (se infla el cuello 1.2 segundos antes) o usar pilares para que escupan sobre otros poseídos.",
+        "Los cadáveres con espasmos se levantan detrás tuyo a menos que les rompas las piernas o les tires sal gruesa / fuego al pasar.",
+        "El médico ofrece \"agua bendita milagrosa\" por tus últimas balas: es vinagre con hollín. Si llevás a Mateo cerca, huele el frasco y dice: \"Vinagre. Mateo 27:34.\" (desbloquea intimidarlo para que entregue la llave del polvorín real)."
+      ],
+      "ramboTrap": "",
+      "dialogueSnippet": "",
+      "historiaBaseNotes": "Historia base (Capítulo 4): en el Lazareto de las Monjas Juan busca pólvora, vendas y sal. Aprende a apuntar a la mandíbula de los demonios que escupen fuego y a romper las piernas de los cuerpos que se levantan a sus espaldas. Después: hordas, un fuerte en llamas, el gigante mutilado, evacuación de Maderópolis. El escribano lee cláusulas no mencionadas del contrato. Para saldar la deuda, Juan debe traer la carga de una barcaza encallada. En la barcaza el gigante sale del agua; Juan desparrama pólvora; Mateo clava una cruz en el mástil; Juan dispara al reguero. El gigante sobrevive medio calcinado y con un brazo colgando. Vuelven con las manos vacías y la deuda crece. Desvío opcional 3, El Desertor Empalado. Esta secuencia de la barcaza no es una de las 12 misiones numeradas.",
+      "svgs": [
+        {
+          "id": "lazareto-planta",
+          "label": "Lazareto planta",
+          "kind": "exterior",
+          "priority": 0,
+          "path": "./svgs/mision-09/lazareto-planta.svg",
+          "sizeKb": 48.2
+        },
+        {
+          "id": "draft-check",
+          "label": "Borrador de verificación",
+          "kind": "referencia",
+          "priority": 2,
+          "path": "./svgs/mision-09/draft-check.svg",
+          "sizeKb": 5.1
+        }
+      ],
+      "assetsExisting": [
+        {
+          "id": "models.belly-demon",
+          "category": "models"
+        },
+        {
+          "id": "models.long-belly-demon",
+          "category": "models"
+        },
+        {
+          "id": "models.possessed",
+          "category": "models"
+        },
+        {
+          "id": "props.adobe-wall",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-barrels",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-bed",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-brick-wall",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-cart",
+          "category": "props"
+        },
+        {
+          "id": "props.clay-jug",
+          "category": "props"
+        },
+        {
+          "id": "props.crate",
+          "category": "props"
+        },
+        {
+          "id": "props.crate-open",
+          "category": "props"
+        },
+        {
+          "id": "props.dead-body-prop",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-amphora",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-barrel",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-brazier",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-door",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-padlock",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-pillar",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-pillar-broken",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-portcullis",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-wall-torch",
+          "category": "props"
+        },
+        {
+          "id": "props.fallen-dead",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-gate",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-door",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-door-open",
+          "category": "props"
+        },
+        {
+          "id": "props.hanging-lantern-post",
+          "category": "props"
+        },
+        {
+          "id": "props.iron-fence",
+          "category": "props"
+        },
+        {
+          "id": "props.iron-key",
+          "category": "props"
+        },
+        {
+          "id": "props.jar-shelf",
+          "category": "props"
+        },
+        {
+          "id": "props.powder-horn",
+          "category": "props"
+        },
+        {
+          "id": "props.powder-keg",
+          "category": "props"
+        },
+        {
+          "id": "props.salt-tub",
+          "category": "props"
+        },
+        {
+          "id": "props.standing-torch",
+          "category": "props"
+        },
+        {
+          "id": "props.stretcher",
+          "category": "props"
+        },
+        {
+          "id": "props.wall-torch",
+          "category": "props"
+        }
+      ],
+      "assetsMissing": [
+        {
+          "name": "Exterior del Lazareto con muro ciego (ARP-808)",
+          "note": "Prioritario: el prop lazaretto viejo no cumple el muro ciego de ARP-808.",
+          "priority": "alta"
+        },
+        {
+          "name": "Stage interior cerrado del Lazareto (ARP-809)",
+          "note": "Prioritario: único escenario interior de campaña; usa kit dungeon-* + salt-tub + broken-bed.",
+          "priority": "alta"
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Juan (protagonista, contexto)",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "Mateo (el cura)",
+          "summary": "Estados: with-squad (está en el grupo, como en el resto de la campaña), near-vial (queda a distancia de olfato del frasco o del mostrador), exposed (ya dijo la frase). · No se lo escolta ni se lo lleva a ningún lado como objetivo. Si está en el grupo y el jugador se acerca a la botica con él cerca, la inspección es aut"
+        },
+        {
+          "name": "El médico charlatán",
+          "summary": "Estados: selling (ofrece el frasco a través de la reja), sold (el jugador pagó; se guarda la decisión), exposed (Mateo lo delató, o el jugador usó el frasco y vio que no sirve), yielding (entrega la llave por interacción física), left-alone / harmed (qué se hace con él; ARP-771 pide que sea una decisión que se guarda)."
+        },
+        {
+          "name": "Escupidores de fuego y bilis",
+          "summary": "Estados: idle, inhaling (cuello inflado, aviso visible y audible, 1,2 s según el borrador), spitting, jaw-broken (no vuelve a escupir, pelea de cerca), dead. · idle → inhaling cuando hay un blanco a distancia de escupitajo. inhaling → spitting si pasan los 1,2 s sin un golpe en la mandíbula. inhaling → jaw-broken si re"
+        },
+        {
+          "name": "Cadáveres con espasmos (muertos marcados del lazareto)",
+          "summary": "Estados: still (quieto), twitching (se mueve un poco antes de levantarse), rising, risen (ataca), crawling (sin piernas: se arrastra, ARP-760), salted (no se levanta nunca más), burned (propuesta del borrador), secured. · still → twitching después de un rato, o cuando el jugador ya pasó. twitching → rising → risen. · R"
+        },
+        {
+          "name": "Poseídos comunes",
+          "summary": "Personaje / NPC documentado en borrador."
+        },
+        {
+          "name": "Fuera de estas fichas",
+          "summary": "Mensajero, soldados del fuerte, gente de Maderópolis y el gigante mutilado:** segunda mitad del proyecto (ARP-776 y ARP-793). No están en el lazareto. · El Desertor Empalado:** desvío opcional ARP-782 (detour-3), camino del este, se juega desde la quest 10. No entra acá."
+        }
+      ],
+      "interactables": [
+        {
+          "name": "--",
+          "assetId": "",
+          "summary": "Objeto interactuable."
+        },
+        {
+          "name": "Portón exterior con cruces de cal",
+          "assetId": "props.hall-door",
+          "summary": "Base props.hall-door / props.hall-door-open; portón con cruces [asset nuevo a crear] · closed, open · Cruzarlo · Transición al stage interior (exitReached). ARP-808."
+        },
+        {
+          "name": "Carro de cuarentena con faroles",
+          "assetId": "props.broken-cart",
+          "summary": "props.broken-cart + props.hanging-lantern-post como base; carro con faroles y crucifijo [asset nuevo a crear] · lit · Ninguna obligatoria. Mirarlo. · Marca el eje de luz de la nave. No es objetivo."
+        },
+        {
+          "name": "Tina de sal gruesa",
+          "assetId": "props.salt-tub",
+          "summary": "props.salt-tub · full, taken, empty · Tomar sal (cargar) · Da sal para usar sobre cuerpos. ARP-760 dice «bolsas»; ver diferencia."
+        },
+        {
+          "name": "Sal derramada sobre un cadáver (pista)",
+          "assetId": "props.dead-body-prop",
+          "summary": "Sal derramada [asset nuevo a crear]; cuerpo props.dead-body-prop · clue · Mirar · Enseña que la sal deja quieto al cuerpo. Sin interacción obligatoria."
+        },
+        {
+          "name": "Cuerpo con espasmos en cama sin sal (pista)",
+          "assetId": "props.broken-bed",
+          "summary": "props.broken-bed + unidad marcada · twitching … · Ver ficha 1.5 · Enseña la regla por contraste con el cuerpo salado."
+        },
+        {
+          "name": "Camas podridas",
+          "assetId": "props.broken-bed",
+          "summary": "props.broken-bed, props.stretcher · — · Ninguna, salvo que escondan un cuerpo · Decorado y obstáculos de los pasillos angostos."
+        },
+        {
+          "name": "Cadáver marcado",
+          "assetId": "models.possessed",
+          "summary": "Unidad models.possessed dormida · Ver 1.5 · Golpear las piernas; echar sal; fuego (propuesta) · Asegurarlo o dejarlo levantarse atrás."
+        },
+        {
+          "name": "Pilar quemado y escudo medio derretido",
+          "assetId": "props.dungeon-pillar",
+          "summary": "props.dungeon-pillar; quemadura de bilis [asset nuevo a crear]; escudo derretido [asset nuevo a crear] (no hay prop de escudo en el manifest) · clue · Mirar; usar el pilar como cobertura · Enseña que bloquear no alcanza y que el pilar cubre."
+        },
+        {
+          "name": "Pilares de la grilla 3×3",
+          "assetId": "props.dungeon-pillar",
+          "summary": "props.dungeon-pillar, props.dungeon-pillar-broken · intact · Cubrise detrás · Corta la línea del escupitajo."
+        },
+        {
+          "name": "Reja de la botica",
+          "assetId": "props.dungeon-portcullis",
+          "summary": "props.dungeon-portcullis, props.iron-fence · closed · Hablar a través; no se abre para pasar, salvo decisión de diseño · Separa al médico del jugador."
+        },
+        {
+          "name": "Estante de frascos",
+          "assetId": "props.jar-shelf",
+          "summary": "props.jar-shelf · — · Mirar · Ambientación de la botica."
+        },
+        {
+          "name": "Frasco de «agua bendita»",
+          "assetId": "props.clay-jug",
+          "summary": "Frasco suelto [asset nuevo a crear]; props.clay-jug como base provisoria · offered, bought, sniffed, used-useless · Comprar; oler (Mateo, automático si está cerca); usar · Comprar gasta el precio (balas o plata, sin decidir). Usarlo no cura. No completa etapas."
+        },
+        {
+          "name": "Llave del polvorín",
+          "assetId": "props.iron-key",
+          "summary": "props.iron-key (ya está lazaretto-key-1 en north.json) · held-by-doctor, on-floor, taken · Tomarla, o recibirla cuando el médico la entrega · Habilita abrir el polvorín."
+        },
+        {
+          "name": "Puerta blindada con cadena del polvorín",
+          "assetId": "props.dungeon-door",
+          "summary": "props.dungeon-door + props.dungeon-padlock como base; puerta blindada con cadena [asset nuevo a crear] · locked, unlocked · Usar la llave · Se abre. Es una barrera: barrierMoved."
+        },
+        {
+          "name": "Pólvora fina",
+          "assetId": "props.powder-keg",
+          "summary": "props.powder-keg, props.powder-horn · stored, taken · Tomar · Cuenta para el suministro de pólvora."
+        },
+        {
+          "name": "Vendas limpias",
+          "assetId": "props.crate",
+          "summary": "Vendas [asset nuevo a crear]; props.crate / props.crate-open como contenedor · stored, taken · Tomar · Cuenta para el suministro de vendas."
+        },
+        {
+          "name": "Alcohol o sal del depósito",
+          "assetId": "props.clay-jug",
+          "summary": "props.clay-jug, props.dungeon-amphora, props.salt-tub · stored, taken · Tomar · Cuenta para el suministro de alcohol/sal. El depósito lateral del ala oeste también puede tener vendas y alcohol (plano)."
+        },
+        {
+          "name": "Barriles vacíos y cajas saqueadas",
+          "assetId": "props.broken-barrels",
+          "summary": "props.broken-barrels, props.dungeon-barrel, props.crate-open · clue · Mirar · Señalan que lo bueno está en el polvorín cerrado."
+        },
+        {
+          "name": "Fuego para asegurar cuerpos (propuesta)",
+          "assetId": "props.dungeon-wall-torch",
+          "summary": "props.dungeon-wall-torch, props.standing-torch, props.dungeon-brazier · lit · Acercar fuego a un cuerpo, si se acepta el método · Propuesta del borrador. ARP-760 no lo pide."
+        }
+      ],
+      "observerNotes": {
+        "events": [
+          "talk.finished",
+          "talk.chose",
+          "unit.died",
+          "kind.died",
+          "place.entered",
+          "object.changed",
+          "signal.raised",
+          "barrier.opened",
+          "signal.raise",
+          "barrier.open",
+          "object.set",
+          "group.appear",
+          "flag.set"
+        ],
+        "stages": [
+          "3.1 Tramos propuestos"
+        ],
+        "sourceFiles": [
+          "mision-09/linear-design-specs.md"
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "number": "10",
+      "title": "Simón de Cirene",
+      "subtitle": "El Ascenso con la Cruz Pesada",
+      "chapter": 3,
+      "chapterLabel": "Capítulo 3",
+      "act": "Acto IV — El calvario y la palabra",
+      "biblicalRef": "Lucas 23:26.",
+      "classification": "Campo abierto",
+      "classificationTags": [
+        "Campo abierto"
+      ],
+      "classificationNote": "Se juega íntegramente en el mapa de mundo abierto.",
+      "region": "east-bank, far-bank",
+      "regions": [
+        "east-bank",
+        "far-bank"
+      ],
+      "opens": [
+        "fort-east-gate",
+        "north-shortcut"
+      ],
+      "linearProjectId": "P-ARP-86",
+      "linearProjectName": "Quest 10 · Simón de Cirene",
+      "stillUrl": "https://res.cloudinary.com/igniukas/image/upload/v1798319982/public-assets/references/campana-quests/mision-10.jpg",
+      "description": "Al pie de la cuesta hacia la cumbre, una emboscada parte el eje del carrito relicario. Mateo entra en pánico silencioso porque sin la cruz consagrada no puede sostener el exorcismo en el altar. - Resolución: - Desmontás la gran cruz de roble del carrito y la cargás al hombro. - Regla física: Mientras cargás la cruz, caminás al 55% de velocidad y no podés usar espada ni rifle, pero la cruz emite un radio de aversión que frena y quema los oídos de los demonios cuando Mateo reza cerca. - Bucle táctico: En cada descanso clavás la cruz en el barro (tótem defensivo estático), liberás las manos para pelear una oleada de 20 segundos, la desclavás y se la pasás al hombro a un compañero sano cuando tu estamina/hombro no da más.",
+      "playableStructure": [],
+      "coreMechanic": "cargar y clavar la cruz pesada a hombro (relevo con aliados sin carrito)",
+      "challengeType": "mecánica de la cruz",
+      "knowledgeChecks": [],
+      "ramboTrap": "Subir corriendo sin clavar la cruz ni relevarla: te quedás sin aire y los demonios te empujan barranca abajo.",
+      "dialogueSnippet": "",
+      "historiaBaseNotes": "Historia base (Capítulo 5): al pie de la cuesta, una emboscada parte el eje del carro. Mateo no puede seguir llevando la cruz sobre ruedas. Juan desmonta la gran cruz de roble y la carga al hombro. En cada descanso la clava en el barro para pelear, y cuando no puede más se la pasa a un compañero.",
+      "svgs": [
+        {
+          "id": "cuesta-del-calvario-planta",
+          "label": "Cuesta del Calvario planta",
+          "kind": "exterior",
+          "priority": 0,
+          "path": "./svgs/mision-10/cuesta-del-calvario-planta.svg",
+          "sizeKb": 32.0
+        }
+      ],
+      "assetsExisting": [
+        {
+          "id": "models.gaunt-demon",
+          "category": "models"
+        },
+        {
+          "id": "models.horned-demon",
+          "category": "models"
+        },
+        {
+          "id": "models.human",
+          "category": "models"
+        },
+        {
+          "id": "models.mossy-demon",
+          "category": "models"
+        },
+        {
+          "id": "models.possessed",
+          "category": "models"
+        },
+        {
+          "id": "props.altar",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-cart",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-cartwheel",
+          "category": "props"
+        },
+        {
+          "id": "props.cliff-edge",
+          "category": "props"
+        },
+        {
+          "id": "props.courtyard-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.crooked-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.hanging-lantern-post",
+          "category": "props"
+        },
+        {
+          "id": "props.leaning-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.loose-rocks",
+          "category": "props"
+        },
+        {
+          "id": "props.road-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.sharpened-stakes",
+          "category": "props"
+        },
+        {
+          "id": "props.standing-torch",
+          "category": "props"
+        },
+        {
+          "id": "textures.cliff-relief",
+          "category": "textures"
+        },
+        {
+          "id": "textures.cold-mud",
+          "category": "textures"
+        },
+        {
+          "id": "textures.trampled-mud-relief",
+          "category": "textures"
+        }
+      ],
+      "assetsMissing": [
+        {
+          "name": "Cruz grande de roble cargable",
+          "note": "Prioritario: props.courtyard-cross es fija; falta versión cargable por relevos en la cuesta.",
+          "priority": "alta"
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Juan — protagonista, primer portador de la cruz",
+          "summary": "El cansancio del hombro es propio de esta carga. ARP-762 deja fuera de alcance «una barra de cansancio para todo el juego». Se muestra sin números: postura hundida, respiración, pasos (ARP-805). · Si Juan muere con la cruz al hombro, la cruz queda ahí y otro la levanta (ARP-735). Si cae donde no se llega, vuelve al últ"
+        },
+        {
+          "name": "Mateo — el cura",
+          "summary": "Cerca** es una distancia de datos. Propuesta sin confirmar: el radio de 5 m que ya usa el miedo a la cruz (ARP-696). · Si Mateo se atrasa, no pasa nada con la etapa: el radio simplemente no se activa hasta que esté cerca. No hay objetivo de «esperar a Mateo». · Diferencia D1:** ARP-762 dice que en cada descanso *Mateo*"
+        },
+        {
+          "name": "Aliados de relevo — soldados de la escuadra",
+          "summary": "Un aliado sano es el que puede recibir la cruz: vivo y sin estar cargando otra cosa (borrador: «un compañero sano»). · Si no queda ningún aliado vivo, el jugador tiene que hacer toda la cuesta solo, clavando en cada descanso para recuperar aire. Hay que revisar que se pueda terminar (ARP-777 lo pide para «un solo aliad"
+        },
+        {
+          "name": "Enemigos de la cuesta — entidades de encuentro",
+          "summary": "Los enemigos nunca son el candado de una etapa (Tech notes 0). Lo que abre el paso es algo físico: llegar arriba con la cruz. · El gigante no aparece en la cuesta según la Historia base: viene detrás de la marea de demonios por el viaducto, en la Misión 11."
+        },
+        {
+          "name": "Fuera de estas fichas",
+          "summary": "El escribano y el gigante de la barcaza pertenecen a la mitad «deuda y barcaza» del proyecto (ARP-772, ARP-761, ARP-794). No están en la Misión 10 del borrador ni marcados como Misión 10 en la Historia base (D2). Se pueden fichar si Ignacio confirma que van en esta quest."
+        }
+      ],
+      "interactables": [
+        {
+          "name": "--",
+          "assetId": "",
+          "summary": "Objeto interactuable."
+        },
+        {
+          "name": "Carro con el eje partido",
+          "assetId": "props.broken-cart",
+          "summary": "props.broken-cart, props.broken-cartwheel · Existe como carro roto genérico. No hay carro con la cruz encima ni eje partido visible."
+        },
+        {
+          "name": "Gran cruz de roble consagrada",
+          "assetId": "props.courtyard-cross",
+          "summary": "Ninguno propio. Cruces existentes: props.courtyard-cross, props.road-cross, props.leaning-cross, props.crooked-cross, props.dungeon-cross · Asset nuevo a crear (cruz grande de campaña, de roble, que se vea al hombro y clavada). Mientras tanto, marcador gris."
+        },
+        {
+          "name": "Descansos de barro blando",
+          "assetId": "textures.cold-mud",
+          "summary": "textures.cold-mud, textures.trampled-mud-relief · El barro es terreno. La marca del descanso es asset nuevo a crear si se quiere una marca visible (piedra plana, rellano)."
+        },
+        {
+          "name": "Faroles del still de referencia",
+          "assetId": "props.standing-torch",
+          "summary": "props.standing-torch, props.hanging-lantern-post · Decorado, no interactuable."
+        },
+        {
+          "name": "Borde de barranca",
+          "assetId": "props.cliff-edge",
+          "summary": "props.cliff-edge, textures.cliff-relief · Decorado y límite; la caída de la trampa Rambo usa la barranca."
+        },
+        {
+          "name": "Garganta de la cuesta (salida)",
+          "assetId": "",
+          "summary": "— · Salida de escenario (exitReached), no un objeto."
+        },
+        {
+          "name": "Altar",
+          "assetId": "props.altar",
+          "summary": "props.altar · No es de esta misión. La cruz se pone en el altar en la Misión 12."
+        },
+        {
+          "name": "Barranca (trampa Rambo)",
+          "assetId": "props.cliff-edge",
+          "summary": "Nombre en datos (propuesta):** cuesta-barranca · Asset:** props.cliff-edge, textures.cliff-relief."
+        },
+        {
+          "name": "Garganta de la cuesta (salida hacia la Misión 11)",
+          "assetId": "",
+          "summary": "Nombre en datos (propuesta):** cuesta-garganta · Asset:** salida de escenario; sin prop propio. · Estado:** cerrada → abierta cuando la cruz llega arriba."
+        },
+        {
+          "name": "Fuera de estas fichas",
+          "assetId": "",
+          "summary": "Barcaza, barriles de pólvora y cruz torcida del mástil: mitad «deuda y barcaza» del proyecto (ARP-761), no de la Misión 10 del borrador (D2)."
+        }
+      ],
+      "observerNotes": {
+        "events": [
+          "object.changed",
+          "carry.picked",
+          "carry.dropped",
+          "carry.delivered",
+          "place.entered",
+          "group.appear",
+          "object.set",
+          "signal.raise",
+          "barrier.open",
+          "signal.raised",
+          "object.used",
+          "group.cleared",
+          "blessing.started",
+          "blessing.finished",
+          "cargo.delivered",
+          "carry.handed",
+          "unit.died"
+        ],
+        "stages": [
+          "Etapas propuestas (datos)",
+          "Tramo 0 · La emboscada al pie de la cuesta",
+          "Tramo 1 · Desmontar y cargar",
+          "Tramo N · Subida entre descansos"
+        ],
+        "sourceFiles": [
+          "mision-10/linear-specs/01-fichas-npcs.md",
+          "mision-10/linear-specs/02-fichas-interactuables.md",
+          "mision-10/linear-specs/03-logica-observer-mermaid.md"
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "number": "11",
+      "title": "Las Columnas de Sansón",
+      "subtitle": "El Viaducto del Abismo — Manipulación de terreno + pérdida",
+      "chapter": 3,
+      "chapterLabel": "Capítulo 3",
+      "act": "Acto IV — El calvario y la palabra",
+      "biblicalRef": "Jueces 16:28–30.",
+      "classification": "Campo abierto",
+      "classificationTags": [
+        "Campo abierto"
+      ],
+      "classificationNote": "Se juega íntegramente en el mapa de mundo abierto.",
+      "region": "slope",
+      "regions": [
+        "slope"
+      ],
+      "opens": [
+        "slope-gorge"
+      ],
+      "linearProjectId": "P-ARP-87",
+      "linearProjectName": "Quest 11 · Las Columnas de Sansón",
+      "stillUrl": "https://res.cloudinary.com/igniukas/image/upload/v1798319983/public-assets/references/campana-quests/mision-11.jpg",
+      "description": "Desde el valle negro sube una marea interminable de demonios por el viejo viaducto de piedra rumbo al campamento (donde ya empezaron a nacer chicos y a crecer brotes bajo los nodos bendecidos). Si cruzan el puente, todo lo salvado en 10 horas desaparece en una noche.",
+      "playableStructure": [
+        "El puente es imposible de defender por desgaste: las oleadas no se terminan nunca.",
+        "Objetivo: Bajar a los estribos, debilitar los puntales de madera con hacha, apilar los barriles de pólvora recuperados en el arco central y volar el puente.",
+        "Clímax trágico: Mientras bajás las cargas, un aliado herido queda atrapado en el extremo lejano conteniendo a dos demonios. Tenés 15 segundos de mecha: o corrés a cargarlo al hombro arriesgando que la horda cruce entera, o prendés la mecha sabiendo que no llega. No hay tercera opción mágica."
+      ],
+      "coreMechanic": "sabotaje estructural bajo presión (derrumbar puente con pólvora) + pérdida",
+      "challengeType": "retirada / sacrificio",
+      "knowledgeChecks": [],
+      "ramboTrap": "",
+      "dialogueSnippet": "",
+      "historiaBaseNotes": "Historia base (Capítulo 5): desde el valle sube una marea de demonios por el viejo viaducto, rumbo al fuerte. Detrás viene el gigante. Juan baja a los estribos, debilita los puntales y apila barriles en el arco central. Un aliado herido queda en el extremo lejano conteniendo a dos demonios. Juan decide si corre a cargarlo o prende la mecha. El puente cae y parte de la horda con él. El gigante queda del otro lado del abismo, pero encuentra otro camino.",
+      "svgs": [
+        {
+          "id": "viaducto-exterior-planta",
+          "label": "Viaducto exterior planta",
+          "kind": "exterior",
+          "priority": 0,
+          "path": "./svgs/mision-11/viaducto-exterior-planta.svg",
+          "sizeKb": 37.8
+        },
+        {
+          "id": "estribos-interior-planta",
+          "label": "Estribos interior planta",
+          "kind": "interior",
+          "priority": 1,
+          "path": "./svgs/mision-11/estribos-interior-planta.svg",
+          "sizeKb": 32.1
+        }
+      ],
+      "assetsExisting": [
+        {
+          "id": "models.gaunt-demon",
+          "category": "models"
+        },
+        {
+          "id": "models.horned-demon",
+          "category": "models"
+        },
+        {
+          "id": "models.human",
+          "category": "models"
+        },
+        {
+          "id": "models.possessed",
+          "category": "models"
+        },
+        {
+          "id": "props.charred-timbers",
+          "category": "props"
+        },
+        {
+          "id": "props.cow-demon",
+          "category": "props"
+        },
+        {
+          "id": "props.cut-logs",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-stairs",
+          "category": "props"
+        },
+        {
+          "id": "props.iron-brazier",
+          "category": "props"
+        },
+        {
+          "id": "props.loose-rocks",
+          "category": "props"
+        },
+        {
+          "id": "props.palisade",
+          "category": "props"
+        },
+        {
+          "id": "props.plank-stack",
+          "category": "props"
+        },
+        {
+          "id": "props.powder-keg",
+          "category": "props"
+        },
+        {
+          "id": "props.standing-torch",
+          "category": "props"
+        },
+        {
+          "id": "props.stone-viaduct",
+          "category": "props"
+        },
+        {
+          "id": "props.stone-viaduct-ruin",
+          "category": "props"
+        }
+      ],
+      "assetsMissing": [
+        {
+          "name": "Mecha encendible / reguero de pólvora",
+          "note": "Falta prop/efecto de mecha progresiva para el viaducto y los puntales debilitables.",
+          "priority": "alta"
+        },
+        {
+          "name": "Puntales de madera destructibles",
+          "note": "Para apuntalar o colapsar los arcos del viaducto.",
+          "priority": "media"
+        }
+      ],
+      "npcs": [
+        {
+          "name": "Juan — protagonista",
+          "summary": "Nombre:** Juan, el mercenario que firma con una «J» (historia base). · Rol en la misión:** baja a los estribos, debilita los puntales, lleva los barriles al arco central y decide en los 15 segundos. · Comportamiento:**"
+        },
+        {
+          "name": "[ALIADO HERIDO] — el aliado herido del extremo lejano",
+          "summary": "Nombre: no tiene nombre canónico en la historia base ni en el borrador. Placeholder: [ALIADO HERIDO]. Según el proyecto y ARP-749, es uno de los aliados vivos, definidos por temperamento en src/content/dialogue/persons.json: the-impulsive, the-superstitious, the-pragmatic, the-secret-coward. Si no queda ninguno, es un "
+        },
+        {
+          "name": "Los dos demonios que acorralan al aliado",
+          "summary": "Nombre:** sin nombre. Placeholder [LOS DOS DEMONIOS]. · Asset: modelos de demonio existentes, por ejemplo models.horned-demon o models.gaunt-demon. Propuesta:** elegir dos distintos de la horda para que se lean aparte. · Rol:** tienen ocupado al aliado en el extremo lejano y son el peligro de ir a buscarlo."
+        },
+        {
+          "name": "La horda del viaducto",
+          "summary": "Nombre:** «una marea de demonios» (historia base). Placeholder [HORDA]. · Asset:** models.possessed y modelos de demonios existentes. De lejos, siluetas que no pelean (ARP-806). · Rol:** presión constante. Enseña que aguantar no sirve."
+        },
+        {
+          "name": "El demonio gigante",
+          "summary": "Nombre:** el gigante (historia base). Es el mismo de la misión 06, herido por el árbol, el cañón y la barcaza. · Asset: Asset nuevo a crear.** No hay modelo de gigante en manifest.json. props.cow-demon figura en el grupo «Creatures», pero es un prop y no lo tomo como el gigante. · Rol:** viene detrás de la horda. Despu"
+        },
+        {
+          "name": "Los otros aliados",
+          "summary": "Nombre:** los aliados vivos que no son el herido. Sin nombres propios en los datos: son los temperamentos de 3.2. · Asset:** models.human. · Rol:** ayudan con los barriles (ARP-763) y cubren al que carga al herido (ARP-749)."
+        },
+        {
+          "name": "Mateo — el cura",
+          "summary": "Nombre:** Mateo. · Rol:** está con el grupo, del lado seguro. No participa del dilema. Después llega exhausto a la iglesia con los sobrevivientes. · Comportamiento:** no se lo escolta. No hay bendición en esta misión."
+        },
+        {
+          "name": "Soldado del fuerte (solo si no queda ningún aliado)",
+          "summary": "Nombre:** sin nombre. Placeholder [SOLDADO DEL FUERTE]. · Rol:** reemplaza al herido si no queda ningún aliado vivo (proyecto y ARP-790). · Comportamiento y estados:** los mismos de 3.2."
+        }
+      ],
+      "interactables": [
+        {
+          "name": "Viaducto entero / roto",
+          "assetId": "props.stone-viaduct",
+          "summary": "Asset: props.stone-viaduct (doodad viaduct-way-1, en 600, −112) y props.stone-viaduct-ruin (doodad viaduct-ruin-1). La ruina sirve para el estado roto; si no alcanza para «el hueco para siempre», Asset nuevo a crear**: viaducto derrumbado visto desde la iglesia. · Smart object propuesto:** viaduct. · Estados:** whole →"
+        },
+        {
+          "name": "Bajada a los estribos",
+          "assetId": "props.dungeon-stairs",
+          "summary": "Asset: Asset nuevo a crear.** ARP-763 dice que la bajada falta en el mapa. Como apoyo visual se pueden usar props.dungeon-stairs o props.loose-rocks, pero no hay una bajada de puente. · Smart object propuesto:** viaduct-descent (trigger viaduct-foot al pie). · Estados:** open siempre. Es un paso, no una puerta."
+        },
+        {
+          "name": "Puntales de madera",
+          "assetId": "props.cut-logs",
+          "summary": "Asset: Asset nuevo a crear.** No hay puntal en el manifest. props.cut-logs, props.plank-stack y props.charred-timbers son madera, pero no puntales. · Smart objects propuestos: viaduct-strut-1 … viaduct-strut-n. Cantidad a definir por Ignacio** (propongo 3). · Estados:** intact → damaged → broken."
+        },
+        {
+          "name": "Barriles de pólvora",
+          "assetId": "props.powder-keg",
+          "summary": "Asset:** props.powder-keg. En el mapa ya están viaduct-keg-1, viaduct-keg-2 y viaduct-keg-3 (597, −81). · Smart objects propuestos:** viaduct-keg-1..3. · Estados:** placed → carried → stacked (en el arco central). Además exploded si recibe un golpe con fuego cerca (ARP-763)."
+        },
+        {
+          "name": "Zona de apilado del arco central",
+          "assetId": "",
+          "summary": "Asset:** no es un prop; es un lugar. Trigger propuesto viaduct-central-arch. · Estados:** contador de barriles apoyados, de 0 a 3. · Interacción:** soltar el barril adentro."
+        },
+        {
+          "name": "Rastro y mecha de pólvora",
+          "assetId": "",
+          "summary": "Asset: Asset nuevo a crear** (rastro de pólvora y mecha). No hay nada parecido en el manifest. · Smart object propuesto:** viaduct-fuse. Tech notes 5 ya nombra la mecha como ejemplo de la clase «se acciona». · Estados:** absent → laid (cuando la carga está lista) → lit → spent."
+        },
+        {
+          "name": "Punto de ignición",
+          "assetId": "props.standing-torch",
+          "summary": "Asset: Asset nuevo a crear** si se quiere un yesquero. Como fuente de fuego cercana existen props.standing-torch y props.iron-brazier. En la región slope hay slope-depot-8-1 (props.standing-torch, encendida). · Smart object propuesto:** viaduct-ignition. · Estados:** ready → used."
+        },
+        {
+          "name": "El herido como carga",
+          "assetId": "models.human",
+          "summary": "Asset:** models.human. No es un prop. · Estados:** ver 3.2. · Interacción:** levantar, llevar al hombro, soltar. Pedido genérico de cargar (Sistemas de misiones.md)."
+        },
+        {
+          "name": "Barrera del viaducto",
+          "assetId": "props.palisade",
+          "summary": "Asset:** props.palisade (viaduct-stake-1..3, con closes: \"viaduct\"). · Estados:** abierta durante la misión → cerrada para siempre al caer el puente. · Efectos:** barrier.closed con sujeto viaduct. Es el punto sin retorno (ARP-778)."
+        }
+      ],
+      "observerNotes": {
+        "events": [
+          "unit.died",
+          "kind.died",
+          "group.cleared",
+          "place.entered",
+          "place.left",
+          "object.changed",
+          "cargo.delivered",
+          "talk.finished",
+          "talk.chose",
+          "barrier.opened",
+          "barrier.closed",
+          "signal.raised",
+          "blessing.finished",
+          "barrier.open",
+          "barrier.close",
+          "signal.raise",
+          "group.appear",
+          "group.leave",
+          "object.set",
+          "talk.start",
+          "squad.move",
+          "flag.set",
+          "bridge.rescued"
+        ],
+        "stages": [
+          "5.1 Tramos propuestos",
+          "5.2 Etapas como datos (propuesta)",
+          "5.3 Eventos por tramo",
+          "N3 — Lógica del viaducto: tramos, eventos y diagrama de la mecha"
+        ],
+        "sourceFiles": [
+          "mision-11/fichas-y-logica-mision-11.md"
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "number": "12",
+      "title": "La Palabra de Mateo",
+      "subtitle": "El Altar del Eclipse — Clímax final",
+      "chapter": 3,
+      "chapterLabel": "Capítulo 3",
+      "act": "Acto IV — El calvario y la palabra",
+      "biblicalRef": "Génesis 1:3 / Apocalipsis 8:1.",
+      "classification": "Campo abierto",
+      "classificationTags": [
+        "Campo abierto"
+      ],
+      "classificationNote": "Se juega íntegramente en el mapa de mundo abierto.",
+      "region": "summit",
+      "regions": [
+        "summit"
+      ],
+      "opens": [
+        "viaduct"
+      ],
+      "linearProjectId": "P-ARP-88",
+      "linearProjectName": "Quest 12 · La Palabra de Mateo",
+      "stillUrl": "https://res.cloudinary.com/igniukas/image/upload/v1798319984/public-assets/references/campana-quests/mision-12.jpg",
+      "description": "Con los sobrevivientes que te queden (pueden ser 3, 1 o ninguno) y Mateo exhausto, llegás a la Iglesia Decapitada en la cumbre, donde el eclipse es más denso.",
+      "playableStructure": [
+        "Fase 0 — Preparación (5 min sin cronómetro): colocar la cruz pesada en el altar; bloquear dos brechas laterales con bancos rotos y ruedas; preparar 2 charcos de brea + 1 cántaro de cal viva; inspeccionar la gran campana de bronce sostenida por una soga podrida encima del crucero (knowledge check clave).",
+        "Fase 1 y 2 — El Salmo bajo asedio: oleadas mixtas (poseídos, escupidores, demonios pesados).",
+        "Fase 3 — El Archidemonio del Eclipse: múltiples rostros en el vientre, alas membranosas de pez y cuernos de macho cabrío. No muere a espadazos. Tres pasos:",
+        "1. Usar la cruz clavada y el rezo de Mateo para obligarlo a agacharse/detenerse en el crucero.",
+        "2. Volarle una pierna o ala con bala bendita para inmovilizarlo debajo de la campana.",
+        "3. Cortar la soga o dispararle a la polea para soltar la campana de dos toneladas sobre su cráneo, aplastándolo mientras Mateo termina el exorcismo.",
+        "Epílogo: El cielo se rasga. Un haz de sol frío cae sobre el barro, los cadáveres y los pedazos de campana. Por primera vez se escucha un pájaro común. Mateo se sienta en un escalón, se seca la nariz y cuenta los ladrillos rotos. Fundido a negro. Recibo del contrato de la Misión 01: Liquidación de haberes — Voluntario [Tu Nombre]. Importe devengado: 7,50 pesos. Deducción por espada mellada y escudo perdido: 7,50 pesos. Saldo a cobrar: 0,00 pesos."
+      ],
+      "coreMechanic": "integración total (barricadas, cruz plantada, bala bendita, campana/contrapeso)",
+      "challengeType": "clímax / Archidemonio",
+      "knowledgeChecks": [],
+      "ramboTrap": "",
+      "dialogueSnippet": "",
+      "historiaBaseNotes": "Historia base (Capítulo 5): el gigante entra quemado, rengo y con un brazo colgando, con las heridas del árbol, del cañón y de la barcaza. Mateo reza junto a la cruz y el gigante se detiene bajo la campana. Juan le dispara a una pierna y corta la soga. La campana cae y lo deja atrapado adentro, no lo aplasta hasta matarlo. El gigante sigue moviéndose. Le ponen combustible a la campana y la encienden hasta que el bronce se funde con lo que queda del gigante. Queda una masa de bronce; se planea construir un edificio para contenerla. El cielo se abre. El escribano reabre el contrato de la «J»: 7,50 devengados, 7,50 de deducción, saldo 0,00.",
+      "svgs": [
+        {
+          "id": "iglesia-decapitada-planta",
+          "label": "Iglesia Decapitada planta",
+          "kind": "exterior",
+          "priority": 0,
+          "path": "./svgs/mision-12/iglesia-decapitada-planta.svg",
+          "sizeKb": 55.1
+        },
+        {
+          "id": "iglesia-decapitada-corte",
+          "label": "Iglesia Decapitada corte",
+          "kind": "corte",
+          "priority": 1,
+          "path": "./svgs/mision-12/iglesia-decapitada-corte.svg",
+          "sizeKb": 32.2
+        }
+      ],
+      "assetsExisting": [
+        {
+          "id": "props.beheaded-church",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-cartwheel",
+          "category": "props"
+        },
+        {
+          "id": "props.bronze-bell",
+          "category": "props"
+        },
+        {
+          "id": "props.bronze-building",
+          "category": "props"
+        },
+        {
+          "id": "props.cask",
+          "category": "props"
+        },
+        {
+          "id": "props.church-pew",
+          "category": "props"
+        },
+        {
+          "id": "props.church-pew-broken",
+          "category": "props"
+        }
+      ],
+      "assetsMissing": [
+        {
+          "name": "Soga y polea para la campana de bronce",
+          "note": "Prioritario: falta sistema interactuable de soga/polea para soltar la campana en la iglesia decapitada.",
+          "priority": "alta"
+        },
+        {
+          "name": "Vidrieras rotas / altar interactuable con reliquias",
+          "note": "Para la secuencia final y el cierre del capítulo.",
+          "priority": "media"
+        }
+      ],
+      "npcs": [],
+      "interactables": [],
+      "observerNotes": {
+        "events": [],
+        "stages": [],
+        "sourceFiles": [
+          "mision-12-src/borrador.md"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2800" height="2060" viewBox="0 0 2800 2060">
+  <defs>
+    <pattern id="brick" width="28" height="16" patternUnits="userSpaceOnUse">
+      <rect width="28" height="16" fill="#8d5a45"/>
+      <path d="M0 0.6 H28 M0 8 H28 M0 15.4 H28 M14 0 V8 M4 8 V16 M24 8 V16" fill="none" stroke="#5c382c" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="floor" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="#2c2822"/>
+      <path d="M0 0.5 H48 M0 24 H48 M0 47.5 H48 M24 0 V24 M8 24 V48 M40 24 V48" fill="none" stroke="#3c362e" stroke-width="1"/>
+    </pattern>
+    <pattern id="rubble" width="18" height="18" patternUnits="userSpaceOnUse">
+      <rect width="18" height="18" fill="#3a342c"/>
+      <circle cx="5" cy="6" r="2.2" fill="#6d6256"/>
+      <circle cx="13" cy="12" r="2.6" fill="#5a5046"/>
+      <circle cx="9" cy="3" r="1.4" fill="#7a6e60"/>
+    </pattern>
+    <pattern id="wood" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#5a432c"/>
+      <line x1="0" y1="4" x2="16" y2="4" stroke="#3e2e1e" stroke-width="1"/>
+      <line x1="0" y1="11" x2="16" y2="11" stroke="#3e2e1e" stroke-width="1"/>
+    </pattern>
+    <pattern id="outside" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <line x1="0" y1="0" x2="0" y2="22" stroke="#242820" stroke-width="1.2"/>
+    </pattern>
+    <radialGradient id="lantern" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd089" stop-opacity="0.8"/>
+      <stop offset="45%" stop-color="#e09a3c" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#e09a3c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="crossglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f2d7a0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f2d7a0" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1.1 L9.2 5 L0 8.9 Z" fill="#e0a24a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1.1 L9.2 5 L0 8.9 Z" fill="#d0685a"/>
+    </marker>
+    <marker id="arrowPale" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1.1 L9.2 5 L0 8.9 Z" fill="#d5c4aa"/>
+    </marker>
+    <marker id="arrowShot" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1.1 L9.2 5 L0 8.9 Z" fill="#f3c98a"/>
+    </marker>
+    <style>
+      .title { font-family: "Liberation Serif", "DejaVu Serif", serif; fill: #f3eadb; }
+      .sub { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; fill: #cbbba4; }
+      .lbl { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; fill: #f4ecdf; }
+      .note { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; fill: #e7dccb; }
+      .small { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; fill: #d9ccb8; }
+      .zone { font-family: "Liberation Serif", "DejaVu Serif", serif; fill: #f0c27a; }
+      .halo { paint-order: stroke; stroke: #1a1713; stroke-width: 5px; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect width="2800" height="2060" fill="#12100e"/>
+  <rect x="28" y="28" width="2744" height="2004" fill="none" stroke="#3a332c" stroke-width="2"/>
+
+  <text x="64" y="92" class="title" font-size="42">MISIÓN 03 — LA TORRE DEL ARCABUZ</text>
+  <text x="64" y="136" class="sub" font-size="26">Interior · Planta baja de la bendición y cúspide (stage aparte, en recuadro)</text>
+  <text x="2736" y="88" class="sub" font-size="22" text-anchor="end">Acto I · La carne y el contrato · Año 1213</text>
+  <text x="2736" y="122" class="sub" font-size="20" text-anchor="end">Plano de diseño · stage cerrado independiente</text>
+
+  <!-- LEFT NOTES -->
+  <g id="labels-left">
+    <rect x="56" y="168" width="430" height="250" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="78" y="206" class="zone" font-size="22">I1 · UMBRAL Y PUERTA</text>
+    <text x="78" y="240" class="note" font-size="18">Se entra por el sur, desde el</text>
+    <text x="78" y="266" class="note" font-size="18">porche del patio. La puerta es</text>
+    <text x="78" y="292" class="note" font-size="18">angosta: un cuello de botella.</text>
+    <text x="78" y="326" class="note" font-size="18">Ahí se frenan los poseídos con</text>
+    <text x="78" y="352" class="note" font-size="18">espada. La pica de Marta es</text>
+    <text x="78" y="378" class="note" font-size="18">del borrador; la historia pone</text>
+    <text x="78" y="404" class="note" font-size="18">a Pedro junto a Juan.</text>
+
+    <rect x="56" y="438" width="430" height="250" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="78" y="476" class="zone" font-size="22">I2 · CENTRO DE LA CRUZ</text>
+    <text x="78" y="510" class="note" font-size="18">Mateo clava la cruz grande en</text>
+    <text x="78" y="536" class="note" font-size="18">el centro y reza 60 segundos,</text>
+    <text x="78" y="562" class="note" font-size="18">expuesto. Solo él la planta.</text>
+    <text x="78" y="596" class="note" font-size="18">El círculo marca el alcance de</text>
+    <text x="78" y="622" class="note" font-size="18">la cruz. El demonio caído por</text>
+    <text x="78" y="648" class="note" font-size="18">la rodilla tiene que quedar</text>
+    <text x="78" y="674" class="note" font-size="18">dentro de ese radio.</text>
+
+    <rect x="56" y="708" width="430" height="250" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="78" y="746" class="zone" font-size="22">I3 · BRECHAS</text>
+    <text x="78" y="780" class="note" font-size="18">Dos brechas en los muros este</text>
+    <text x="78" y="806" class="note" font-size="18">y oeste. Por ahí suben las</text>
+    <text x="78" y="832" class="note" font-size="18">oleadas de poseídos.</text>
+    <text x="78" y="866" class="note" font-size="18">La brecha este es más ancha,</text>
+    <text x="78" y="892" class="note" font-size="18">con rampa de escombros: por</text>
+    <text x="78" y="918" class="note" font-size="18">ahí irrumpe el demonio grande</text>
+    <text x="78" y="944" class="note" font-size="18">en los últimos momentos.</text>
+
+    <rect x="56" y="978" width="430" height="250" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="78" y="1016" class="zone" font-size="22">I4 · LÍNEAS DE TIRO</text>
+    <text x="78" y="1050" class="note" font-size="18">Desde el costado oeste de la</text>
+    <text x="78" y="1076" class="note" font-size="18">cruz hay línea limpia a la</text>
+    <text x="78" y="1102" class="note" font-size="18">brecha del demonio.</text>
+    <text x="78" y="1136" class="note" font-size="18">El tiro a la rodilla lo hace</text>
+    <text x="78" y="1162" class="note" font-size="18">caer hacia el radio. El torso</text>
+    <text x="78" y="1188" class="note" font-size="18">apenas lo frena.</text>
+    <text x="78" y="1214" class="small" font-size="17">Arma: ver diferencias de guion.</text>
+  </g>
+
+  <!-- RIGHT NOTES -->
+  <g id="labels-right">
+    <rect x="2314" y="168" width="430" height="230" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="2336" y="206" class="zone" font-size="22">I5 · CADÁVERES</text>
+    <text x="2336" y="240" class="note" font-size="18">Soldados con las mandíbulas</text>
+    <text x="2336" y="266" class="note" font-size="18">desencajadas y armaduras</text>
+    <text x="2336" y="292" class="note" font-size="18">abolladas, contra los muros.</text>
+    <text x="2336" y="326" class="note" font-size="18">Son la pista física del golpe</text>
+    <text x="2336" y="352" class="note" font-size="18">del demonio, sin texto.</text>
+
+    <rect x="2314" y="418" width="430" height="250" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="2336" y="456" class="zone" font-size="22">I6 · ESCALERA</text>
+    <text x="2336" y="490" class="note" font-size="18">Al norte, escalera de piedra</text>
+    <text x="2336" y="516" class="note" font-size="18">hacia la cúspide. No se sube</text>
+    <text x="2336" y="542" class="note" font-size="18">hasta terminar la bendición:</text>
+    <text x="2336" y="568" class="note" font-size="18">para entrar y subir hay que</text>
+    <text x="2336" y="594" class="note" font-size="18">bendecir la torre.</text>
+    <text x="2336" y="628" class="small" font-size="17">El paso a la cúspide es un fundido.</text>
+
+    <rect x="2314" y="688" width="430" height="250" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="2336" y="726" class="zone" font-size="22">I7 · CÚSPIDE</text>
+    <text x="2336" y="760" class="note" font-size="18">Galería de madera, abierta.</text>
+    <text x="2336" y="786" class="note" font-size="18">Pedro encuentra el rifle y la</text>
+    <text x="2336" y="812" class="note" font-size="18">pólvora, se lo da a Juan y se</text>
+    <text x="2336" y="838" class="note" font-size="18">arroja por el borde norte.</text>
+    <text x="2336" y="872" class="note" font-size="18">Desde arriba se reconocen el</text>
+    <text x="2336" y="898" class="note" font-size="18">fuerte y el valle (ARP-798).</text>
+
+    <rect x="2314" y="958" width="430" height="270" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="2336" y="996" class="zone" font-size="22">DÓNDE OCURRE LA BENDICIÓN</text>
+    <text x="2336" y="1030" class="note" font-size="18">Este plano dibuja la bendición</text>
+    <text x="2336" y="1056" class="note" font-size="18">en la planta baja, como pide</text>
+    <text x="2336" y="1082" class="note" font-size="18">el borrador («en el centro»).</text>
+    <text x="2336" y="1116" class="note" font-size="18">La historia base dice que había</text>
+    <text x="2336" y="1142" class="note" font-size="18">que bendecir para entrar y</text>
+    <text x="2336" y="1168" class="note" font-size="18">subir, y Linear habla del pie</text>
+    <text x="2336" y="1194" class="note" font-size="18">de la torre. Queda abierto.</text>
+  </g>
+
+  <!-- MAIN INTERIOR MAP -->
+  <g id="map" transform="translate(520,168)">
+    <rect x="0" y="0" width="1180" height="1240" fill="#161410" stroke="#4a4036" stroke-width="2"/>
+    <rect x="0" y="0" width="1180" height="1240" fill="url(#outside)"/>
+
+    <g id="terrain-rock">
+      <!-- rubble outside breaches -->
+      <ellipse cx="150" cy="640" rx="70" ry="110" fill="url(#rubble)"/>
+      <ellipse cx="1040" cy="600" rx="90" ry="140" fill="url(#rubble)"/>
+      <path d="M980 500 L1120 470 L1140 760 L1000 740 Z" fill="url(#rubble)" opacity="0.85"/>
+    </g>
+
+    <g id="exterior-walls">
+      <!-- outer face of thick walls -->
+      <rect x="190" y="200" width="800" height="860" fill="url(#brick)" stroke="#2c1c16" stroke-width="3"/>
+    </g>
+
+    <g id="interior-walls">
+      <!-- floor -->
+      <rect x="270" y="280" width="640" height="700" fill="url(#floor)" stroke="#3a241c" stroke-width="2"/>
+      <!-- inner wall thickness shown by the brick ring already -->
+    </g>
+
+    <g id="pillars">
+      <!-- corner piers inside -->
+      <rect x="286" y="296" width="36" height="36" fill="#6e4a38" stroke="#2c1c16" stroke-width="2"/>
+      <rect x="858" y="296" width="36" height="36" fill="#6e4a38" stroke="#2c1c16" stroke-width="2"/>
+      <rect x="286" y="928" width="36" height="36" fill="#6e4a38" stroke="#2c1c16" stroke-width="2"/>
+      <rect x="858" y="928" width="36" height="36" fill="#6e4a38" stroke="#2c1c16" stroke-width="2"/>
+    </g>
+
+    <g id="doors">
+      <!-- south narrow door -->
+      <rect x="548" y="980" width="84" height="80" fill="#1a140f"/>
+      <rect x="556" y="1000" width="68" height="60" fill="#24180f" stroke="#e0c48a" stroke-width="2.5"/>
+      <!-- west breach -->
+      <rect x="190" y="560" width="80" height="120" fill="#1a1612"/>
+      <path d="M190 560 L270 548 L270 692 L190 680 Z" fill="url(#rubble)"/>
+      <!-- east breach, wider -->
+      <rect x="910" y="500" width="80" height="200" fill="#1a1612"/>
+      <path d="M910 490 L990 470 L990 720 L910 700 Z" fill="url(#rubble)"/>
+    </g>
+
+    <g id="props">
+      <!-- stairs north -->
+      <g transform="translate(500,292)">
+        <rect x="0" y="0" width="180" height="150" fill="#4a4036" stroke="#c4b49a" stroke-width="1.5"/>
+        <line x1="0" y1="22" x2="180" y2="22" stroke="#c4b49a" stroke-width="1.4"/>
+        <line x1="0" y1="44" x2="180" y2="44" stroke="#c4b49a" stroke-width="1.4"/>
+        <line x1="0" y1="66" x2="180" y2="66" stroke="#c4b49a" stroke-width="1.4"/>
+        <line x1="0" y1="88" x2="180" y2="88" stroke="#c4b49a" stroke-width="1.4"/>
+        <line x1="0" y1="110" x2="180" y2="110" stroke="#c4b49a" stroke-width="1.4"/>
+        <line x1="0" y1="132" x2="180" y2="132" stroke="#c4b49a" stroke-width="1.4"/>
+      </g>
+      <!-- cross in centre -->
+      <g transform="translate(590,640)">
+        <circle cx="0" cy="0" r="150" fill="url(#crossglow)"/>
+        <circle cx="0" cy="0" r="150" fill="none" stroke="#e0c48a" stroke-width="2.5" stroke-dasharray="10 8"/>
+        <path d="M0 -46 V52 M-28 -18 H28" stroke="#f0e2c4" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="0" cy="0" r="7" fill="#f0c27a"/>
+      </g>
+      <!-- corpses -->
+      <g fill="#a89884" stroke="#2a2622" stroke-width="1.2">
+        <ellipse cx="360" cy="500" rx="26" ry="10" transform="rotate(24 360 500)"/>
+        <ellipse cx="400" cy="860" rx="24" ry="9" transform="rotate(-18 400 860)"/>
+        <ellipse cx="800" cy="860" rx="26" ry="10" transform="rotate(16 800 860)"/>
+        <ellipse cx="820" cy="420" rx="24" ry="9" transform="rotate(-30 820 420)"/>
+        <ellipse cx="340" cy="700" rx="22" ry="9" transform="rotate(70 340 700)"/>
+      </g>
+      <!-- dented armor bits -->
+      <g fill="#8b969e" stroke="#2c3338" stroke-width="1">
+        <rect x="392" y="486" width="18" height="12" rx="2" transform="rotate(20 400 492)"/>
+        <rect x="770" y="848" width="18" height="12" rx="2"/>
+        <rect x="846" y="430" width="16" height="11" rx="2" transform="rotate(-20 854 435)"/>
+      </g>
+      <!-- claw marks near east breach -->
+      <g stroke="#c9b49a" stroke-width="2" opacity="0.8">
+        <path d="M860 560 l28 10 M856 574 l30 8 M854 588 l28 6"/>
+        <path d="M850 640 l26 12 M848 654 l28 8"/>
+      </g>
+      <!-- firing position -->
+      <g transform="translate(450,790)">
+        <circle cx="0" cy="0" r="16" fill="none" stroke="#f3c98a" stroke-width="2.5"/>
+        <circle cx="0" cy="0" r="4" fill="#f3c98a"/>
+      </g>
+      <!-- powder / weapon spot, draft: inside before blessing. marked as optional find -->
+      <g transform="translate(760,760)">
+        <rect x="-16" y="-8" width="32" height="16" rx="2" fill="#3a3024" stroke="#e0c48a" stroke-width="1.5"/>
+        <line x1="-22" y1="0" x2="26" y2="-10" stroke="#c4a574" stroke-width="3"/>
+      </g>
+    </g>
+
+    <g id="lighting">
+      <circle cx="330" cy="340" r="70" fill="url(#lantern)"/>
+      <circle cx="330" cy="340" r="8" fill="#ffd089"/>
+      <circle cx="850" cy="340" r="70" fill="url(#lantern)"/>
+      <circle cx="850" cy="340" r="8" fill="#ffd089"/>
+      <circle cx="590" cy="900" r="64" fill="url(#lantern)"/>
+      <circle cx="520" cy="900" r="7" fill="#ffd089"/>
+      <circle cx="660" cy="900" r="7" fill="#ffd089"/>
+      <circle cx="590" cy="640" r="90" fill="url(#crossglow)"/>
+    </g>
+
+    <g id="encounters-flow">
+      <!-- entry -->
+      <path d="M590 1160 L590 1064" fill="none" stroke="#e0a24a" stroke-width="4.5" stroke-dasharray="14 9" marker-end="url(#arrowAmber)"/>
+      <!-- possessed through door -->
+      <path d="M590 1140 L590 1080" fill="none" stroke="#e0a24a" stroke-width="0"/>
+      <path d="M500 1120 C500 1040 520 980 540 940" fill="none" stroke="#d0685a" stroke-width="4" stroke-dasharray="9 7" marker-end="url(#arrowRed)"/>
+      <!-- possessed west breach -->
+      <path d="M120 640 L250 630 L340 640" fill="none" stroke="#d0685a" stroke-width="4" stroke-dasharray="9 7" marker-end="url(#arrowRed)"/>
+      <!-- possessed east breach -->
+      <path d="M1100 560 L1000 570 L930 590" fill="none" stroke="#d0685a" stroke-width="4" stroke-dasharray="9 7" marker-end="url(#arrowRed)"/>
+      <!-- demon east breach -->
+      <path d="M1120 680 C1040 670 980 660 900 650" fill="none" stroke="#d0685a" stroke-width="6" marker-end="url(#arrowRed)"/>
+      <!-- shot line from firing spot to demon approach, toward knee height implied -->
+      <path d="M468 784 L880 668" fill="none" stroke="#f3c98a" stroke-width="2.5" stroke-dasharray="3 7" marker-end="url(#arrowShot)"/>
+      <!-- fall of demon into radius -->
+      <path d="M860 640 C800 650 740 660 700 670" fill="none" stroke="#d5c4aa" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrowPale)"/>
+      <!-- to stairs after blessing -->
+      <path d="M590 500 L590 450" fill="none" stroke="#d5c4aa" stroke-width="3.5" stroke-dasharray="10 7" marker-end="url(#arrowPale)"/>
+    </g>
+
+    <g id="labels">
+      <text x="590" y="1200" class="lbl halo" font-size="20" text-anchor="middle">Entrada desde el patio</text>
+      <text x="530" y="1040" class="lbl halo" font-size="18" text-anchor="end">Puerta angosta</text>
+
+      <text x="590" y="600" class="lbl halo" font-size="20" text-anchor="middle">Cruz de Mateo</text>
+      <text x="590" y="848" class="small halo" font-size="17" text-anchor="middle">Radio de la cruz</text>
+
+      <text x="150" y="520" class="lbl halo" font-size="18" text-anchor="middle">Brecha oeste</text>
+      <text x="1040" y="440" class="lbl halo" font-size="18" text-anchor="middle">Brecha este</text>
+      <text x="1040" y="780" class="small halo" font-size="16" text-anchor="middle">Rampa del demonio</text>
+
+      <text x="590" y="250" class="lbl halo" font-size="20" text-anchor="middle">Escalera a la cúspide</text>
+
+      <text x="424" y="796" class="small halo" font-size="16" text-anchor="end">Puesto de tiro</text>
+
+      <text x="800" y="800" class="small halo" font-size="16" text-anchor="middle">Arma y pólvora</text>
+      <text x="800" y="822" class="small halo" font-size="15" text-anchor="middle">(lugar según guion)</text>
+
+      <text x="400" y="470" class="small halo" font-size="16" text-anchor="middle">Cadáveres</text>
+
+      <!-- north -->
+      <g transform="translate(1080,90)">
+        <circle cx="0" cy="0" r="32" fill="#1b1814" stroke="#cbb89a" stroke-width="1.5"/>
+        <path d="M0 -22 L8 10 L0 4 L-8 10 Z" fill="#f3eadb"/>
+        <text x="0" y="26" class="lbl" font-size="15" text-anchor="middle">N</text>
+      </g>
+
+      <!-- scale 36 px = 1 m. Chamber inner 640 px = 17.8 m? Let's set 40 px/m.
+           I'll draw scale as 40 px = 1 m. Inner width 640/40 = 16 m. -->
+      <g transform="translate(40,1188)">
+        <line x1="0" y1="0" x2="200" y2="0" stroke="#f3eadb" stroke-width="3"/>
+        <line x1="0" y1="-8" x2="0" y2="8" stroke="#f3eadb" stroke-width="3"/>
+        <line x1="100" y1="-6" x2="100" y2="6" stroke="#f3eadb" stroke-width="2"/>
+        <line x1="200" y1="-8" x2="200" y2="8" stroke="#f3eadb" stroke-width="3"/>
+        <text x="0" y="28" class="small" font-size="16">0</text>
+        <text x="200" y="28" class="small" font-size="16" text-anchor="middle">5 m</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- SUMMIT INSET -->
+  <g id="cuspide" transform="translate(1740,168)">
+    <rect x="0" y="0" width="540" height="1240" fill="#161410" stroke="#4a4036" stroke-width="2"/>
+    <text x="270" y="48" class="zone" font-size="24" text-anchor="middle">CÚSPIDE · OTRO LUGAR</text>
+    <text x="270" y="78" class="small" font-size="17" text-anchor="middle">Se llega con fundido. Planta aparte.</text>
+
+    <g id="terrain-rock-cuspide">
+      <rect x="40" y="110" width="460" height="620" fill="url(#outside)"/>
+    </g>
+    <g id="exterior-walls-cuspide">
+      <rect x="90" y="170" width="360" height="360" fill="url(#brick)" stroke="#2c1c16" stroke-width="3"/>
+      <rect x="70" y="150" width="400" height="400" fill="none" stroke="#6b4a2e" stroke-width="14"/>
+    </g>
+    <g id="interior-walls-cuspide">
+      <rect x="140" y="220" width="260" height="260" fill="url(#wood)" stroke="#3e2e1e" stroke-width="2"/>
+    </g>
+    <g id="doors-cuspide">
+      <!-- stair head -->
+      <rect x="220" y="430" width="100" height="50" fill="#4a4036" stroke="#c4b49a" stroke-width="1.5"/>
+      <line x1="220" y1="446" x2="320" y2="446" stroke="#c4b49a"/>
+      <line x1="220" y1="462" x2="320" y2="462" stroke="#c4b49a"/>
+    </g>
+    <g id="props-cuspide">
+      <!-- rifle -->
+      <line x1="200" y1="300" x2="280" y2="280" stroke="#d8c4a0" stroke-width="4"/>
+      <rect x="196" y="292" width="18" height="10" fill="#6a4a2c"/>
+      <!-- powder -->
+      <ellipse cx="310" cy="300" rx="14" ry="9" fill="#3e3428" stroke="#e0c48a" stroke-width="1.5"/>
+      <!-- north edge jump -->
+      <path d="M150 150 L390 150" stroke="#c45c4a" stroke-width="5"/>
+      <path d="M270 150 L270 110" stroke="#d5c4aa" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#arrowPale)"/>
+    </g>
+    <g id="labels-cuspide">
+      <text x="270" y="250" class="lbl halo" font-size="18" text-anchor="middle">Rifle y pólvora</text>
+      <text x="270" y="524" class="lbl halo" font-size="18" text-anchor="middle">Cabeza de la escalera</text>
+      <text x="270" y="100" class="lbl halo" font-size="18" text-anchor="middle">Borde del salto · norte</text>
+      <text x="270" y="600" class="small" font-size="17" text-anchor="middle">Galería de madera, sin techo entero.</text>
+      <text x="270" y="628" class="small" font-size="17" text-anchor="middle">Pedro entrega el rifle de su hijo</text>
+      <text x="270" y="654" class="small" font-size="17" text-anchor="middle">y se arroja. No se puede impedir.</text>
+      <text x="270" y="700" class="small" font-size="17" text-anchor="middle">La bajada es por el otro lado:</text>
+      <text x="270" y="726" class="small" font-size="17" text-anchor="middle">el cuerpo queda al norte, afuera.</text>
+      <text x="40" y="780" class="zone" font-size="20">Lectura de la cúspide</text>
+      <text x="40" y="814" class="note" font-size="17">El borde norte está abierto y</text>
+      <text x="40" y="840" class="note" font-size="17">marcado por el vacío, no por</text>
+      <text x="40" y="866" class="note" font-size="17">un cartel. El rifle está a la</text>
+      <text x="40" y="892" class="note" font-size="17">vista, junto a la pólvora.</text>
+      <text x="40" y="930" class="note" font-size="17">La simulación es plana: no</text>
+      <text x="40" y="956" class="note" font-size="17">hace falta modelar la altura,</text>
+      <text x="40" y="982" class="note" font-size="17">pero la vista tiene que leerse</text>
+      <text x="40" y="1008" class="note" font-size="17">alta (ARP-798).</text>
+    </g>
+  </g>
+
+  <!-- LEGEND -->
+  <g id="legend" transform="translate(56,1450)">
+    <rect x="0" y="0" width="2688" height="550" rx="8" fill="#171410" stroke="#4a4036" stroke-width="1.5"/>
+    <text x="28" y="42" class="zone" font-size="24">LEYENDA</text>
+
+    <rect x="28" y="68" width="36" height="22" fill="url(#brick)" stroke="#3e281f"/>
+    <text x="76" y="86" class="note" font-size="18">Muro de ladrillo, corte en planta</text>
+
+    <rect x="28" y="106" width="36" height="22" fill="url(#floor)" stroke="#3c362e"/>
+    <text x="76" y="124" class="note" font-size="18">Piso de la cámara</text>
+
+    <rect x="28" y="144" width="36" height="22" fill="url(#rubble)" stroke="#5a5046"/>
+    <text x="76" y="162" class="note" font-size="18">Escombros de brecha</text>
+
+    <rect x="28" y="182" width="36" height="22" fill="#24180f" stroke="#e0c48a" stroke-width="2"/>
+    <text x="76" y="200" class="note" font-size="18">Puerta angosta</text>
+
+    <rect x="28" y="220" width="36" height="22" fill="#4a4036" stroke="#c4b49a"/>
+    <text x="76" y="238" class="note" font-size="18">Escalera</text>
+
+    <circle cx="46" cy="274" r="12" fill="none" stroke="#e0c48a" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="76" y="280" class="note" font-size="18">Radio de la cruz plantada</text>
+
+    <circle cx="46" cy="312" r="9" fill="#ffd089"/>
+    <text x="76" y="318" class="note" font-size="18">Luz práctica: antorcha o farol</text>
+
+    <path d="M30 352 h40" stroke="#e0a24a" stroke-width="4" stroke-dasharray="10 7" marker-end="url(#arrowAmber)"/>
+    <text x="86" y="358" class="note" font-size="18">Entrada del grupo</text>
+
+    <path d="M30 390 h40" stroke="#d0685a" stroke-width="4" stroke-dasharray="8 6" marker-end="url(#arrowRed)"/>
+    <text x="86" y="396" class="note" font-size="18">Poseídos por puerta y brechas</text>
+
+    <path d="M30 428 h40" stroke="#d0685a" stroke-width="6" marker-end="url(#arrowRed)"/>
+    <text x="86" y="434" class="note" font-size="18">Irrupción del demonio grande</text>
+
+    <path d="M560 80 h46" stroke="#f3c98a" stroke-width="2.5" stroke-dasharray="3 6" marker-end="url(#arrowShot)"/>
+    <text x="620" y="86" class="note" font-size="18">Línea de tiro a la rodilla</text>
+
+    <path d="M560 118 h46" stroke="#d5c4aa" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arrowPale)"/>
+    <text x="620" y="124" class="note" font-size="18">Caída del demonio hacia la cruz / subida</text>
+
+    <ellipse cx="582" cy="162" rx="16" ry="7" fill="#a89884"/>
+    <text x="620" y="168" class="note" font-size="18">Cadáver de soldado</text>
+
+    <rect x="568" y="190" width="28" height="12" rx="2" fill="#8b969e"/>
+    <text x="620" y="202" class="note" font-size="18">Armadura abollada</text>
+
+    <circle cx="582" cy="236" r="12" fill="none" stroke="#f3c98a" stroke-width="2.5"/>
+    <text x="620" y="242" class="note" font-size="18">Puesto de tiro</text>
+
+    <text x="1120" y="42" class="zone" font-size="24">PRIMERA LECTURA AL ENTRAR</text>
+    <text x="1120" y="80" class="note" font-size="18">1. Desde la puerta angosta, el centro está iluminado: la cruz, o el lugar donde Mateo la clava.</text>
+    <text x="1120" y="110" class="note" font-size="18">2. El vano estrecho se lee como embudo: los cuerpos se amontonan ahí.</text>
+    <text x="1120" y="140" class="note" font-size="18">3. Las brechas dejan entrar frío y nieve; la del este es más ancha y tiene rampa.</text>
+    <text x="1120" y="170" class="note" font-size="18">4. Cadáveres con mandíbula desencajada y armaduras abolladas dicen qué golpeó acá.</text>
+    <text x="1120" y="200" class="note" font-size="18">5. Marcas de garras en el muro este anticipan al demonio grande.</text>
+    <text x="1120" y="230" class="note" font-size="18">6. La escalera del norte está a la vista, pero el paso a la cúspide espera a que termine el rezo.</text>
+    <text x="1120" y="260" class="note" font-size="18">7. Nada de esto usa carteles ni UI: luz, vanos, restos y marcas.</text>
+
+    <text x="1120" y="312" class="zone" font-size="24">ESCALA</text>
+    <text x="1120" y="350" class="note" font-size="18">La cámara interior se dibuja de unos 16 × 17,5 m, más amplia que el fuste exterior</text>
+    <text x="1120" y="378" class="note" font-size="18">de unos 10 m. Es deliberado: el interior es un stage cerrado y el exterior no muestra</text>
+    <text x="1120" y="406" class="note" font-size="18">su planta. Muros gruesos, zócalo ciego y umbral en recodo sostienen ese desacople.</text>
+    <text x="1120" y="448" class="small" font-size="17">Escala de la planta baja: 40 px = 1 m. La cúspide del recuadro no está a la misma escala.</text>
+    <text x="1120" y="486" class="small" font-size="17">El arma dibujada en el piso es un marcador de hallazgo, no una decisión entre arcabuz y rifle.</text>
+  </g>
+</svg>

@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1700" viewBox="0 0 2400 1700">
+<defs>
+    <pattern id="rockHatch" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <line x1="0" y1="0" x2="0" y2="18" stroke="#6b5f52" stroke-width="1.2" opacity="0.75"/>
+    </pattern>
+    <pattern id="rockHatchB" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(-28)">
+      <line x1="0" y1="0" x2="0" y2="30" stroke="#4a423a" stroke-width="0.9" opacity="0.45"/>
+    </pattern>
+    <pattern id="stoneBlocks" width="34" height="18" patternUnits="userSpaceOnUse">
+      <rect width="34" height="18" fill="#ddd2bf"/>
+      <path d="M0 0.5 H34 M0 17.5 H34 M0 9 H34 M17 0 V9 M7 9 V18 M27 9 V18" fill="none" stroke="#a3927a" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="masonryCore" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="16" height="16" fill="#3b3530"/>
+      <line x1="0" y1="0" x2="0" y2="16" stroke="#2a2521" stroke-width="3.5"/>
+    </pattern>
+    <pattern id="woodGrain" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#b9854a"/>
+      <line x1="0" y1="4" x2="14" y2="4" stroke="#7d5426" stroke-width="1"/>
+      <line x1="0" y1="10" x2="14" y2="10" stroke="#7d5426" stroke-width="1"/>
+    </pattern>
+    <pattern id="flagstones" width="26" height="26" patternUnits="userSpaceOnUse">
+      <rect width="26" height="26" fill="#cfc6b6"/>
+      <path d="M0 0.5 H26 M0 13.5 H26 M13 0 V13 M6 13 V26 M20 13 V26" fill="none" stroke="#a89e8d" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="abyssHatch" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(60)">
+      <line x1="0" y1="0" x2="0" y2="22" stroke="#3a4250" stroke-width="1" opacity="0.8"/>
+    </pattern>
+    <radialGradient id="warmGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd089" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#e09a3c" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#e09a3c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9fb4d8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#9fb4d8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="redGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff7a3c" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ff7a3c" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f4f8f"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a3261c"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1f6b3a"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6a2c91"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c8641a"/>
+    </marker>
+  </defs>
+<rect width="2400" height="1700" fill="#f4efe6"/>
+<text x="60" y="70" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="38" fill="#1d1a17" text-anchor="start" font-weight="bold" font-style="normal">Misión 11 — Las Columnas de Sansón · Estribos y galería bajo el arco central (estribos-interior)</text>
+<text x="60" y="108" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="22" fill="#4a423a" text-anchor="start" font-weight="normal" font-style="normal">Plano de planta · stage interior independiente · se entra por la escalera de bajada del estribo norte (sur del plano)</text>
+<g id="terrain-rock">
+<rect x="60" y="140" width="1500" height="1500" fill="#b9ab96"/>
+<rect x="60" y="140" width="1500" height="1500" fill="url(#rockHatch)"/>
+<rect x="60" y="140" width="1500" height="1500" fill="url(#rockHatchB)"/>
+<rect x="120" y="200" width="300" height="1380" fill="#1b2029"/>
+<rect x="1200" y="200" width="300" height="1380" fill="#1b2029"/>
+<rect x="120" y="200" width="300" height="1380" fill="url(#abyssHatch)"/>
+<rect x="1200" y="200" width="300" height="1380" fill="url(#abyssHatch)"/>
+</g>
+<g id="exterior-walls">
+<rect x="420" y="1300" width="780" height="240" fill="url(#masonryCore)" stroke="#14110e" stroke-width="4"/>
+<rect x="420" y="200" width="780" height="200" fill="url(#masonryCore)" stroke="#14110e" stroke-width="4"/>
+<rect x="420" y="400" width="120" height="900" fill="url(#masonryCore)" stroke="#14110e" stroke-width="4"/>
+<rect x="1080" y="400" width="120" height="900" fill="url(#masonryCore)" stroke="#14110e" stroke-width="4"/>
+<rect x="540" y="400" width="540" height="900" fill="url(#flagstones)"/>
+<rect x="640" y="1300" width="340" height="150" fill="#c9bda8"/>
+</g>
+<g id="interior-walls">
+<path d="M540 520 Q810 480 1080 520" fill="none" stroke="#6b5a48" stroke-width="3" stroke-dasharray="12 8"/>
+<path d="M540 700 Q810 660 1080 700" fill="none" stroke="#6b5a48" stroke-width="3" stroke-dasharray="12 8"/>
+<path d="M540 1000 Q810 960 1080 1000" fill="none" stroke="#6b5a48" stroke-width="3" stroke-dasharray="12 8"/>
+<path d="M540 1180 Q810 1140 1080 1180" fill="none" stroke="#6b5a48" stroke-width="3" stroke-dasharray="12 8"/>
+<rect x="470" y="1060" width="70" height="120" fill="#2a2521" stroke="#14110e" stroke-width="2"/>
+<rect x="1080" y="560" width="120" height="26" fill="#0e0c0a" stroke="#c8641a" stroke-width="2.5"/>
+</g>
+<g id="pillars">
+<rect x="660" y="800" width="80" height="80" fill="url(#stoneBlocks)" stroke="#1d1a17" stroke-width="3.5"/>
+<rect x="880" y="800" width="80" height="80" fill="url(#stoneBlocks)" stroke="#1d1a17" stroke-width="3.5"/>
+<rect x="578" y="578" width="44" height="44" fill="url(#woodGrain)" stroke="#4a2f12" stroke-width="3"/>
+<line x1="578" y1="578" x2="622" y2="622" stroke="#4a2f12" stroke-width="2"/>
+<rect x="998" y="578" width="44" height="44" fill="url(#woodGrain)" stroke="#4a2f12" stroke-width="3"/>
+<line x1="998" y1="578" x2="1042" y2="622" stroke="#4a2f12" stroke-width="2"/>
+<rect x="578" y="838" width="44" height="44" fill="url(#woodGrain)" stroke="#4a2f12" stroke-width="3"/>
+<line x1="578" y1="838" x2="622" y2="882" stroke="#4a2f12" stroke-width="2"/>
+<rect x="998" y="838" width="44" height="44" fill="url(#woodGrain)" stroke="#4a2f12" stroke-width="3"/>
+<line x1="998" y1="838" x2="1042" y2="882" stroke="#4a2f12" stroke-width="2"/>
+<rect x="578" y="1078" width="44" height="44" fill="url(#woodGrain)" stroke="#4a2f12" stroke-width="3"/>
+<line x1="578" y1="1078" x2="622" y2="1122" stroke="#4a2f12" stroke-width="2"/>
+<rect x="998" y="1078" width="44" height="44" fill="url(#woodGrain)" stroke="#4a2f12" stroke-width="3"/>
+<line x1="998" y1="1078" x2="1042" y2="1122" stroke="#4a2f12" stroke-width="2"/>
+</g>
+<g id="doors">
+<rect x="740" y="1450" width="140" height="90" fill="#e8dcc6" stroke="#2b2622" stroke-width="2.5"/>
+<line x1="740" y1="1465" x2="880" y2="1465" stroke="#6b5f52" stroke-width="1.6"/>
+<line x1="740" y1="1480" x2="880" y2="1480" stroke="#6b5f52" stroke-width="1.6"/>
+<line x1="740" y1="1495" x2="880" y2="1495" stroke="#6b5f52" stroke-width="1.6"/>
+<line x1="740" y1="1510" x2="880" y2="1510" stroke="#6b5f52" stroke-width="1.6"/>
+<line x1="740" y1="1525" x2="880" y2="1525" stroke="#6b5f52" stroke-width="1.6"/>
+<rect x="740" y="1536" width="140" height="16" fill="#14110e" stroke="#6a2c91" stroke-width="3"/>
+<rect x="700" y="1288" width="220" height="24" fill="#14110e" stroke="#c8641a" stroke-width="3"/>
+</g>
+<g id="props">
+<circle cx="680" cy="1380" r="14" fill="#3a3a3a" stroke="#111" stroke-width="1.5"/><circle cx="680" cy="1380" r="6.3" fill="none" stroke="#bdbdbd" stroke-width="1.2"/>
+<circle cx="712" cy="1396" r="14" fill="#3a3a3a" stroke="#111" stroke-width="1.5"/><circle cx="712" cy="1396" r="6.3" fill="none" stroke="#bdbdbd" stroke-width="1.2"/>
+<circle cx="690" cy="1420" r="14" fill="#3a3a3a" stroke="#111" stroke-width="1.5"/><circle cx="690" cy="1420" r="6.3" fill="none" stroke="#bdbdbd" stroke-width="1.2"/>
+<circle cx="780" cy="820" r="15" fill="#3a3a3a" stroke="#111" stroke-width="1.5"/><circle cx="780" cy="820" r="6.75" fill="none" stroke="#bdbdbd" stroke-width="1.2"/>
+<circle cx="812" cy="820" r="15" fill="#3a3a3a" stroke="#111" stroke-width="1.5"/><circle cx="812" cy="820" r="6.75" fill="none" stroke="#bdbdbd" stroke-width="1.2"/>
+<circle cx="844" cy="820" r="15" fill="#3a3a3a" stroke="#111" stroke-width="1.5"/><circle cx="844" cy="820" r="6.75" fill="none" stroke="#bdbdbd" stroke-width="1.2"/>
+<circle cx="796" cy="852" r="15" fill="#3a3a3a" stroke="#111" stroke-width="1.5"/><circle cx="796" cy="852" r="6.75" fill="none" stroke="#bdbdbd" stroke-width="1.2"/>
+<circle cx="828" cy="852" r="15" fill="#3a3a3a" stroke="#111" stroke-width="1.5"/><circle cx="828" cy="852" r="6.75" fill="none" stroke="#bdbdbd" stroke-width="1.2"/>
+<rect x="486" y="1090" width="38" height="14" fill="#8a8a8a" stroke="#1d1a17" stroke-width="1.5" transform="rotate(-20 505 1097)"/>
+<rect x="490" y="1130" width="30" height="22" fill="#b9854a" stroke="#4a2f12" stroke-width="1.5"/>
+<ellipse cx="570" cy="1240" rx="16" ry="10" fill="#8d8173" stroke="#4a423a" stroke-width="1.5"/>
+<ellipse cx="1050" cy="1240" rx="16" ry="10" fill="#8d8173" stroke="#4a423a" stroke-width="1.5"/>
+<ellipse cx="560" cy="460" rx="16" ry="10" fill="#8d8173" stroke="#4a423a" stroke-width="1.5"/>
+<ellipse cx="1060" cy="470" rx="16" ry="10" fill="#8d8173" stroke="#4a423a" stroke-width="1.5"/>
+<circle cx="880" cy="880" r="12" fill="none" stroke="#e8dcc6" stroke-width="5"/>
+<circle cx="880" cy="880" r="12" fill="none" stroke="#3e342a" stroke-width="1.5"/>
+</g>
+<g id="lighting">
+<circle cx="560" cy="1300" r="34" fill="url(#warmGlow)"/><circle cx="560" cy="1300" r="6" fill="#ffb347" stroke="#7a3e00" stroke-width="1.5"/>
+<circle cx="1060" cy="1300" r="34" fill="url(#warmGlow)"/><circle cx="1060" cy="1300" r="6" fill="#ffb347" stroke="#7a3e00" stroke-width="1.5"/>
+<circle cx="540" cy="760" r="34" fill="url(#warmGlow)"/><circle cx="540" cy="760" r="6" fill="#ffb347" stroke="#7a3e00" stroke-width="1.5"/>
+<circle cx="1080" cy="760" r="34" fill="url(#warmGlow)"/><circle cx="1080" cy="760" r="6" fill="#ffb347" stroke="#7a3e00" stroke-width="1.5"/>
+<circle cx="540" cy="420" r="34" fill="url(#warmGlow)"/><circle cx="540" cy="420" r="6" fill="#ffb347" stroke="#7a3e00" stroke-width="1.5"/>
+<circle cx="1080" cy="420" r="34" fill="url(#warmGlow)"/><circle cx="1080" cy="420" r="6" fill="#ffb347" stroke="#7a3e00" stroke-width="1.5"/>
+<circle cx="930" cy="1230" r="46" fill="url(#warmGlow)"/>
+<circle cx="930" cy="1230" r="15" fill="#4a4a4a" stroke="#1d1a17" stroke-width="2"/>
+<circle cx="930" cy="1230" r="7" fill="#ffb347"/>
+</g>
+<g id="encounters-flow">
+<path d="M810 1530 L810 1330" stroke="#1f4f8f" stroke-width="7" fill="none" marker-end="url(#arrowBlue)"/>
+<path d="M810 1300 L640 1120 L640 880 L640 620 L980 620 L980 880 L980 1120" stroke="#6a2c91" stroke-width="5" fill="none" stroke-dasharray="12 8" marker-end="url(#arrowPurple)"/>
+<path d="M720 1370 Q760 1200 800 900" stroke="#c8641a" stroke-width="5" fill="none" marker-end="url(#arrowOrange)"/>
+<path d="M830 880 Q900 1000 930 1210" stroke="#f4efe6" stroke-width="6" fill="none"/>
+<path d="M830 880 Q900 1000 930 1210" stroke="#3e342a" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+<path d="M900 1240 L860 1320 L840 1500" stroke="#1f6b3a" stroke-width="5" fill="none" marker-end="url(#arrowGreen)"/>
+<path d="M960 574 L1190 574" stroke="#c8641a" stroke-width="3" fill="none" stroke-dasharray="3 6" marker-end="url(#arrowOrange)"/>
+</g>
+<g id="labels">
+<text x="810" y="1600" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="21" fill="#6a2c91" text-anchor="middle" font-weight="bold" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Entrada: pie de la escalera de bajada</text>
+<text x="810" y="1626" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#6a2c91" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">(viene del exterior, estribo norte)</text>
+<text x="810" y="1350" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="21" fill="#1d1a17" text-anchor="middle" font-weight="bold" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Vestíbulo del estribo</text>
+<text x="600" y="1400" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Barriles</text>
+<text x="600" y="1424" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">para bajar</text>
+<text x="1000" y="1236" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1d1a17" text-anchor="start" font-weight="bold" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Brasero:</text>
+<text x="1000" y="1260" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">se prende la mecha</text>
+<text x="810" y="1262" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round"></text>
+<text x="505" y="1040" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="16" fill="#f4efe6" text-anchor="middle" font-weight="normal" font-style="normal">Nicho:</text>
+<text x="505" y="1204" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="17" fill="#1d1a17" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">cuñas y</text>
+<text x="505" y="1226" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="17" fill="#1d1a17" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">herramientas</text>
+<text x="810" y="760" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="22" fill="#1d1a17" text-anchor="middle" font-weight="bold" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Galería bajo los arcos</text>
+<text x="810" y="786" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round"></text>
+<text x="810" y="940" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="22" fill="#1d1a17" text-anchor="middle" font-weight="bold" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Arco central</text>
+<text x="810" y="966" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">columnas + barriles</text>
+<text x="600" y="560" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="bold" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">P1</text>
+<text x="1020" y="560" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="bold" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">P2</text>
+<text x="600" y="822" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="bold" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">P3</text>
+<text x="1020" y="822" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="bold" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">P4</text>
+<text x="600" y="1062" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="bold" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">P5</text>
+<text x="1020" y="1062" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="bold" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">P6</text>
+<text x="810" y="470" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="middle" font-weight="bold" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Fondo ciego: pila del lado del valle</text>
+<text x="810" y="496" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">(sin salida: se vuelve por donde se entró)</text>
+<text x="1230" y="540" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#c8641a" text-anchor="start" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Mirilla hacia</text>
+<text x="1230" y="564" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#c8641a" text-anchor="start" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">el extremo lejano</text>
+<text x="1230" y="588" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#c8641a" text-anchor="start" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">de la calzada</text>
+<text x="270" y="880" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" fill="#c9d3e6" text-anchor="middle" font-weight="bold" font-style="normal">Vacío</text>
+<text x="270" y="912" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#c9d3e6" text-anchor="middle" font-weight="normal" font-style="normal">del abismo</text>
+<text x="1350" y="880" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" fill="#c9d3e6" text-anchor="middle" font-weight="bold" font-style="normal">Vacío</text>
+<text x="1350" y="912" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#c9d3e6" text-anchor="middle" font-weight="normal" font-style="normal">del abismo</text>
+<text x="905" y="1010" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#3e342a" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Mecha</text>
+<text x="905" y="1034" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#3e342a" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">tendida</text>
+<text x="745" y="1150" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#c8641a" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Acarreo</text>
+<text x="745" y="1172" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#c8641a" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">de barriles</text>
+<text x="560" y="960" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="16" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round"></text>
+<text x="1000" y="1360" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1f6b3a" text-anchor="start" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Salida tras</text>
+<text x="1000" y="1384" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1f6b3a" text-anchor="start" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">prender (15 s)</text>
+<text x="250" y="300" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#2b2622" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Roca del estribo</text>
+</g>
+<g id="north-arrow">
+      <circle cx="1670" cy="210" r="46" fill="#f4efe6" stroke="#1d1a17" stroke-width="2"/>
+      <path d="M1670 174 L1684 232 L1670 220 L1656 232 z" fill="#1d1a17"/>
+      <text x="1670" y="158" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" fill="#1d1a17" text-anchor="middle" font-weight="bold" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">N</text>
+    </g>
+<g id="scale-bar">
+<rect x="1770" y="200" width="110" height="16" fill="#1d1a17" stroke="#1d1a17" stroke-width="1.5"/>
+<rect x="1880" y="200" width="110" height="16" fill="#f4efe6" stroke="#1d1a17" stroke-width="1.5"/>
+<rect x="1990" y="200" width="220" height="16" fill="#1d1a17" stroke="#1d1a17" stroke-width="1.5"/>
+<text x="1770" y="240" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">0</text>
+<text x="1880" y="240" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">5</text>
+<text x="1990" y="240" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">10</text>
+<text x="2210" y="240" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="middle" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">20</text>
+<text x="2232" y="214" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal" stroke="#f4efe6" stroke-width="5" paint-order="stroke" stroke-linejoin="round">m</text>
+</g>
+<text x="1770" y="270" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="17" fill="#4a423a" text-anchor="start" font-weight="normal" font-style="normal">Escala aproximada (1 m ≈ 22 px). Norte = lado del valle.</text>
+<g id="legend"><rect x="1600" y="310" width="740" height="690" rx="10" fill="#fbf8f1" stroke="#1d1a17" stroke-width="2"/>
+<text x="1624" y="352" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" fill="#1d1a17" text-anchor="start" font-weight="bold" font-style="normal">Leyenda</text>
+<rect x="1636" y="377" width="32" height="20" fill="#b9ab96" stroke="#6b5f52"/>
+<text x="1696" y="394" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Roca del estribo / ladera</text>
+<rect x="1636" y="417" width="32" height="20" fill="#1b2029"/>
+<text x="1696" y="434" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Vacío del abismo bajo los arcos</text>
+<rect x="1636" y="457" width="32" height="20" fill="url(#masonryCore)"/>
+<text x="1696" y="474" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Mampostería maciza (estribos, muros)</text>
+<rect x="1636" y="497" width="32" height="20" fill="url(#flagstones)" stroke="#2b2622"/>
+<text x="1696" y="514" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Piso de la galería</text>
+<path d="M1634 553 Q1652 537 1670 553" fill="none" stroke="#6b5a48" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="1696" y="554" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Arco fajón de la bóveda (proyección)</text>
+<rect x="1639" y="574" width="26" height="26" fill="url(#stoneBlocks)" stroke="#1d1a17" stroke-width="2.5"/>
+<text x="1696" y="594" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Columna de piedra del arco central</text>
+<rect x="1639" y="614" width="26" height="26" fill="url(#woodGrain)" stroke="#4a2f12" stroke-width="2.5"/>
+<text x="1696" y="634" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Puntal de madera (P1–P6, se hacha)</text>
+<circle cx="1652" cy="667" r="11" fill="#3a3a3a" stroke="#111" stroke-width="1.5"/><circle cx="1652" cy="667" r="4.95" fill="none" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="1696" y="674" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Barril de pólvora</text>
+<line x1="1634" y1="707" x2="1670" y2="707" stroke="#3e342a" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="1696" y="714" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Mecha tendida</text>
+<circle cx="1652" cy="747" r="7" fill="#ffb347" stroke="#7a3e00" stroke-width="1.5"/>
+<text x="1696" y="754" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Antorcha / brasero</text>
+<rect x="1636" y="781" width="32" height="12" fill="#14110e" stroke="#6a2c91" stroke-width="2.5"/>
+<text x="1696" y="794" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Escalera / portal desde el exterior</text>
+<line x1="1634" y1="827" x2="1666" y2="827" stroke="#1f4f8f" stroke-width="6" marker-end="url(#arrowBlue)"/>
+<text x="1696" y="834" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Entrada de Juan</text>
+<line x1="1634" y1="867" x2="1666" y2="867" stroke="#6a2c91" stroke-width="5" stroke-dasharray="10 7" marker-end="url(#arrowPurple)"/>
+<text x="1696" y="874" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Recorrido para debilitar puntales</text>
+<line x1="1634" y1="907" x2="1666" y2="907" stroke="#c8641a" stroke-width="5" marker-end="url(#arrowOrange)"/>
+<text x="1696" y="914" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Acarreo de barriles / línea de vista</text>
+<line x1="1634" y1="947" x2="1666" y2="947" stroke="#1f6b3a" stroke-width="5" marker-end="url(#arrowGreen)"/>
+<text x="1696" y="954" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">Salida después de prender la mecha</text>
+</g>
+<g id="zone-notes"><rect x="1600" y="1024" width="740" height="434" rx="10" fill="#fbf8f1" stroke="#1d1a17" stroke-width="2"/>
+<text x="1624" y="1066" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="22" fill="#1d1a17" text-anchor="start" font-weight="bold" font-style="normal">Notas por zona</text>
+<text x="1624" y="1096" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">A · Escalera y vestíbulo: se baja desde el costado del estribo</text>
+<text x="1624" y="1126" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">    norte. Los barriles esperan acá; los aliados ayudan a subirlos</text>
+<text x="1624" y="1156" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">    de a uno. El brasero marca dónde termina la mecha.</text>
+<text x="1624" y="1186" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">B · Galería: seis puntales de madera (P1–P6) contra los muros.</text>
+<text x="1624" y="1216" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">    Se rompen a golpes; con el hacha, más rápido. Si queda alguno,</text>
+<text x="1624" y="1246" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">    el puente no cae (ARP-763).</text>
+<text x="1624" y="1276" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">C · Arco central: dos columnas de piedra («las columnas de</text>
+<text x="1624" y="1306" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">    Sansón») y la pila de barriles. Desde la mirilla del muro este</text>
+<text x="1624" y="1336" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">    se ve el extremo lejano, donde quedó el herido.</text>
+<text x="1624" y="1366" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">D · Fondo ciego: no hay salida hacia el valle. La decisión de los</text>
+<text x="1624" y="1396" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">    15 s se toma con la mecha tendida: volver a subir y correr al</text>
+<text x="1624" y="1426" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="19" fill="#1d1a17" text-anchor="start" font-weight="normal" font-style="normal">    herido, o prender y salir.</text>
+</g>
+</svg>

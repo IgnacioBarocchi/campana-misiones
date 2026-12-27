@@ -1,0 +1,558 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2600" height="1900" viewBox="0 0 2600 1900">
+  <defs>
+    <pattern id="rockHatch" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(36)">
+      <line x1="0" y1="0" x2="0" y2="16" stroke="#6e6256" stroke-width="1.15" opacity="0.72"/>
+    </pattern>
+    <pattern id="rockHatchB" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+      <line x1="0" y1="0" x2="0" y2="28" stroke="#4c443c" stroke-width="0.9" opacity="0.5"/>
+    </pattern>
+    <pattern id="stoneBlocks" width="32" height="18" patternUnits="userSpaceOnUse">
+      <rect width="32" height="18" fill="#e6dcc8"/>
+      <path d="M0 0.5 H32 M0 17.5 H32 M0 9 H32 M16 0 V9 M6 9 V18 M26 9 V18" fill="none" stroke="#a89880" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="masonryCore" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="18" height="18" fill="#3a342e"/>
+      <line x1="0" y1="0" x2="0" y2="18" stroke="#2a2622" stroke-width="4"/>
+    </pattern>
+    <pattern id="straw" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M3 16 L9 5 M12 18 L18 8 M6 9 L8 6" stroke="#7a6848" stroke-width="0.7" opacity="0.4"/>
+    </pattern>
+    <radialGradient id="lanternGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd089" stop-opacity="0.75"/>
+      <stop offset="42%" stop-color="#e09a3c" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#e09a3c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="boticaGlow" cx="50%" cy="55%" r="62%">
+      <stop offset="0%" stop-color="#f2b65c" stop-opacity="0.5"/>
+      <stop offset="70%" stop-color="#c47a28" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#c47a28" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 1.1 L9.2 5 L0 8.9 Z" fill="#e0a24a"/>
+    </marker>
+    <marker id="arrowReturn" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 1.1 L9.2 5 L0 8.9 Z" fill="#d5c4aa"/>
+    </marker>
+    <marker id="arrowSight" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1.1 L9.2 5 L0 8.9 Z" fill="#f3c98a"/>
+    </marker>
+    <style>
+      .title { font-family: "Cinzel", "EB Garamond", serif; fill: #f3eadb; }
+      .label { font-family: "EB Garamond", "Source Serif Pro", serif; fill: #f0e6d4; }
+      .small { font-family: "Source Serif Pro", "EB Garamond", serif; fill: #d9cbb6; }
+      .zone { font-family: "Cinzel", serif; fill: #f6ead4; }
+      .muted { font-family: "Source Serif Pro", serif; fill: #b7aa98; }
+    </style>
+  </defs>
+
+<rect x="0.0" y="0.0" width="2600.0" height="1900.0" fill="#101214"/>
+<rect x="16.0" y="16.0" width="2568.0" height="1868.0" fill="none" stroke="#8a7a64" stroke-width="1.5"/>
+<rect x="24.0" y="24.0" width="2552.0" height="1852.0" fill="none" stroke="#3a342e" stroke-width="0.8"/>
+<g id="title-block">
+<text x="56.0" y="74.0" class="title" font-size="40" text-anchor="start" letter-spacing="1.6">MISIÓN 09 — LA SAL DE LA MUJER DE LOT</text>
+<text x="56.0" y="112.0" class="label" font-size="26" text-anchor="start" fill="#d7b27a" >El Lazareto de las Monjas · Planta de diseño de nivel</text>
+<text x="2544.0" y="70.0" class="small" font-size="18" text-anchor="end" >Acto III · La miseria humana · Año 1213</text>
+<text x="2544.0" y="98.0" class="small" font-size="18" text-anchor="end" >Knowledge check anatómico · 40–50 min</text>
+<line x1="56.0" y1="132.0" x2="2544.0" y2="132.0" stroke="#6e6254" stroke-width="1"/>
+</g>
+<g id="mountain-rock">
+<rect x="36.0" y="146.0" width="2528.0" height="1344.0" fill="#24211e"/>
+<rect x="36.0" y="146.0" width="2528.0" height="1344.0" fill="url(#rockHatch)"/>
+<rect x="36.0" y="146.0" width="2528.0" height="1344.0" fill="url(#rockHatchB)"/>
+<path d="M60 188 C 240 168, 420 208, 620 182 S 980 166, 1200 194 S 1600 174, 1860 198 S 2260 172, 2520 196" fill="none" stroke="#75685a" stroke-width="1.4" opacity="0.55"/>
+<path d="M70 300 C 280 276, 520 318, 760 290" fill="none" stroke="#75685a" stroke-width="1.4" opacity="0.55"/>
+<path d="M1760 292 C 1980 268, 2200 314, 2500 286" fill="none" stroke="#75685a" stroke-width="1.4" opacity="0.55"/>
+</g>
+<g id="exterior-approach">
+<path d="M960 1156 L1360 1156 L1410 1490 L910 1490 Z" fill="#1a1815"/>
+<path d="M1040 1156 L1280 1156 L1316 1484 L1004 1484 Z" fill="#2c261e"/>
+<path d="M1040 1156 L1004 1484" fill="none" stroke="#7a684c" stroke-width="1.5" stroke-dasharray="7 6" opacity="0.75"/>
+<path d="M1280 1156 L1316 1484" fill="none" stroke="#7a684c" stroke-width="1.5" stroke-dasharray="7 6" opacity="0.75"/>
+</g>
+<g id="floors">
+<rect x="1016.0" y="236.0" width="248.0" height="164.0" fill="#2c2824"/>
+<rect x="560.0" y="430.0" width="1160.0" height="110.0" fill="#26221e"/>
+<rect x="560.0" y="572.0" width="340.0" height="548.0" fill="#2a261f"/>
+<rect x="560.0" y="572.0" width="340.0" height="548.0" fill="url(#straw)"/>
+<rect x="1364.0" y="572.0" width="356.0" height="548.0" fill="#27241f"/>
+<rect x="1364.0" y="572.0" width="356.0" height="548.0" fill="url(#straw)"/>
+<rect x="916.0" y="792.0" width="432.0" height="328.0" fill="#302a22"/>
+<rect x="916.0" y="792.0" width="432.0" height="328.0" fill="url(#straw)"/>
+<rect x="1000.0" y="572.0" width="280.0" height="188.0" fill="#3c2e1e"/>
+<ellipse cx="1140.0" cy="666.0" rx="168" ry="118" fill="url(#boticaGlow)"/>
+<rect x="1296.0" y="540.0" width="68.0" height="252.0" fill="#2a261f"/>
+<rect x="916.0" y="540.0" width="68.0" height="252.0" fill="url(#masonryCore)"/>
+</g>
+<g id="interior-walls">
+<rect x="994.0" y="214.0" width="292.0" height="22.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="994.0" y="236.0" width="22.0" height="164.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="1264.0" y="236.0" width="22.0" height="164.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="994.0" y="400.0" width="292.0" height="22.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="544.0" y="414.0" width="1192.0" height="16.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="544.0" y="430.0" width="16.0" height="126.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="1720.0" y="430.0" width="16.0" height="126.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="560.0" y="540.0" width="1160.0" height="16.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="544.0" y="572.0" width="16.0" height="564.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="544.0" y="1120.0" width="356.0" height="16.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="1720.0" y="572.0" width="16.0" height="564.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="1364.0" y="1120.0" width="372.0" height="16.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="900.0" y="572.0" width="16.0" height="548.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="1348.0" y="572.0" width="16.0" height="548.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="984.0" y="556.0" width="312.0" height="16.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="984.0" y="572.0" width="16.0" height="188.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="1280.0" y="572.0" width="16.0" height="188.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="984.0" y="760.0" width="312.0" height="16.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="916.0" y="776.0" width="68.0" height="16.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="1296.0" y="776.0" width="52.0" height="16.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+</g>
+<g id="exterior-walls">
+<rect x="940.0" y="1120.0" width="420.0" height="36.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+</g>
+<g id="doors">
+<rect x="899.0" y="986.0" width="18.0" height="74.0" fill="#2c2820"/>
+<line x1="900.0" y1="986.0" x2="916.0" y2="986.0" stroke="#f0e6d4" stroke-width="1.5"/>
+<line x1="900.0" y1="1060.0" x2="916.0" y2="1060.0" stroke="#f0e6d4" stroke-width="1.5"/>
+<rect x="1347.0" y="986.0" width="18.0" height="74.0" fill="#2c2820"/>
+<line x1="1348.0" y1="986.0" x2="1364.0" y2="986.0" stroke="#f0e6d4" stroke-width="1.5"/>
+<line x1="1348.0" y1="1060.0" x2="1364.0" y2="1060.0" stroke="#f0e6d4" stroke-width="1.5"/>
+<rect x="648.0" y="539.0" width="86.0" height="18.0" fill="#28241f"/>
+<rect x="1548.0" y="539.0" width="86.0" height="18.0" fill="#28241f"/>
+<rect x="1304.0" y="539.0" width="52.0" height="18.0" fill="#2a261f"/>
+<rect x="1302.0" y="775.0" width="42.0" height="18.0" fill="#2e2922"/>
+<rect x="1090.0" y="1119.0" width="84.0" height="38.0" fill="#241f1a"/>
+<rect x="1114.0" y="399.0" width="54.0" height="24.0" fill="#2a2622"/>
+<rect x="1110.0" y="759.0" width="62.0" height="18.0" fill="#3c2e1e"/>
+<path d="M1090 1154 L1084 1204 L1122 1196 L1124 1154" fill="#4a3424" stroke="#e6d3b0" stroke-width="1.5"/>
+<path d="M1174 1154 L1180 1204 L1142 1196 L1140 1154" fill="#4a3424" stroke="#e6d3b0" stroke-width="1.5"/>
+<line x1="1088.0" y1="1174.0" x2="1120.0" y2="1170.0" stroke="#d5d0c6" stroke-width="2.2"/>
+<line x1="1176.0" y1="1174.0" x2="1144.0" y2="1170.0" stroke="#d5d0c6" stroke-width="2.2"/>
+<line x1="1098.0" y1="1184.0" x2="1110.0" y2="1184.0" stroke="#f7f4ee" stroke-width="2.4"/>
+<line x1="1104.0" y1="1178.0" x2="1104.0" y2="1190.0" stroke="#f7f4ee" stroke-width="2.4"/>
+<line x1="1154.0" y1="1184.0" x2="1166.0" y2="1184.0" stroke="#f7f4ee" stroke-width="2.4"/>
+<line x1="1160.0" y1="1178.0" x2="1160.0" y2="1190.0" stroke="#f7f4ee" stroke-width="2.4"/>
+<line x1="996.0" y1="1138.0" x2="1012.0" y2="1138.0" stroke="#f7f4ee" stroke-width="2.4"/>
+<line x1="1004.0" y1="1130.0" x2="1004.0" y2="1146.0" stroke="#f7f4ee" stroke-width="2.4"/>
+<line x1="1256.0" y1="1138.0" x2="1272.0" y2="1138.0" stroke="#f7f4ee" stroke-width="2.4"/>
+<line x1="1264.0" y1="1130.0" x2="1264.0" y2="1146.0" stroke="#f7f4ee" stroke-width="2.4"/>
+<line x1="1116.0" y1="759.0" x2="1116.0" y2="777.0" stroke="#efe6d6" stroke-width="2.3"/>
+<line x1="1124.0" y1="759.0" x2="1124.0" y2="777.0" stroke="#efe6d6" stroke-width="2.3"/>
+<line x1="1132.0" y1="759.0" x2="1132.0" y2="777.0" stroke="#efe6d6" stroke-width="2.3"/>
+<line x1="1140.0" y1="759.0" x2="1140.0" y2="777.0" stroke="#efe6d6" stroke-width="2.3"/>
+<line x1="1148.0" y1="759.0" x2="1148.0" y2="777.0" stroke="#efe6d6" stroke-width="2.3"/>
+<line x1="1156.0" y1="759.0" x2="1156.0" y2="777.0" stroke="#efe6d6" stroke-width="2.3"/>
+<line x1="1164.0" y1="759.0" x2="1164.0" y2="777.0" stroke="#efe6d6" stroke-width="2.3"/>
+<line x1="1108.0" y1="767.0" x2="1174.0" y2="767.0" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1116.0" y="403.0" width="50.0" height="15.0" fill="#3a332c" stroke="#efe6d6" stroke-width="1.5"/>
+<line x1="1120.0" y1="410.0" x2="1162.0" y2="410.0" stroke="#d5d0c6" stroke-width="2"/>
+<path d="M1122 422 q 9 11 20 2 q 9 -8 20 3" fill="none" stroke="#e0d6c4" stroke-width="2.1"/>
+<rect x="1136.0" y="426.0" width="11.0" height="9.0" fill="#161412" stroke="#e6d3b0" stroke-width="1.3" rx="1"/>
+</g>
+<g id="mountain-rock-foreground">
+<path d="M36 1136 L544 1136 L544 1490 L36 1490 Z" fill="#24211e"/>
+<path d="M36 1136 L544 1136 L544 1490 L36 1490 Z" fill="url(#rockHatch)"/>
+<path d="M544 1136 L940 1136 L940 1156 L900 1490 L544 1490 Z" fill="#24211e"/>
+<path d="M544 1136 L940 1136 L940 1156 L900 1490 L544 1490 Z" fill="url(#rockHatch)"/>
+<path d="M1736 1136 L2564 1136 L2564 1490 L1736 1490 Z" fill="#24211e"/>
+<path d="M1736 1136 L2564 1136 L2564 1490 L1736 1490 Z" fill="url(#rockHatch)"/>
+<path d="M1360 1136 L1736 1136 L1736 1490 L1424 1490 L1360 1156 Z" fill="#24211e"/>
+<path d="M1360 1136 L1736 1136 L1736 1490 L1424 1490 L1360 1156 Z" fill="url(#rockHatch)"/>
+<path d="M56 1268 C 180 1248, 300 1284, 430 1260 S 500 1270, 530 1262" fill="none" stroke="#75685a" stroke-width="1.4" opacity="0.5"/>
+<path d="M1780 1274 C 1960 1248, 2160 1290, 2340 1262 S 2480 1276, 2520 1264" fill="none" stroke="#75685a" stroke-width="1.4" opacity="0.5"/>
+</g>
+<g id="pillars">
+<rect x="1008.0" y="868.0" width="36.0" height="36.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1014.0" y="874.0" width="24.0" height="24.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<rect x="1220.0" y="868.0" width="36.0" height="36.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1226.0" y="874.0" width="24.0" height="24.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<rect x="1008.0" y="1004.0" width="36.0" height="36.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1014.0" y="1010.0" width="24.0" height="24.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<rect x="1220.0" y="1004.0" width="36.0" height="36.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1226.0" y="1010.0" width="24.0" height="24.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<path d="M1008 884 q 12 10 5 24 q -10 6 -18 0" fill="#1c140e" opacity="0.9"/>
+<path d="M1012 878 q 16 12 8 28" fill="none" stroke="#4a2c18" stroke-width="3.2"/>
+<path d="M1054 922 l 18 0 l 3 17 q -9 13 -21 0 z" fill="#6a5844" stroke="#e0a24a" stroke-width="1.4"/>
+<path d="M1058 930 q 7 5 13 -1" fill="none" stroke="#d06a30" stroke-width="1.5"/>
+<rect x="1412.0" y="648.0" width="38.0" height="38.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1418.0" y="654.0" width="26.0" height="26.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<rect x="1412.0" y="808.0" width="38.0" height="38.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1418.0" y="814.0" width="26.0" height="26.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<rect x="1412.0" y="958.0" width="38.0" height="38.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1418.0" y="964.0" width="26.0" height="26.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<rect x="1508.0" y="648.0" width="38.0" height="38.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1514.0" y="654.0" width="26.0" height="26.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<rect x="1508.0" y="808.0" width="38.0" height="38.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1514.0" y="814.0" width="26.0" height="26.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<rect x="1508.0" y="958.0" width="38.0" height="38.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1514.0" y="964.0" width="26.0" height="26.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<rect x="1604.0" y="648.0" width="38.0" height="38.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1610.0" y="654.0" width="26.0" height="26.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<rect x="1604.0" y="808.0" width="38.0" height="38.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1610.0" y="814.0" width="26.0" height="26.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<rect x="1604.0" y="958.0" width="38.0" height="38.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="1610.0" y="964.0" width="26.0" height="26.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<rect x="748.0" y="748.0" width="32.0" height="32.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="754.0" y="754.0" width="20.0" height="20.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<rect x="748.0" y="1000.0" width="32.0" height="32.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="754.0" y="1006.0" width="20.0" height="20.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+</g>
+<g id="beds">
+<rect x="928.0" y="848.0" width="68.0" height="30.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="931.0" y="851.0" width="14.0" height="24.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="928.0" y="936.0" width="68.0" height="30.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="931.0" y="939.0" width="14.0" height="24.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="928.0" y="1036.0" width="68.0" height="30.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="931.0" y="1039.0" width="14.0" height="24.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="1268.0" y="848.0" width="68.0" height="30.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="1271.0" y="851.0" width="14.0" height="24.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="1268.0" y="936.0" width="68.0" height="30.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="1271.0" y="939.0" width="14.0" height="24.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="1268.0" y="1036.0" width="68.0" height="30.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="1271.0" y="1039.0" width="14.0" height="24.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="584.0" y="648.0" width="76.0" height="28.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="587.0" y="651.0" width="14.0" height="22.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="584.0" y="724.0" width="76.0" height="28.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="587.0" y="727.0" width="14.0" height="22.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="584.0" y="800.0" width="76.0" height="28.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="587.0" y="803.0" width="14.0" height="22.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="584.0" y="1072.0" width="76.0" height="28.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="587.0" y="1075.0" width="14.0" height="22.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="816.0" y="690.0" width="72.0" height="28.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="819.0" y="693.0" width="14.0" height="22.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="816.0" y="770.0" width="72.0" height="28.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="819.0" y="773.0" width="14.0" height="22.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="816.0" y="850.0" width="72.0" height="28.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="819.0" y="853.0" width="14.0" height="22.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="816.0" y="930.0" width="72.0" height="28.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="819.0" y="933.0" width="14.0" height="22.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="816.0" y="1064.0" width="72.0" height="28.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="819.0" y="1067.0" width="14.0" height="22.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="1660.0" y="660.0" width="48.0" height="26.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="1663.0" y="663.0" width="13.4" height="20.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="1660.0" y="780.0" width="48.0" height="26.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="1663.0" y="783.0" width="13.4" height="20.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="1660.0" y="910.0" width="48.0" height="26.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="1663.0" y="913.0" width="13.4" height="20.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<rect x="1660.0" y="1030.0" width="48.0" height="26.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="1663.0" y="1033.0" width="13.4" height="20.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+</g>
+<g id="deposito">
+<rect x="560.0" y="888.0" width="120.0" height="16.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="680.0" y="888.0" width="16.0" height="156.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="560.0" y="1044.0" width="136.0" height="16.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.15"/>
+<rect x="680.0" y="948.0" width="17.0" height="48.0" fill="#2a261f"/>
+<rect x="578.0" y="916.0" width="74.0" height="22.0" fill="#3c3228" stroke="#d2c3ab" stroke-width="1"/>
+<rect x="578.0" y="950.0" width="48.0" height="30.0" fill="#3c3228" stroke="#d2c3ab" stroke-width="1"/>
+<rect x="636.0" y="956.0" width="28.0" height="24.0" fill="#4a3c2c" stroke="#d7b27a" stroke-width="1"/>
+</g>
+<g id="salt-tubs">
+<ellipse cx="1056" cy="1076" rx="14" ry="10.9" fill="#4a4034" stroke="#efe8da" stroke-width="1.6"/>
+<ellipse cx="1056" cy="1075" rx="8.7" ry="5.9" fill="#f3efe6"/>
+<ellipse cx="1074" cy="1088" rx="24" ry="11" fill="#e9e3d6" opacity="0.9"/>
+<g transform="rotate(-16 1096 1090)">
+<ellipse cx="1096" cy="1090" rx="22" ry="8" fill="#e4ddd0" stroke="#f0e6d4" stroke-width="1"/>
+<circle cx="1078" cy="1090" r="6" fill="#e4ddd0" stroke="#f0e6d4" stroke-width="1"/>
+<ellipse cx="1098" cy="1090" rx="15" ry="5.5" fill="#f7f4ee" opacity="0.8"/>
+</g>
+<g transform="rotate(0 1302 1051)">
+<ellipse cx="1302" cy="1051" rx="22" ry="8" fill="#9aa090" stroke="#f0e6d4" stroke-width="1"/>
+<circle cx="1284" cy="1051" r="6" fill="#9aa090" stroke="#f0e6d4" stroke-width="1"/>
+<path d="M1296 1039 l4 -6 l3 6 l4 -6" fill="none" stroke="#e0a24a" stroke-width="1.7"/>
+<path d="M1308 1063 l4 6 l3 -6 l4 6" fill="none" stroke="#e0a24a" stroke-width="1.7"/>
+</g>
+<ellipse cx="700" cy="760" rx="12" ry="9.4" fill="#4a4034" stroke="#efe8da" stroke-width="1.6"/>
+<ellipse cx="700" cy="759" rx="7.4" ry="5.0" fill="#f3efe6"/>
+<ellipse cx="690" cy="1010" rx="12" ry="9.4" fill="#4a4034" stroke="#efe8da" stroke-width="1.6"/>
+<ellipse cx="690" cy="1009" rx="7.4" ry="5.0" fill="#f3efe6"/>
+<ellipse cx="700" cy="668" rx="11" ry="8.6" fill="#4a4034" stroke="#efe8da" stroke-width="1.6"/>
+<ellipse cx="700" cy="667" rx="6.8" ry="4.6" fill="#f3efe6"/>
+<g transform="rotate(6 688 850)">
+<ellipse cx="688" cy="850" rx="22" ry="8" fill="#9aa090" stroke="#f0e6d4" stroke-width="1"/>
+<circle cx="670" cy="850" r="6" fill="#9aa090" stroke="#f0e6d4" stroke-width="1"/>
+<path d="M682 838 l4 -6 l3 6 l4 -6" fill="none" stroke="#e0a24a" stroke-width="1.7"/>
+<path d="M694 862 l4 6 l3 -6 l4 6" fill="none" stroke="#e0a24a" stroke-width="1.7"/>
+</g>
+<g transform="rotate(-8 700 1090)">
+<ellipse cx="700" cy="1090" rx="22" ry="8" fill="#9aa090" stroke="#f0e6d4" stroke-width="1"/>
+<circle cx="682" cy="1090" r="6" fill="#9aa090" stroke="#f0e6d4" stroke-width="1"/>
+<path d="M694 1078 l4 -6 l3 6 l4 -6" fill="none" stroke="#e0a24a" stroke-width="1.7"/>
+<path d="M706 1102 l4 6 l3 -6 l4 6" fill="none" stroke="#e0a24a" stroke-width="1.7"/>
+</g>
+<ellipse cx="1456" cy="1084" rx="12" ry="9.4" fill="#4a4034" stroke="#efe8da" stroke-width="1.6"/>
+<ellipse cx="1456" cy="1083" rx="7.4" ry="5.0" fill="#f3efe6"/>
+<g transform="rotate(10 1568 1092)">
+<ellipse cx="1568" cy="1092" rx="22" ry="8" fill="#9aa090" stroke="#f0e6d4" stroke-width="1"/>
+<circle cx="1550" cy="1092" r="6" fill="#9aa090" stroke="#f0e6d4" stroke-width="1"/>
+<path d="M1562 1080 l4 -6 l3 6 l4 -6" fill="none" stroke="#e0a24a" stroke-width="1.7"/>
+<path d="M1574 1104 l4 6 l3 -6 l4 6" fill="none" stroke="#e0a24a" stroke-width="1.7"/>
+</g>
+</g>
+<g id="lighting-altar">
+<circle cx="1132" cy="948" r="128" fill="url(#lanternGlow)"/>
+<rect x="1084.0" y="922.0" width="96.0" height="52.0" fill="#4a3424" stroke="#e6d3b0" stroke-width="1.6" rx="3"/>
+<circle cx="1080" cy="948" r="12" fill="#2a221c" stroke="#e0d4c0" stroke-width="1.6"/>
+<circle cx="1184" cy="948" r="12" fill="#2a221c" stroke="#e0d4c0" stroke-width="1.6"/>
+<line x1="1132.0" y1="928.0" x2="1132.0" y2="964.0" stroke="#f3eadb" stroke-width="2.5"/>
+<line x1="1119.0" y1="940.0" x2="1145.0" y2="940.0" stroke="#f3eadb" stroke-width="2.5"/>
+<circle cx="1100" cy="933" r="15" fill="url(#lanternGlow)"/>
+<rect x="1096.0" y="928.0" width="8.0" height="10.0" fill="#f0c27a" stroke="#fff1d2" stroke-width="0.8" rx="1"/>
+<circle cx="1164" cy="933" r="15" fill="url(#lanternGlow)"/>
+<rect x="1160.0" y="928.0" width="8.0" height="10.0" fill="#f0c27a" stroke="#fff1d2" stroke-width="0.8" rx="1"/>
+<circle cx="1100" cy="962" r="15" fill="url(#lanternGlow)"/>
+<rect x="1096.0" y="957.0" width="8.0" height="10.0" fill="#f0c27a" stroke="#fff1d2" stroke-width="0.8" rx="1"/>
+<circle cx="1164" cy="962" r="15" fill="url(#lanternGlow)"/>
+<rect x="1160.0" y="957.0" width="8.0" height="10.0" fill="#f0c27a" stroke="#fff1d2" stroke-width="0.8" rx="1"/>
+<circle cx="1044" cy="636" r="24" fill="url(#lanternGlow)"/>
+<circle cx="1044" cy="636" r="3.2" fill="#ffe2a8"/>
+<circle cx="1236" cy="636" r="24" fill="url(#lanternGlow)"/>
+<circle cx="1236" cy="636" r="3.2" fill="#ffe2a8"/>
+<circle cx="1140" cy="608" r="24" fill="url(#lanternGlow)"/>
+<circle cx="1140" cy="608" r="3.2" fill="#ffe2a8"/>
+</g>
+<g id="botica">
+<rect x="1048.0" y="684.0" width="184.0" height="26.0" fill="#4a3424" stroke="#e6d3b0" stroke-width="1.4"/>
+<rect x="1022.0" y="586.0" width="236.0" height="16.0" fill="#3a2c20" stroke="#d2c3ab" stroke-width="1"/>
+<rect x="1034" y="578" width="8" height="14" rx="1.5" fill="#c9843a" stroke="#f0d2a0" stroke-width="0.6"/>
+<rect x="1052" y="578" width="8" height="14" rx="1.5" fill="#c9843a" stroke="#f0d2a0" stroke-width="0.6"/>
+<rect x="1070" y="578" width="8" height="14" rx="1.5" fill="#c9843a" stroke="#f0d2a0" stroke-width="0.6"/>
+<rect x="1088" y="578" width="8" height="14" rx="1.5" fill="#c9843a" stroke="#f0d2a0" stroke-width="0.6"/>
+<rect x="1106" y="578" width="8" height="14" rx="1.5" fill="#c9843a" stroke="#f0d2a0" stroke-width="0.6"/>
+<rect x="1124" y="578" width="8" height="14" rx="1.5" fill="#c9843a" stroke="#f0d2a0" stroke-width="0.6"/>
+<rect x="1142" y="578" width="8" height="14" rx="1.5" fill="#c9843a" stroke="#f0d2a0" stroke-width="0.6"/>
+<rect x="1160" y="578" width="8" height="14" rx="1.5" fill="#c9843a" stroke="#f0d2a0" stroke-width="0.6"/>
+<rect x="1178" y="578" width="8" height="14" rx="1.5" fill="#c9843a" stroke="#f0d2a0" stroke-width="0.6"/>
+<rect x="1196" y="578" width="8" height="14" rx="1.5" fill="#c9843a" stroke="#f0d2a0" stroke-width="0.6"/>
+<rect x="1214" y="578" width="8" height="14" rx="1.5" fill="#c9843a" stroke="#f0d2a0" stroke-width="0.6"/>
+<rect x="1232" y="578" width="8" height="14" rx="1.5" fill="#c9843a" stroke="#f0d2a0" stroke-width="0.6"/>
+<rect x="1072" y="690" width="7" height="13" rx="1.5" fill="#d9a15a" stroke="#f6e2bc" stroke-width="0.6"/>
+<rect x="1092" y="690" width="7" height="13" rx="1.5" fill="#d9a15a" stroke="#f6e2bc" stroke-width="0.6"/>
+<rect x="1112" y="690" width="7" height="13" rx="1.5" fill="#d9a15a" stroke="#f6e2bc" stroke-width="0.6"/>
+<rect x="1186" y="690" width="7" height="13" rx="1.5" fill="#d9a15a" stroke="#f6e2bc" stroke-width="0.6"/>
+<rect x="1206" y="690" width="7" height="13" rx="1.5" fill="#d9a15a" stroke="#f6e2bc" stroke-width="0.6"/>
+<circle cx="1140" cy="652" r="10" fill="#3a3028" stroke="#e6d3b0" stroke-width="1.4"/>
+<path d="M1132 658 Q1140 646 1148 658" fill="none" stroke="#e6d3b0" stroke-width="1.2"/>
+</g>
+<g id="polvorin-supplies">
+<ellipse cx="1060" cy="312" rx="16" ry="18" fill="#3c3228" stroke="#e6d3b0" stroke-width="1.3"/>
+<ellipse cx="1060" cy="312" rx="8" ry="9" fill="none" stroke="#cbbba4" stroke-width="0.8"/>
+<ellipse cx="1104" cy="300" rx="16" ry="18" fill="#3c3228" stroke="#e6d3b0" stroke-width="1.3"/>
+<ellipse cx="1104" cy="300" rx="8" ry="9" fill="none" stroke="#cbbba4" stroke-width="0.8"/>
+<ellipse cx="1148" cy="312" rx="16" ry="18" fill="#3c3228" stroke="#e6d3b0" stroke-width="1.3"/>
+<ellipse cx="1148" cy="312" rx="8" ry="9" fill="none" stroke="#cbbba4" stroke-width="0.8"/>
+<rect x="1186.0" y="286.0" width="48.0" height="32.0" fill="#40362a" stroke="#e6d3b0" stroke-width="1.2"/>
+<line x1="1186.0" y1="302.0" x2="1234.0" y2="302.0" stroke="#cbbba4" stroke-width="0.8"/>
+<ellipse cx="1212" cy="352" rx="11" ry="8.6" fill="#4a4034" stroke="#efe8da" stroke-width="1.6"/>
+<ellipse cx="1212" cy="351" rx="6.8" ry="4.6" fill="#f3efe6"/>
+<rect x="1052" y="346" width="12" height="22" rx="2" fill="#6d7d64" stroke="#e6d3b0" stroke-width="1"/>
+<rect x="1072" y="352" width="10" height="16" rx="2" fill="#6d7d64" stroke="#e6d3b0" stroke-width="1"/>
+</g>
+<g id="encounters">
+<circle cx="742" cy="900" r="12" fill="#6a3a22" stroke="#f0b45a" stroke-width="1.8"/>
+<circle cx="742" cy="901" r="5" fill="#e08a3a"/>
+<ellipse cx="742" cy="887" rx="5.2" ry="4" fill="#c45a28" stroke="#f0c27a" stroke-width="1"/>
+<circle cx="800" cy="940" r="9" fill="#3e342c" stroke="#d2c3ab" stroke-width="1.4"/>
+<path d="M795 942 Q800 932 805 942" fill="none" stroke="#d2c3ab" stroke-width="1.2"/>
+<circle cx="690" cy="960" r="9" fill="#3e342c" stroke="#d2c3ab" stroke-width="1.4"/>
+<path d="M685 962 Q690 952 695 962" fill="none" stroke="#d2c3ab" stroke-width="1.2"/>
+<circle cx="1470" cy="736" r="12" fill="#6a3a22" stroke="#f0b45a" stroke-width="1.8"/>
+<circle cx="1470" cy="737" r="5" fill="#e08a3a"/>
+<ellipse cx="1470" cy="723" rx="5.2" ry="4" fill="#c45a28" stroke="#f0c27a" stroke-width="1"/>
+<circle cx="1636" cy="868" r="12" fill="#6a3a22" stroke="#f0b45a" stroke-width="1.8"/>
+<circle cx="1636" cy="869" r="5" fill="#e08a3a"/>
+<ellipse cx="1636" cy="855" rx="5.2" ry="4" fill="#c45a28" stroke="#f0c27a" stroke-width="1"/>
+<circle cx="1562" cy="728" r="9" fill="#3e342c" stroke="#d2c3ab" stroke-width="1.4"/>
+<path d="M1557 730 Q1562 720 1567 730" fill="none" stroke="#d2c3ab" stroke-width="1.2"/>
+<circle cx="1468" cy="900" r="9" fill="#3e342c" stroke="#d2c3ab" stroke-width="1.4"/>
+<path d="M1463 902 Q1468 892 1473 902" fill="none" stroke="#d2c3ab" stroke-width="1.2"/>
+<circle cx="1596" cy="1010" r="9" fill="#3e342c" stroke="#d2c3ab" stroke-width="1.4"/>
+<path d="M1591 1012 Q1596 1002 1601 1012" fill="none" stroke="#d2c3ab" stroke-width="1.2"/>
+<path d="M1470 736 Q 1510 770 1550 748" fill="none" stroke="#e08a3a" stroke-width="1.7" stroke-dasharray="3 4"/>
+<path d="M1636 868 Q 1594 920 1560 990" fill="none" stroke="#e08a3a" stroke-width="1.7" stroke-dasharray="3 4"/>
+</g>
+<g id="encounters-flow" fill="none">
+<path d="M1132 1456 L1132 1196" stroke="#e0a24a" stroke-width="2.6" stroke-dasharray="10 7" marker-end="url(#arrowAmber)"/>
+<path d="M1076 1022 L980 1022 L840 1022 L760 960" stroke="#e0a24a" stroke-width="2.3" stroke-dasharray="8 6" marker-end="url(#arrowAmber)"/>
+<path d="M720 690 L692 590 L690 500" stroke="#e0a24a" stroke-width="2.3" stroke-dasharray="8 6" marker-end="url(#arrowAmber)"/>
+<path d="M1190 1022 L1300 1022 L1410 1022 L1488 950" stroke="#e0a24a" stroke-width="2.3" stroke-dasharray="8 6" marker-end="url(#arrowAmber)"/>
+<path d="M1590 690 L1590 590 L1590 500" stroke="#e0a24a" stroke-width="2.3" stroke-dasharray="8 6" marker-end="url(#arrowAmber)"/>
+<path d="M740 486 L980 486 L1128 486 L1140 424" stroke="#e0a24a" stroke-width="2.3" stroke-dasharray="8 6" marker-end="url(#arrowAmber)"/>
+<path d="M1540 486 L1360 486 L1220 430" stroke="#e0a24a" stroke-width="2.3" stroke-dasharray="8 6" marker-end="url(#arrowAmber)"/>
+<path d="M1196 418 L1330 500 L1330 690 L1330 820 L1236 910 L1168 1096 L1132 1188 L1132 1320" stroke="#d5c4aa" stroke-width="2.1" stroke-dasharray="3 7" marker-end="url(#arrowReturn)"/>
+<path d="M1168 1136 L1168 792" stroke="#f3c98a" stroke-width="1.6" stroke-dasharray="2 6" marker-end="url(#arrowSight)"/>
+</g>
+<g id="labels">
+<rect x="928.0" y="800.0" width="132.0" height="32.0" fill="#141210" stroke="#8a7a64" stroke-width="0.9" rx="3" opacity="0.94"/>
+<text x="994.0" y="822.0" class="zone" font-size="13" text-anchor="middle" >ZONA 1 · NAVE</text>
+<rect x="604.0" y="586.0" width="150.0" height="48.0" fill="#141210" stroke="#8a7a64" stroke-width="0.9" rx="3" opacity="0.94"/>
+<text x="679.0" y="606.0" class="zone" font-size="14" text-anchor="middle" >ZONA 2A</text>
+<text x="679.0" y="626.0" class="zone" font-size="13" text-anchor="middle" >ALA OESTE</text>
+<rect x="1436.0" y="586.0" width="150.0" height="48.0" fill="#141210" stroke="#8a7a64" stroke-width="0.9" rx="3" opacity="0.94"/>
+<text x="1511.0" y="606.0" class="zone" font-size="14" text-anchor="middle" >ZONA 2B</text>
+<text x="1511.0" y="626.0" class="zone" font-size="13" text-anchor="middle" >ALA ESTE</text>
+<rect x="1056.0" y="716.0" width="152.0" height="28.0" fill="#141210" stroke="#8a7a64" stroke-width="0.9" rx="3" opacity="0.94"/>
+<text x="1132.0" y="736.0" class="zone" font-size="14" text-anchor="middle" >ZONA 3 · BOTICA</text>
+<rect x="1048.0" y="246.0" width="184.0" height="32.0" fill="#141210" stroke="#8a7a64" stroke-width="0.9" rx="3" opacity="0.94"/>
+<text x="1140.0" y="268.0" class="zone" font-size="14" text-anchor="middle" >ZONA 4 · POLVORÍN</text>
+<rect x="1328.0" y="1368.0" width="176.0" height="34.0" fill="#141210" stroke="#8a7a64" stroke-width="0.9" rx="3" opacity="0.94"/>
+<text x="1416.0" y="1391.0" class="zone" font-size="14" text-anchor="middle" >ZONA 0 · PORTÓN</text>
+<text x="1140.0" y="388.0" class="small" font-size="13" text-anchor="middle" fill="#d7b27a" >excavado en la roca</text>
+<text x="616.0" y="936.0" class="small" font-size="13" text-anchor="middle" fill="#f0e0c4" >depósito</text>
+<text x="1132.0" y="992.0" class="small" font-size="13" text-anchor="middle" fill="#f0c27a" >carro con faroles</text>
+<text x="1488.0" y="468.0" class="small" font-size="14" text-anchor="middle" >galería norte · bucle</text>
+<text x="700.0" y="1236.0" class="label" font-size="22" text-anchor="middle" fill="#ddd0bc" >ladera rocosa</text>
+<text x="1680.0" y="1230.0" class="label" font-size="22" text-anchor="middle" fill="#ddd0bc" >el monte oculta</text>
+<text x="1680.0" y="1258.0" class="label" font-size="22" text-anchor="middle" fill="#ddd0bc" >la escala interior</text>
+<text x="1004.0" y="1186.0" class="small" font-size="15" text-anchor="middle" fill="#f0e6d4" >muro alto ciego</text>
+<text x="1132.0" y="1472.0" class="small" font-size="16" text-anchor="middle" >camino de aproximación</text>
+<text x="1140.0" y="196.0" class="label" font-size="22" text-anchor="middle" fill="#d2c4b0" >MONTE · la roca envuelve el lazareto</text>
+</g>
+<g id="notes">
+<rect x="48.0" y="168.0" width="468.0" height="176.0" fill="#171614" stroke="#6e6254" stroke-width="1.1" rx="4"/>
+<rect x="48.0" y="168.0" width="5.0" height="176.0" fill="#c4924a"/>
+<text x="70.0" y="200.0" class="zone" font-size="16" text-anchor="start" >ZONA 0 · POR FUERA</text>
+<text x="70.0" y="228.0" class="small" font-size="16" text-anchor="start" >Muro alto y ciego, sin ventanas.</text>
+<text x="70.0" y="252.0" class="small" font-size="16" text-anchor="start" >Portón de madera y hierro con</text>
+<text x="70.0" y="276.0" class="small" font-size="16" text-anchor="start" >cruces de cal. La ladera envuelve</text>
+<text x="70.0" y="300.0" class="small" font-size="16" text-anchor="start" >los costados y esconde el tamaño.</text>
+<rect x="48.0" y="364.0" width="468.0" height="220.0" fill="#171614" stroke="#6e6254" stroke-width="1.1" rx="4"/>
+<rect x="48.0" y="364.0" width="5.0" height="220.0" fill="#c4924a"/>
+<text x="70.0" y="396.0" class="zone" font-size="16" text-anchor="start" >ZONA 1 · AL ENTRAR</text>
+<text x="70.0" y="424.0" class="small" font-size="16" text-anchor="start" >La luz del carro con faroles marca</text>
+<text x="70.0" y="448.0" class="small" font-size="16" text-anchor="start" >el eje. Al fondo, el resplandor</text>
+<text x="70.0" y="472.0" class="small" font-size="16" text-anchor="start" >ámbar de la botica enrejada.</text>
+<text x="70.0" y="496.0" class="small" font-size="16" text-anchor="start" >Tina volcada sobre un cadáver quieto;</text>
+<text x="70.0" y="520.0" class="small" font-size="16" text-anchor="start" >en una cama sin sal, otro con espasmos.</text>
+<text x="70.0" y="544.0" class="small" font-size="16" text-anchor="start" >Pilar quemado y escudo derretido.</text>
+<rect x="48.0" y="604.0" width="468.0" height="210.0" fill="#171614" stroke="#6e6254" stroke-width="1.1" rx="4"/>
+<rect x="48.0" y="604.0" width="5.0" height="210.0" fill="#c4924a"/>
+<text x="70.0" y="636.0" class="zone" font-size="16" text-anchor="start" >ZONA 2A · ALA OESTE</text>
+<text x="70.0" y="664.0" class="small" font-size="16" text-anchor="start" >Pasillos angostos entre camas.</text>
+<text x="70.0" y="688.0" class="small" font-size="16" text-anchor="start" >Tinas de sal gruesa en el recorrido.</text>
+<text x="70.0" y="712.0" class="small" font-size="16" text-anchor="start" >Cadáveres con espasmos se levantan</text>
+<text x="70.0" y="736.0" class="small" font-size="16" text-anchor="start" >atrás si no se les rompen las piernas</text>
+<text x="70.0" y="760.0" class="small" font-size="16" text-anchor="start" >o se les echa sal o fuego.</text>
+<text x="70.0" y="784.0" class="small" font-size="16" text-anchor="start" >Depósito lateral de vendas y alcohol.</text>
+<rect x="48.0" y="834.0" width="468.0" height="186.0" fill="#171614" stroke="#6e6254" stroke-width="1.1" rx="4"/>
+<rect x="48.0" y="834.0" width="5.0" height="186.0" fill="#c4924a"/>
+<text x="70.0" y="866.0" class="zone" font-size="16" text-anchor="start" >PISTAS SIN CARTEL</text>
+<text x="70.0" y="894.0" class="small" font-size="16" text-anchor="start" >Bloquear el vómito derrite la armadura.</text>
+<text x="70.0" y="918.0" class="small" font-size="16" text-anchor="start" >El pilar sirve de cobertura.</text>
+<text x="70.0" y="942.0" class="small" font-size="16" text-anchor="start" >La sal mantiene quieto al cuerpo.</text>
+<text x="70.0" y="966.0" class="small" font-size="16" text-anchor="start" >El cuello del escupidor se infla</text>
+<text x="70.0" y="990.0" class="small" font-size="16" text-anchor="start" >1,2 s antes de escupir.</text>
+<rect x="2084.0" y="168.0" width="468.0" height="196.0" fill="#171614" stroke="#6e6254" stroke-width="1.1" rx="4"/>
+<rect x="2084.0" y="168.0" width="5.0" height="196.0" fill="#c4924a"/>
+<text x="2106.0" y="200.0" class="zone" font-size="16" text-anchor="start" >ZONA 2B · ALA ESTE</text>
+<text x="2106.0" y="228.0" class="small" font-size="16" text-anchor="start" >Grilla de pilares para el combate</text>
+<text x="2106.0" y="252.0" class="small" font-size="16" text-anchor="start" >contra escupidores: cobertura y</text>
+<text x="2106.0" y="276.0" class="small" font-size="16" text-anchor="start" >líneas de tiro. El vómito puede</text>
+<text x="2106.0" y="300.0" class="small" font-size="16" text-anchor="start" >caer sobre otros poseídos.</text>
+<text x="2106.0" y="324.0" class="small" font-size="16" text-anchor="start" >La galería norte vuelve a la nave</text>
+<text x="2106.0" y="348.0" class="small" font-size="16" text-anchor="start" >y castiga los cuerpos dejados atrás.</text>
+<rect x="2084.0" y="384.0" width="468.0" height="196.0" fill="#171614" stroke="#6e6254" stroke-width="1.1" rx="4"/>
+<rect x="2084.0" y="384.0" width="5.0" height="196.0" fill="#c4924a"/>
+<text x="2106.0" y="416.0" class="zone" font-size="16" text-anchor="start" >ZONA 3 · BOTICA</text>
+<text x="2106.0" y="444.0" class="small" font-size="16" text-anchor="start" >El médico ofrece «agua bendita»</text>
+<text x="2106.0" y="468.0" class="small" font-size="16" text-anchor="start" >por las últimas balas: es vinagre</text>
+<text x="2106.0" y="492.0" class="small" font-size="16" text-anchor="start" >con hollín. Con Mateo cerca:</text>
+<text x="2106.0" y="516.0" class="small" font-size="16" text-anchor="start" >«Vinagre. Mateo 27:34.»</text>
+<text x="2106.0" y="540.0" class="small" font-size="16" text-anchor="start" >Eso permite intimidarlo y obtener</text>
+<text x="2106.0" y="564.0" class="small" font-size="16" text-anchor="start" >la llave del polvorín real.</text>
+<rect x="2084.0" y="600.0" width="468.0" height="206.0" fill="#171614" stroke="#6e6254" stroke-width="1.1" rx="4"/>
+<rect x="2084.0" y="600.0" width="5.0" height="206.0" fill="#c4924a"/>
+<text x="2106.0" y="632.0" class="zone" font-size="16" text-anchor="start" >ZONA 4 · POLVORÍN</text>
+<text x="2106.0" y="660.0" class="small" font-size="16" text-anchor="start" >Cámara excavada en el monte.</text>
+<text x="2106.0" y="684.0" class="small" font-size="16" text-anchor="start" >Puerta blindada con cadena;</text>
+<text x="2106.0" y="708.0" class="small" font-size="16" text-anchor="start" >hace falta la llave real.</text>
+<text x="2106.0" y="732.0" class="small" font-size="16" text-anchor="start" >Pólvora fina, vendas limpias</text>
+<text x="2106.0" y="756.0" class="small" font-size="16" text-anchor="start" >y alcohol o sal.</text>
+<text x="2106.0" y="780.0" class="small" font-size="16" text-anchor="start" >La retirada por la nave es tensa.</text>
+<rect x="2084.0" y="826.0" width="468.0" height="176.0" fill="#171614" stroke="#6e6254" stroke-width="1.1" rx="4"/>
+<rect x="2084.0" y="826.0" width="5.0" height="176.0" fill="#c4924a"/>
+<text x="2106.0" y="858.0" class="zone" font-size="16" text-anchor="start" >CONTINUIDAD</text>
+<text x="2106.0" y="886.0" class="small" font-size="16" text-anchor="start" >La historia base confirma el</text>
+<text x="2106.0" y="910.0" class="small" font-size="16" text-anchor="start" >lazareto, la mandíbula de los</text>
+<text x="2106.0" y="934.0" class="small" font-size="16" text-anchor="start" >escupidores y las piernas rotas.</text>
+<text x="2106.0" y="958.0" class="small" font-size="16" text-anchor="start" >El médico y la llave están solo</text>
+<text x="2106.0" y="982.0" class="small" font-size="16" text-anchor="start" >en el borrador del guion.</text>
+</g>
+<g id="north-scale">
+<g transform="translate(1960, 1348)">
+<circle cx="0" cy="0" r="30" fill="#171614" stroke="#cbbba4" stroke-width="1.3"/>
+<path d="M0 -20 L8 14 L0 7 L-8 14 Z" fill="#efe6d6"/>
+<text x="0.0" y="-38.0" class="zone" font-size="16" text-anchor="middle" >N</text>
+</g>
+<line x1="1768.0" y1="1436.0" x2="1968.0" y2="1436.0" stroke="#efe6d6" stroke-width="2"/>
+<line x1="1768.0" y1="1428.0" x2="1768.0" y2="1444.0" stroke="#efe6d6" stroke-width="2"/>
+<line x1="1868.0" y1="1430.0" x2="1868.0" y2="1442.0" stroke="#efe6d6" stroke-width="1.6"/>
+<line x1="1968.0" y1="1428.0" x2="1968.0" y2="1444.0" stroke="#efe6d6" stroke-width="2"/>
+<rect x="1768.0" y="1432.0" width="100.0" height="8.0" fill="#efe6d6"/>
+<text x="1768.0" y="1462.0" class="small" font-size="14" text-anchor="middle" >0</text>
+<text x="1868.0" y="1462.0" class="small" font-size="14" text-anchor="middle" >5</text>
+<text x="1968.0" y="1462.0" class="small" font-size="14" text-anchor="middle" >10 m</text>
+<text x="1868.0" y="1420.0" class="small" font-size="14" text-anchor="middle" >escala · 20 px = 1 m</text>
+</g>
+<g id="legend">
+<rect x="48.0" y="1512.0" width="2504.0" height="348.0" fill="#161513" stroke="#6e6254" stroke-width="1.1"/>
+<text x="76.0" y="1552.0" class="zone" font-size="20" text-anchor="start" >LEYENDA</text>
+<rect x="80.0" y="1578.0" width="48.0" height="22.0" fill="#3c3329" stroke="#d2c3ab" stroke-width="1.3" rx="2"/>
+<rect x="83.0" y="1581.0" width="13.4" height="16.0" fill="#5c4e3e" stroke="#b7a890" stroke-width="0.7" rx="1.5"/>
+<text x="144.0" y="1596.0" class="small" font-size="17" text-anchor="start" >Cama podrida</text>
+<rect x="86.0" y="1622.0" width="26.0" height="26.0" fill="#d9cdb8" stroke="#f3eadb" stroke-width="1.5"/>
+<rect x="92.0" y="1628.0" width="14.0" height="14.0" fill="#b3a690" stroke="#8a7c6a" stroke-width="0.8"/>
+<text x="144.0" y="1642.0" class="small" font-size="17" text-anchor="start" >Pilar macizo</text>
+<ellipse cx="100" cy="1684" rx="12" ry="9.4" fill="#4a4034" stroke="#efe8da" stroke-width="1.6"/>
+<ellipse cx="100" cy="1683" rx="7.4" ry="5.0" fill="#f3efe6"/>
+<text x="144.0" y="1690.0" class="small" font-size="17" text-anchor="start" >Tina de sal gruesa</text>
+<g transform="rotate(0 100 1734)">
+<ellipse cx="100" cy="1734" rx="22" ry="8" fill="#e4ddd0" stroke="#f0e6d4" stroke-width="1"/>
+<circle cx="82" cy="1734" r="6" fill="#e4ddd0" stroke="#f0e6d4" stroke-width="1"/>
+<ellipse cx="102" cy="1734" rx="15" ry="5.5" fill="#f7f4ee" opacity="0.8"/>
+</g>
+<text x="144.0" y="1740.0" class="small" font-size="17" text-anchor="start" >Cadáver quieto, con sal</text>
+<g transform="rotate(0 100 1786)">
+<ellipse cx="100" cy="1786" rx="22" ry="8" fill="#9aa090" stroke="#f0e6d4" stroke-width="1"/>
+<circle cx="82" cy="1786" r="6" fill="#9aa090" stroke="#f0e6d4" stroke-width="1"/>
+<path d="M94 1774 l4 -6 l3 6 l4 -6" fill="none" stroke="#e0a24a" stroke-width="1.7"/>
+<path d="M106 1798 l4 6 l3 -6 l4 6" fill="none" stroke="#e0a24a" stroke-width="1.7"/>
+</g>
+<text x="144.0" y="1792.0" class="small" font-size="17" text-anchor="start" >Cadáver con espasmos</text>
+<circle cx="620" cy="1588" r="12" fill="#6a3a22" stroke="#f0b45a" stroke-width="1.8"/>
+<circle cx="620" cy="1589" r="5" fill="#e08a3a"/>
+<ellipse cx="620" cy="1575" rx="5.2" ry="4" fill="#c45a28" stroke="#f0c27a" stroke-width="1"/>
+<text x="658.0" y="1596.0" class="small" font-size="17" text-anchor="start" >Escupidor (cuello: aviso de 1,2 s)</text>
+<circle cx="620" cy="1636" r="9" fill="#3e342c" stroke="#d2c3ab" stroke-width="1.4"/>
+<path d="M615 1638 Q620 1628 625 1638" fill="none" stroke="#d2c3ab" stroke-width="1.2"/>
+<text x="658.0" y="1642.0" class="small" font-size="17" text-anchor="start" >Poseído</text>
+<path d="M608 1672 l 24 0 l 4 18 q -13 14 -28 0 z" fill="#6a5844" stroke="#e0a24a" stroke-width="1.3"/>
+<text x="658.0" y="1690.0" class="small" font-size="17" text-anchor="start" >Escudo medio derretido</text>
+<circle cx="620" cy="1734" r="14" fill="url(#lanternGlow)"/>
+<rect x="615.0" y="1728.0" width="10.0" height="12.0" fill="#f0c27a" stroke="#fff1d2" stroke-width="0.8"/>
+<text x="658.0" y="1740.0" class="small" font-size="17" text-anchor="start" >Farol / guía de luz</text>
+<line x1="612.0" y1="1786.0" x2="628.0" y2="1786.0" stroke="#f7f4ee" stroke-width="2.4"/>
+<line x1="620.0" y1="1778.0" x2="620.0" y2="1794.0" stroke="#f7f4ee" stroke-width="2.4"/>
+<text x="658.0" y="1792.0" class="small" font-size="17" text-anchor="start" >Cruz de cal</text>
+<line x1="1120.0" y1="1576.0" x2="1120.0" y2="1602.0" stroke="#efe6d6" stroke-width="2.2"/>
+<line x1="1128.0" y1="1576.0" x2="1128.0" y2="1602.0" stroke="#efe6d6" stroke-width="2.2"/>
+<line x1="1136.0" y1="1576.0" x2="1136.0" y2="1602.0" stroke="#efe6d6" stroke-width="2.2"/>
+<line x1="1144.0" y1="1576.0" x2="1144.0" y2="1602.0" stroke="#efe6d6" stroke-width="2.2"/>
+<line x1="1152.0" y1="1576.0" x2="1152.0" y2="1602.0" stroke="#efe6d6" stroke-width="2.2"/>
+<line x1="1160.0" y1="1576.0" x2="1160.0" y2="1602.0" stroke="#efe6d6" stroke-width="2.2"/>
+<text x="1180.0" y="1596.0" class="small" font-size="17" text-anchor="start" >Puerta enrejada de la botica</text>
+<rect x="1118.0" y="1624.0" width="42.0" height="18.0" fill="#3a332c" stroke="#efe6d6" stroke-width="1.4"/>
+<text x="1180.0" y="1642.0" class="small" font-size="17" text-anchor="start" >Puerta blindada con cadena</text>
+<line x1="1118.0" y1="1684.0" x2="1164.0" y2="1684.0" stroke="#e0a24a" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#arrowAmber)"/>
+<text x="1180.0" y="1690.0" class="small" font-size="17" text-anchor="start" >Recorrido de avance</text>
+<line x1="1118.0" y1="1734.0" x2="1164.0" y2="1734.0" stroke="#d5c4aa" stroke-width="2.1" stroke-dasharray="3 7" marker-end="url(#arrowReturn)"/>
+<text x="1180.0" y="1740.0" class="small" font-size="17" text-anchor="start" >Retirada tensa hacia el portón</text>
+<line x1="1118.0" y1="1786.0" x2="1164.0" y2="1786.0" stroke="#f3c98a" stroke-width="1.7" stroke-dasharray="2 6" marker-end="url(#arrowSight)"/>
+<text x="1180.0" y="1792.0" class="small" font-size="17" text-anchor="start" >Línea de vista: portón → botica</text>
+<text x="1760.0" y="1596.0" class="zone" font-size="17" text-anchor="start" >Lectura del recorrido</text>
+<text x="1760.0" y="1632.0" class="small" font-size="17" text-anchor="start" >0   Portón contra el monte</text>
+<text x="1760.0" y="1658.0" class="small" font-size="17" text-anchor="start" >1   Nave: luz, sal y pilar quemado</text>
+<text x="1760.0" y="1684.0" class="small" font-size="17" text-anchor="start" >2A  Enfermería estrecha y depósito</text>
+<text x="1760.0" y="1710.0" class="small" font-size="17" text-anchor="start" >2B  Pilares, escupidores y bucle</text>
+<text x="1760.0" y="1736.0" class="small" font-size="17" text-anchor="start" >3   Botica: vinagre y llave</text>
+<text x="1760.0" y="1762.0" class="small" font-size="17" text-anchor="start" >4   Polvorín en la roca y retirada</text>
+<text x="1760.0" y="1802.0" class="muted" font-size="16" text-anchor="start" >Las alas laterales quedan bajo la ladera.</text>
+</g>
+</svg>

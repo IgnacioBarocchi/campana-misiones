@@ -1,0 +1,336 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2500" height="2040" viewBox="0 0 2500 2040" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif">
+<title>Misión 01 — Exterior: fuerte inicial, muelle y corredor de los tres encuentros — planta</title>
+<defs>
+<pattern id="brick" width="22" height="12" patternUnits="userSpaceOnUse"><rect width="22" height="12" fill="#6b4a3a"/><path d="M0 0H22M0 12H22M11 0V6M0 6H22M0 6V12M22 6V12" stroke="#a07a62" stroke-width="1.1"/></pattern>
+<pattern id="adobe" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#a8875a"/><path d="M0 8H16M8 0V8M3 8V16" stroke="#cdb083" stroke-width="1"/></pattern>
+<pattern id="water" width="30" height="14" patternUnits="userSpaceOnUse"><rect width="30" height="14" fill="#2c3a45"/><path d="M2 7q5 -4 10 0t10 0" fill="none" stroke="#5d7484" stroke-width="1.4"/></pattern>
+<pattern id="mud" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#4b3d2e"/><circle cx="5" cy="6" r="1.6" fill="#5d4c3a"/><circle cx="13" cy="13" r="1.3" fill="#3d3125"/></pattern>
+<pattern id="ground" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#d9d0bf"/><circle cx="9" cy="12" r="1.2" fill="#c9bfac"/><circle cx="28" cy="30" r="1.2" fill="#c9bfac"/></pattern>
+<pattern id="snow" width="20" height="10" patternUnits="userSpaceOnUse"><rect width="20" height="10" fill="#e9edf0"/></pattern>
+<marker id="arrOut" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b8321e"/></marker>
+<marker id="arrBack" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2e7d4f"/></marker>
+<marker id="arrArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6a4fa3"/></marker>
+<marker id="arrSight" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2f5f9e"/></marker>
+<radialGradient id="glow10"><stop offset="0" stop-color="#ffb347" stop-opacity="0.5"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow11"><stop offset="0" stop-color="#ffb347" stop-opacity="0.5"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow12"><stop offset="0" stop-color="#ffb347" stop-opacity="0.5"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow13"><stop offset="0" stop-color="#ffb347" stop-opacity="0.5"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow14"><stop offset="0" stop-color="#ffb347" stop-opacity="0.5"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow15"><stop offset="0" stop-color="#ffb347" stop-opacity="0.5"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow16"><stop offset="0" stop-color="#ffb347" stop-opacity="0.5"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+</defs>
+<g id="background">
+<rect x="0.0" y="0.0" width="2500.0" height="2040.0" fill="#f4efe4"/>
+<text x="60.0" y="76.0" font-size="40" text-anchor="start" font-weight="bold" fill="#1d1a16">MISIÓN 01 — SIETE PESOS CON CINCUENTA</text>
+<text x="60.0" y="120.0" font-size="27" text-anchor="start" fill="#4a4036">Plano de planta · EXTERIOR: fuerte inicial, muelle precario, río, puente levadizo y corredor de los tres encuentros</text>
+<text x="60.0" y="154.0" font-size="21" text-anchor="start" fill="#6a5e50">Geografía tomada de open-world/regions/first-fort.json y terrain.json (demons-must-die). El corredor de encuentros es una propuesta de diseño.</text>
+</g>
+<g id="terrain-rock">
+<rect x="60.0" y="190.0" width="1376.0" height="1479.2" fill="url(#ground)" stroke="#3a342c" stroke-width="2"/>
+<rect x="60.0" y="1282.2" width="1376.0" height="240.8" fill="url(#water)"/>
+<line x1="60.0" y1="1282.2" x2="1436.0" y2="1282.2" stroke="#8a7a62" stroke-width="4"/>
+<line x1="60.0" y1="1523.0" x2="1436.0" y2="1523.0" stroke="#8a7a62" stroke-width="4"/>
+<path d="M730.8 542.6 L718.8 620.0 L711.9 645.8 L697.3 697.4 L687.8 749.0 L674.9 800.6 L650.8 852.2 L614.7 903.8 L567.4 955.4 L515.8 1007.0 L464.2 1058.6 L429.8 1093.0 L343.8 1170.4 L343.8 1273.6" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#b9a98c" stroke-width="27.52"/>
+<path d="M730.8 542.6 L718.8 620.0 L711.9 645.8 L697.3 697.4 L687.8 749.0 L674.9 800.6 L650.8 852.2 L614.7 903.8 L567.4 955.4 L515.8 1007.0 L464.2 1058.6 L429.8 1093.0 L343.8 1170.4 L343.8 1273.6" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#cbbd9f" stroke-width="18.92"/>
+<path d="M730.8 542.6 L732.5 645.8 L783.3 697.4 L825.4 749.0 L877.0 800.6 L928.6 852.2 L980.2 903.8 L1031.8 955.4 L1083.4 1005.3 L1135.0 1046.6 L1186.6 1086.1 L1238.2 1125.7 L1288.1 1166.1 L1328.5 1213.4 L1356.0 1265.0 L1371.5 1316.6 L1375.8 1368.2 L1375.8 1419.8 L1374.1 1471.4 L1362.9 1523.0 L1338.8 1574.6 L1302.7 1626.2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#b9a98c" stroke-width="27.52"/>
+<path d="M730.8 542.6 L732.5 645.8 L783.3 697.4 L825.4 749.0 L877.0 800.6 L928.6 852.2 L980.2 903.8 L1031.8 955.4 L1083.4 1005.3 L1135.0 1046.6 L1186.6 1086.1 L1238.2 1125.7 L1288.1 1166.1 L1328.5 1213.4 L1356.0 1265.0 L1371.5 1316.6 L1375.8 1368.2 L1375.8 1419.8 L1374.1 1471.4 L1362.9 1523.0 L1338.8 1574.6 L1302.7 1626.2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#cbbd9f" stroke-width="18.92"/>
+<path d="M730.8 478.1 L705.0 405.0 L756.6 370.6 L808.2 319.0 L859.8 267.4 L911.4 215.8 L937.2 190.0" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#b9a98c" stroke-width="27.52"/>
+<path d="M730.8 478.1 L705.0 405.0 L756.6 370.6 L808.2 319.0 L859.8 267.4 L911.4 215.8 L937.2 190.0" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#cbbd9f" stroke-width="18.92"/>
+<path d="M816.8 555.5 L928.6 555.5 L1031.8 551.2 L1135.0 542.6 L1238.2 542.6 L1341.4 542.6 L1436.0 542.6" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#b9a98c" stroke-width="27.52"/>
+<path d="M816.8 555.5 L928.6 555.5 L1031.8 551.2 L1135.0 542.6 L1238.2 542.6 L1341.4 542.6 L1436.0 542.6" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#cbbd9f" stroke-width="18.92"/>
+<path d="M644.8 559.8 L533.0 516.8 L429.8 508.2 L326.6 508.2 L223.4 508.2 L120.2 508.2 L60.0 508.2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#b9a98c" stroke-width="27.52"/>
+<path d="M644.8 559.8 L533.0 516.8 L429.8 508.2 L326.6 508.2 L223.4 508.2 L120.2 508.2 L60.0 508.2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#cbbd9f" stroke-width="18.92"/>
+<path d="M700.7 680.2 L739.4 757.6 L799.6 826.4 L868.4 895.2 L937.2 955.4 L1006.0 1007.0 L1074.8 1050.0 L1135.0 1084.4" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="url(#mud)" stroke-width="77.39999999999999"/>
+</g>
+<g id="props">
+<rect x="324.9" y="1243.5" width="37.8" height="133.3" fill="#7a5a36" stroke="#2e1d0e" stroke-width="1.5"/>
+<line x1="324.9" y1="1256.8" x2="362.7" y2="1256.8" stroke="#4a3320" stroke-width="1"/>
+<line x1="324.9" y1="1270.2" x2="362.7" y2="1270.2" stroke="#4a3320" stroke-width="1"/>
+<line x1="324.9" y1="1283.5" x2="362.7" y2="1283.5" stroke="#4a3320" stroke-width="1"/>
+<line x1="324.9" y1="1296.8" x2="362.7" y2="1296.8" stroke="#4a3320" stroke-width="1"/>
+<line x1="324.9" y1="1310.2" x2="362.7" y2="1310.2" stroke="#4a3320" stroke-width="1"/>
+<line x1="324.9" y1="1323.5" x2="362.7" y2="1323.5" stroke="#4a3320" stroke-width="1"/>
+<line x1="324.9" y1="1336.8" x2="362.7" y2="1336.8" stroke="#4a3320" stroke-width="1"/>
+<line x1="324.9" y1="1350.1" x2="362.7" y2="1350.1" stroke="#4a3320" stroke-width="1"/>
+<line x1="324.9" y1="1363.5" x2="362.7" y2="1363.5" stroke="#4a3320" stroke-width="1"/>
+<circle cx="314.1" cy="1271.9" r="4.5" fill="#3b2a1a" stroke="#d8c8a8" stroke-width="1.2"/>
+<circle cx="374.8" cy="1272.7" r="4.5" fill="#3b2a1a" stroke="#d8c8a8" stroke-width="1.2"/>
+<circle cx="428.9" cy="1277.9" r="4.5" fill="#3b2a1a" stroke="#d8c8a8" stroke-width="1.2"/>
+<rect x="305.8" y="1242.2" width="14.0" height="10.0" fill="#b8a27a" stroke="#3a2a1a" stroke-width="1.2"/>
+<rect x="359.3" y="1271.9" width="12.0" height="12.0" fill="#9a6b3a" stroke="#3a2a1a" stroke-width="1.2"/>
+<path d="M252.7 1275.2 L255.7 1264.2 M258.7 1275.2 L259.7 1262.2 M263.7 1275.2 L265.7 1265.2" stroke="#6f7a45" stroke-width="2" fill="none"/>
+<path d="M687.8 1244.2 L690.8 1233.2 M693.8 1244.2 L694.8 1231.2 M698.8 1244.2 L700.8 1234.2" stroke="#6f7a45" stroke-width="2" fill="none"/>
+<path d="M786.7 1259.7 L789.7 1248.7 M792.7 1259.7 L793.7 1246.7 M797.7 1259.7 L799.7 1249.7" stroke="#6f7a45" stroke-width="2" fill="none"/>
+<path d="M951.8 1228.7 L954.8 1217.7 M957.8 1228.7 L958.8 1215.7 M962.8 1228.7 L964.8 1218.7" stroke="#6f7a45" stroke-width="2" fill="none"/>
+<path d="M939.8 1266.6 L942.8 1255.6 M945.8 1266.6 L946.8 1253.6 M950.8 1266.6 L952.8 1256.6" stroke="#6f7a45" stroke-width="2" fill="none"/>
+<path d="M1063.6 1271.7 L1066.6 1260.7 M1069.6 1271.7 L1070.6 1258.7 M1074.6 1271.7 L1076.6 1261.7" stroke="#6f7a45" stroke-width="2" fill="none"/>
+<path d="M128.0 1225.3 L131.0 1214.3 M134.0 1225.3 L135.0 1212.3 M139.0 1225.3 L141.0 1215.3" stroke="#6f7a45" stroke-width="2" fill="none"/>
+<rect x="1359.8" y="1325.5" width="8.0" height="8.0" fill="#5a4632" stroke="#e0d2b8" stroke-width="1"/>
+<rect x="1383.8" y="1325.5" width="8.0" height="8.0" fill="#5a4632" stroke="#e0d2b8" stroke-width="1"/>
+<rect x="713.7" y="541.3" width="5.0" height="27.5" fill="#d8c8a8" stroke="#2a2018" stroke-width="1.2"/>
+<rect x="707.6" y="547.3" width="17.2" height="5.0" fill="#d8c8a8" stroke="#2a2018" stroke-width="1.2"/>
+<rect x="691.2" y="515.9" width="17.2" height="6.9" fill="#4a3a2a" stroke="#1f1a14" stroke-width="1.2" transform="rotate(100 699.8 519.4)"/>
+<rect x="682.6" y="517.7" width="17.2" height="6.9" fill="#4a3a2a" stroke="#1f1a14" stroke-width="1.2" transform="rotate(86 691.2 521.1)"/>
+<rect x="660.3" y="517.7" width="13.8" height="8.6" fill="#7b5a34" stroke="#1f1a14" stroke-width="1.2" transform="rotate(7 667.2 522.0)"/>
+<rect x="768.6" y="617.0" width="18.9" height="6.0" fill="#6a4a2c" stroke="#1f1a14" stroke-width="1.2" transform="rotate(-16 778.1 620.0)"/>
+<rect x="789.3" y="524.5" width="13.8" height="6.9" fill="#8a6a3a" stroke="#1f1a14" stroke-width="1.2" transform="rotate(-8 796.2 528.0)"/>
+<rect x="798.7" y="488.4" width="8.6" height="8.6" fill="#9a6b3a" stroke="#1f1a14" stroke-width="1.2" transform="rotate(6 803.0 492.7)"/>
+<rect x="796.2" y="500.5" width="8.6" height="8.6" fill="#9a6b3a" stroke="#1f1a14" stroke-width="1.2" transform="rotate(-17 800.5 504.8)"/>
+<rect x="781.5" y="488.4" width="8.6" height="8.6" fill="#b98a4e" stroke="#1f1a14" stroke-width="1.2" transform="rotate(9 785.8 492.7)"/>
+<circle cx="761.8" cy="488.4" r="3.9" fill="#8a6236" stroke="#1f1a14" stroke-width="1.2"/>
+<circle cx="768.6" cy="487.6" r="3.9" fill="#8a6236" stroke="#1f1a14" stroke-width="1.2"/>
+<ellipse cx="722.2" cy="723.2" rx="18.9" ry="11.2" fill="#2f3d47" stroke="#7f98a8" stroke-width="1.4" opacity="0.9"/>
+<ellipse cx="834.0" cy="860.8" rx="22.4" ry="12.0" fill="#2f3d47" stroke="#7f98a8" stroke-width="1.4" opacity="0.9"/>
+<ellipse cx="980.2" cy="981.2" rx="17.2" ry="10.3" fill="#2f3d47" stroke="#7f98a8" stroke-width="1.4" opacity="0.9"/>
+<ellipse cx="1100.6" cy="1067.2" rx="25.8" ry="13.8" fill="#2f3d47" stroke="#7f98a8" stroke-width="1.4" opacity="0.9"/>
+<g transform="rotate(-35 1156.5 1037.1)"><rect x="1141.0" y="1028.5" width="31.0" height="17.2" fill="#7a5a36" stroke="#2e1d0e" stroke-width="1.5"/><circle cx="1146.2" cy="1050.0" r="6.9" fill="none" stroke="#3a2a1a" stroke-width="2.5"/><circle cx="1166.8" cy="1023.3" r="6.9" fill="none" stroke="#3a2a1a" stroke-width="2.5"/></g>
+<ellipse cx="889.9" cy="925.3" rx="11.2" ry="7.7" fill="#cfc6b0" stroke="#5a5040" stroke-width="1.2"/>
+<line x1="882.9" y1="921.3" x2="885.9" y2="929.3" stroke="#8a8070" stroke-width="1.5"/>
+<line x1="887.9" y1="921.3" x2="890.9" y2="929.3" stroke="#8a8070" stroke-width="1.5"/>
+<line x1="892.9" y1="921.3" x2="895.9" y2="929.3" stroke="#8a8070" stroke-width="1.5"/>
+<line x1="897.9" y1="921.3" x2="900.9" y2="929.3" stroke="#8a8070" stroke-width="1.5"/>
+<rect x="760.2" y="806.2" width="10.0" height="6.0" fill="#5f5a52" stroke="#d8d0c2" stroke-width="1"/>
+<rect x="1018.2" y="1047.0" width="10.0" height="6.0" fill="#5f5a52" stroke="#d8d0c2" stroke-width="1"/>
+<rect x="1190.2" y="1115.8" width="10.0" height="6.0" fill="#5f5a52" stroke="#d8d0c2" stroke-width="1"/>
+<rect x="659.4" y="625.2" width="18.9" height="10.3" fill="#8a6a3a" stroke="#1f1a14" stroke-width="1.2" transform="rotate(20 668.9 630.3)"/>
+</g>
+<g id="doors">
+<rect x="1345.7" y="1338.1" width="60.2" height="129.0" fill="#8a6236" stroke="#2e1d0e" stroke-width="2"/>
+<line x1="1345.7" y1="1354.2" x2="1405.9" y2="1354.2" stroke="#5a3d20" stroke-width="1"/>
+<line x1="1345.7" y1="1370.3" x2="1405.9" y2="1370.3" stroke="#5a3d20" stroke-width="1"/>
+<line x1="1345.7" y1="1386.5" x2="1405.9" y2="1386.5" stroke="#5a3d20" stroke-width="1"/>
+<line x1="1345.7" y1="1402.6" x2="1405.9" y2="1402.6" stroke="#5a3d20" stroke-width="1"/>
+<line x1="1345.7" y1="1418.7" x2="1405.9" y2="1418.7" stroke="#5a3d20" stroke-width="1"/>
+<line x1="1345.7" y1="1434.8" x2="1405.9" y2="1434.8" stroke="#5a3d20" stroke-width="1"/>
+<line x1="1345.7" y1="1451.0" x2="1405.9" y2="1451.0" stroke="#5a3d20" stroke-width="1"/>
+<rect x="711.9" y="473.8" width="37.8" height="8.6" fill="#8a5a2b" stroke="#2b1a0a" stroke-width="1.5"/>
+</g>
+<g id="exterior-walls">
+<rect x="644.8" y="472.5" width="67.1" height="11.2" fill="url(#brick)" stroke="#e2d6c4" stroke-width="1"/>
+<rect x="749.7" y="472.5" width="67.1" height="11.2" fill="url(#brick)" stroke="#e2d6c4" stroke-width="1"/>
+<rect x="752.3" y="644.5" width="64.5" height="11.2" fill="url(#brick)" stroke="#e2d6c4" stroke-width="1"/>
+<rect x="639.2" y="478.1" width="11.2" height="62.8" fill="url(#brick)" stroke="#e2d6c4" stroke-width="1"/>
+<rect x="639.2" y="587.3" width="11.2" height="62.8" fill="url(#brick)" stroke="#e2d6c4" stroke-width="1"/>
+<rect x="811.2" y="478.1" width="11.2" height="61.1" fill="url(#brick)" stroke="#e2d6c4" stroke-width="1"/>
+<rect x="811.2" y="573.6" width="11.2" height="76.5" fill="url(#brick)" stroke="#e2d6c4" stroke-width="1"/>
+<rect x="635.3" y="468.6" width="18.9" height="18.9" fill="url(#brick)" stroke="#e2d6c4" stroke-width="1.2"/>
+<rect x="807.3" y="468.6" width="18.9" height="18.9" fill="url(#brick)" stroke="#e2d6c4" stroke-width="1.2"/>
+<rect x="807.3" y="640.6" width="18.9" height="18.9" fill="url(#brick)" stroke="#e2d6c4" stroke-width="1.2"/>
+<rect x="635.3" y="640.6" width="18.9" height="18.9" fill="url(#brick)" stroke="#e2d6c4" stroke-width="1.2"/>
+<path d="M660.7 700.2 L702.4 782.7 L767.0 857.0 L837.8 927.8 L909.0 990.1 L980.7 1043.9 L1051.8 1088.3 L1112.8 1123.2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#6b5232" stroke-width="15.76"/>
+<path d="M660.7 700.2 L702.4 782.7 L767.0 857.0 L837.8 927.8 L909.0 990.1 L980.7 1043.9 L1051.8 1088.3 L1112.8 1123.2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="url(#adobe)" stroke-width="12.04"/>
+<path d="M740.7 660.2 L776.4 732.5 L832.2 795.8 L899.0 862.6" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="#6b5232" stroke-width="15.76"/>
+<path d="M740.7 660.2 L776.4 732.5 L832.2 795.8 L899.0 862.6" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke="url(#adobe)" stroke-width="12.04"/>
+<circle cx="965.4" cy="920.7" r="4.0" fill="#5a4028" stroke="#e0d2b8" stroke-width="1"/>
+<circle cx="1031.3" cy="970.1" r="4.0" fill="#5a4028" stroke="#e0d2b8" stroke-width="1"/>
+<circle cx="1097.8" cy="1011.7" r="4.0" fill="#5a4028" stroke="#e0d2b8" stroke-width="1"/>
+<circle cx="1157.2" cy="1045.6" r="4.0" fill="#5a4028" stroke="#e0d2b8" stroke-width="1"/>
+<line x1="965.4" y1="920.7" x2="1031.3" y2="970.1" stroke="#7a5a36" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="1097.8" y1="1011.7" x2="1157.2" y2="1045.6" stroke="#7a5a36" stroke-width="2.5" stroke-dasharray="7 5"/>
+</g>
+<g id="interior-floor">
+<rect x="650.8" y="484.1" width="160.0" height="160.0" fill="#5a4a38"/>
+</g>
+<g id="lighting">
+<circle cx="304.2" cy="1269.6" r="47.3" fill="url(#glow10)"/>
+<circle cx="1320.8" cy="1222.0" r="47.3" fill="url(#glow11)"/>
+<circle cx="674.9" cy="607.1" r="47.3" fill="url(#glow12)"/>
+<circle cx="786.7" cy="512.5" r="47.3" fill="url(#glow13)"/>
+<circle cx="666.3" cy="706.0" r="43.0" fill="url(#glow14)"/>
+<circle cx="846.9" cy="822.1" r="43.0" fill="url(#glow15)"/>
+<circle cx="1074.8" cy="1123.1" r="43.0" fill="url(#glow16)"/>
+<circle cx="304.2" cy="1269.6" r="8.0" fill="#ffd27a" stroke="#7a4a10" stroke-width="2"/>
+<circle cx="304.2" cy="1269.6" r="3.2" fill="#fff4d0"/>
+<circle cx="1320.8" cy="1222.0" r="8.0" fill="#ffd27a" stroke="#7a4a10" stroke-width="2"/>
+<circle cx="1320.8" cy="1222.0" r="3.2" fill="#fff4d0"/>
+<circle cx="674.9" cy="607.1" r="9.0" fill="#ff8c2b" stroke="#5a2a08" stroke-width="2"/>
+<polygon points="669.9,610.1 674.9,599.1 679.9,610.1" fill="#ffe08a"/>
+<circle cx="786.7" cy="512.5" r="9.0" fill="#ff8c2b" stroke="#5a2a08" stroke-width="2"/>
+<polygon points="781.7,515.5 786.7,504.5 791.7,515.5" fill="#ffe08a"/>
+<circle cx="666.3" cy="706.0" r="8.0" fill="#ffd27a" stroke="#7a4a10" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="666.3" cy="706.0" r="3.0" fill="#fff4d0"/>
+<circle cx="846.9" cy="822.1" r="8.0" fill="#ffd27a" stroke="#7a4a10" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="846.9" cy="822.1" r="3.0" fill="#fff4d0"/>
+<circle cx="1074.8" cy="1123.1" r="8.0" fill="#ffd27a" stroke="#7a4a10" stroke-width="2" stroke-dasharray="3 2"/>
+<circle cx="1074.8" cy="1123.1" r="3.0" fill="#fff4d0"/>
+</g>
+<g id="encounters-flow">
+<circle cx="713.6" cy="571.0" r="6.0" fill="#8c8478" stroke="#111" stroke-width="2.2"/>
+<circle cx="723.1" cy="581.3" r="6.0" fill="#8c8478" stroke="#111" stroke-width="2.2"/>
+<circle cx="738.5" cy="581.3" r="6.0" fill="#8c8478" stroke="#111" stroke-width="2.2"/>
+<circle cx="748.0" cy="571.0" r="6.0" fill="#8c8478" stroke="#111" stroke-width="2.2"/>
+<circle cx="705.0" cy="585.6" r="6.0" fill="#8c8478" stroke="#111" stroke-width="2.2"/>
+<circle cx="693.0" cy="547.8" r="6.0" fill="#8c8478" stroke="#111" stroke-width="2.2"/>
+<circle cx="765.2" cy="589.9" r="6.0" fill="#8c8478" stroke="#111" stroke-width="2.2"/>
+<circle cx="752.3" cy="615.7" r="6.0" fill="#8c8478" stroke="#111" stroke-width="2.2"/>
+<circle cx="687.8" cy="602.8" r="6.0" fill="#8c8478" stroke="#111" stroke-width="2.2"/>
+<circle cx="768.6" cy="534.0" r="6.0" fill="#8c8478" stroke="#111" stroke-width="2.2"/>
+<circle cx="730.8" cy="542.6" r="10.0" fill="#e8e2d4" stroke="#111" stroke-width="2.2"/>
+<circle cx="692.1" cy="615.7" r="10.0" fill="#3f7fbf" stroke="#111" stroke-width="2.2"/>
+<circle cx="752.3" cy="779.1" r="10.0" fill="#7d2b2b" stroke="#1a0808" stroke-width="2.2"/>
+<circle cx="875.3" cy="909.0" r="10.0" fill="#7d2b2b" stroke="#1a0808" stroke-width="2.2"/>
+<circle cx="1104.9" cy="1071.5" r="10.0" fill="#7d2b2b" stroke="#1a0808" stroke-width="2.2"/>
+<circle cx="1130.7" cy="1097.3" r="10.0" fill="#7d2b2b" stroke="#1a0808" stroke-width="2.2"/>
+<path d="M343.8 1342.4 L343.8 1187.6 L429.8 1093.0 L515.8 1007.0 L614.7 903.8 L687.8 749.0 L711.9 645.8 L722.2 585.6" fill="none" stroke="#6a4fa3" stroke-width="4" stroke-dasharray="12 7" marker-end="url(#arrArr)" stroke-linejoin="round"/>
+<path d="M730.8 551.2 L722.2 637.2 L705.0 688.8 L739.4 749.0 L799.6 817.8 L859.8 878.0" fill="none" stroke="#b8321e" stroke-width="5" marker-end="url(#arrOut)" stroke-linejoin="round"/>
+<path d="M877.0 895.2 L937.2 946.8 L1006.0 998.4 L1074.8 1041.4" fill="none" stroke="#b8321e" stroke-width="5" marker-end="url(#arrOut)" stroke-linejoin="round"/>
+<path d="M1109.2 1093.0 L1049.0 1118.8 L971.6 1067.2 L894.2 1007.0 L816.8 938.2 L748.0 852.2 L705.0 757.6 L696.4 671.6 L692.1 632.9" fill="none" stroke="#2e7d4f" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#arrBack)" stroke-linejoin="round"/>
+<path d="M713.6 658.7 L816.8 809.2 L937.2 929.6" fill="none" stroke="#2f5f9e" stroke-width="3" stroke-dasharray="3 6" marker-end="url(#arrSight)" stroke-linejoin="round"/>
+<path d="M730.8 525.4 L730.8 482.4 L722.2 430.8" fill="none" stroke="#8a6a20" stroke-width="3" stroke-dasharray="4 5" marker-end="url(#arrOut)" stroke-linejoin="round"/>
+</g>
+<g id="labels">
+<text x="730.8" y="327.6" font-size="20" text-anchor="middle" font-weight="bold" fill="none" stroke="#f4efe4" stroke-width="4.4" stroke-linejoin="round" opacity="0.92">Puerta norte (north-gate)</text><text x="730.8" y="327.6" font-size="20" text-anchor="middle" font-weight="bold" fill="#1d1a16">Puerta norte (north-gate)</text>
+<text x="730.8" y="303.5" font-size="17" text-anchor="middle" fill="none" stroke="#f4efe4" stroke-width="3.7" stroke-linejoin="round" opacity="0.92">camino carretero al norte</text><text x="730.8" y="303.5" font-size="17" text-anchor="middle" fill="#1d1a16">camino carretero al norte</text>
+<text x="541.6" y="469.5" font-size="18" text-anchor="middle" fill="none" stroke="#f4efe4" stroke-width="4.0" stroke-linejoin="round" opacity="0.92">Puerta oeste</text><text x="541.6" y="469.5" font-size="18" text-anchor="middle" fill="#1d1a16">Puerta oeste</text>
+<text x="541.6" y="491.0" font-size="16" text-anchor="middle" fill="none" stroke="#f4efe4" stroke-width="3.5" stroke-linejoin="round" opacity="0.92">cerrada al inicio</text><text x="541.6" y="491.0" font-size="16" text-anchor="middle" fill="#1d1a16">cerrada al inicio</text>
+<text x="928.6" y="503.9" font-size="18" text-anchor="middle" fill="none" stroke="#f4efe4" stroke-width="4.0" stroke-linejoin="round" opacity="0.92">Salida este</text><text x="928.6" y="503.9" font-size="18" text-anchor="middle" fill="#1d1a16">Salida este</text>
+<text x="846.9" y="418.8" font-size="19" text-anchor="start" font-weight="bold" fill="none" stroke="#f4efe4" stroke-width="4.2" stroke-linejoin="round" opacity="0.92">PATIO (courtyard)</text><text x="846.9" y="418.8" font-size="19" text-anchor="start" font-weight="bold" fill="#1d1a16">PATIO (courtyard)</text>
+<line x1="842.6" y1="423.9" x2="760.9" y2="487.6" stroke="#1d1a16" stroke-width="1.5"/>
+<text x="597.5" y="585.6" font-size="17" text-anchor="end" font-weight="bold" fill="none" stroke="#f4efe4" stroke-width="3.7" stroke-linejoin="round" opacity="0.92">Ezequiel y su carro</text><text x="597.5" y="585.6" font-size="17" text-anchor="end" font-weight="bold" fill="#1d1a16">Ezequiel y su carro</text>
+<line x1="600.1" y1="580.4" x2="679.2" y2="611.4" stroke="#1d1a16" stroke-width="1.5"/>
+<text x="666.3" y="676.8" font-size="18" text-anchor="end" font-weight="bold" fill="none" stroke="#f4efe4" stroke-width="4.0" stroke-linejoin="round" opacity="0.92">Puerta trasera / sur</text><text x="666.3" y="676.8" font-size="18" text-anchor="end" font-weight="bold" fill="#1d1a16">Puerta trasera / sur</text>
+<text x="666.3" y="697.4" font-size="16" text-anchor="end" fill="none" stroke="#f4efe4" stroke-width="3.5" stroke-linejoin="round" opacity="0.92">(abierta hacia el muelle)</text><text x="666.3" y="697.4" font-size="16" text-anchor="end" fill="#1d1a16">(abierta hacia el muelle)</text>
+<text x="455.6" y="964.0" font-size="18" text-anchor="end" fill="none" stroke="#f4efe4" stroke-width="4.0" stroke-linejoin="round" opacity="0.92">Camino del muelle</text><text x="455.6" y="964.0" font-size="18" text-anchor="end" fill="#1d1a16">Camino del muelle</text>
+<text x="455.6" y="986.4" font-size="18" text-anchor="end" fill="none" stroke="#f4efe4" stroke-width="4.0" stroke-linejoin="round" opacity="0.92">al fuerte</text><text x="455.6" y="986.4" font-size="18" text-anchor="end" fill="#1d1a16">al fuerte</text>
+<text x="283.6" y="1191.9" font-size="20" text-anchor="middle" font-weight="bold" fill="none" stroke="#f4efe4" stroke-width="4.4" stroke-linejoin="round" opacity="0.92">Muelle precario (pier)</text><text x="283.6" y="1191.9" font-size="20" text-anchor="middle" font-weight="bold" fill="#1d1a16">Muelle precario (pier)</text>
+<text x="283.6" y="1215.1" font-size="16" text-anchor="middle" fill="none" stroke="#f4efe4" stroke-width="3.5" stroke-linejoin="round" opacity="0.92">llegada de Juan por el río</text><text x="283.6" y="1215.1" font-size="16" text-anchor="middle" fill="#1d1a16">llegada de Juan por el río</text>
+<text x="1074.8" y="1243.5" font-size="22" text-anchor="middle" font-weight="bold" fill="none" stroke="#f4efe4" stroke-width="4.8" stroke-linejoin="round" opacity="0.92">RÍO (helado, noche permanente)</text><text x="1074.8" y="1243.5" font-size="22" text-anchor="middle" font-weight="bold" fill="#2a3a46">RÍO (helado, noche permanente)</text>
+<text x="1375.8" y="1191.9" font-size="19" text-anchor="middle" font-weight="bold" fill="none" stroke="#f4efe4" stroke-width="4.2" stroke-linejoin="round" opacity="0.92">Puente levadizo</text><text x="1375.8" y="1191.9" font-size="19" text-anchor="middle" font-weight="bold" fill="#1d1a16">Puente levadizo</text>
+<text x="1375.8" y="1168.7" font-size="16" text-anchor="middle" fill="none" stroke="#f4efe4" stroke-width="3.5" stroke-linejoin="round" opacity="0.92">(drawbridge)</text><text x="1375.8" y="1168.7" font-size="16" text-anchor="middle" fill="#1d1a16">(drawbridge)</text>
+<text x="1302.7" y="1613.3" font-size="18" text-anchor="end" fill="none" stroke="#f4efe4" stroke-width="4.0" stroke-linejoin="round" opacity="0.92">Zona de separación</text><text x="1302.7" y="1613.3" font-size="18" text-anchor="end" fill="#1d1a16">Zona de separación</text>
+<text x="1302.7" y="1636.5" font-size="17" text-anchor="end" fill="none" stroke="#f4efe4" stroke-width="3.7" stroke-linejoin="round" opacity="0.92">y bosque (Misión 02)</text><text x="1302.7" y="1636.5" font-size="17" text-anchor="end" fill="#1d1a16">y bosque (Misión 02)</text>
+<text x="937.2" y="813.5" font-size="10" text-anchor="middle" fill="none" stroke="#f4efe4" stroke-width="3.0" stroke-linejoin="round" opacity="0.92"></text><text x="937.2" y="813.5" font-size="10" text-anchor="middle" fill="#1d1a16"></text>
+<circle cx="786.7" cy="757.6" r="17.0" fill="#f4efe4" stroke="#b8321e" stroke-width="3"/>
+<text x="786.7" y="764.6" font-size="21" text-anchor="middle" font-weight="bold" fill="#b8321e">1</text>
+<text x="614.7" y="779.1" font-size="19" text-anchor="end" font-weight="bold" fill="none" stroke="#f4efe4" stroke-width="4.2" stroke-linejoin="round" opacity="0.92">1 · Un poseído solo</text><text x="614.7" y="779.1" font-size="19" text-anchor="end" font-weight="bold" fill="#8a2416">1 · Un poseído solo</text>
+<text x="614.7" y="800.6" font-size="16" text-anchor="end" fill="none" stroke="#f4efe4" stroke-width="3.5" stroke-linejoin="round" opacity="0.92">el escudo lo desequilibra</text><text x="614.7" y="800.6" font-size="16" text-anchor="end" fill="#1d1a16">el escudo lo desequilibra</text>
+<circle cx="920.0" cy="878.0" r="17.0" fill="#f4efe4" stroke="#b8321e" stroke-width="3"/>
+<text x="920.0" y="885.0" font-size="21" text-anchor="middle" font-weight="bold" fill="#b8321e">2</text>
+<text x="782.4" y="1054.3" font-size="19" text-anchor="end" font-weight="bold" fill="none" stroke="#f4efe4" stroke-width="4.2" stroke-linejoin="round" opacity="0.92">2 · Agachado comiendo carroña</text><text x="782.4" y="1054.3" font-size="19" text-anchor="end" font-weight="bold" fill="#8a2416">2 · Agachado comiendo carroña</text>
+<text x="782.4" y="1075.8" font-size="16" text-anchor="end" fill="none" stroke="#f4efe4" stroke-width="3.5" stroke-linejoin="round" opacity="0.92">golpe por la espalda</text><text x="782.4" y="1075.8" font-size="16" text-anchor="end" fill="#1d1a16">golpe por la espalda</text>
+<line x1="786.7" y1="1046.6" x2="877.0" y2="934.8" stroke="#8a2416" stroke-width="1.5"/>
+<circle cx="1160.8" cy="1105.9" r="17.0" fill="#f4efe4" stroke="#b8321e" stroke-width="3"/>
+<text x="1160.8" y="1112.9" font-size="21" text-anchor="middle" font-weight="bold" fill="#b8321e">3</text>
+<text x="1190.9" y="1007.0" font-size="19" text-anchor="start" font-weight="bold" fill="none" stroke="#f4efe4" stroke-width="4.2" stroke-linejoin="round" opacity="0.92">3 · Dos juntos junto</text><text x="1190.9" y="1007.0" font-size="19" text-anchor="start" font-weight="bold" fill="#8a2416">3 · Dos juntos junto</text>
+<text x="1190.9" y="1028.5" font-size="16" text-anchor="start" fill="none" stroke="#f4efe4" stroke-width="3.5" stroke-linejoin="round" opacity="0.92">al carro volcado, en el barro</text><text x="1190.9" y="1028.5" font-size="16" text-anchor="start" fill="#1d1a16">al carro volcado, en el barro</text>
+<text x="1233.9" y="1062.9" font-size="16" text-anchor="start" fill="none" stroke="#f4efe4" stroke-width="3.5" stroke-linejoin="round" opacity="0.92">Carro volcado</text><text x="1233.9" y="1062.9" font-size="16" text-anchor="start" fill="#1d1a16">Carro volcado</text>
+<text x="631.9" y="413.6" font-size="16" text-anchor="end" font-style="italic" fill="none" stroke="#f4efe4" stroke-width="3.5" stroke-linejoin="round" opacity="0.92">Alternativa: salida norte</text><text x="631.9" y="413.6" font-size="16" text-anchor="end" font-style="italic" fill="#6a5010">Alternativa: salida norte</text>
+</g>
+<g id="legend">
+<rect x="1490.0" y="190.0" width="960.0" height="1790.0" fill="#fbf8f1" stroke="#3a342c" stroke-width="2"/>
+<text x="1520.0" y="236.0" font-size="27" text-anchor="start" font-weight="bold" fill="#1d1a16">Recorrido propuesto</text>
+<circle cx="1538.0" cy="265.0" r="17.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1538.0" y="272.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#1d1a16">A</text>
+<text x="1570.0" y="272.0" font-size="20" text-anchor="start" fill="#1d1a16">Llegada (Historia base, antes del juego): Juan cruza el muelle y sube a la</text>
+<text x="1570.0" y="299.0" font-size="20" text-anchor="start" fill="#1d1a16">puerta trasera. Hoy el juego empieza en el salón.</text>
+<circle cx="1538.0" cy="331.0" r="17.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1538.0" y="338.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#1d1a16">B</text>
+<text x="1570.0" y="338.0" font-size="20" text-anchor="start" fill="#1d1a16">Quest 01 empieza al salir del salón al patio: la gente reza en la cruz, se</text>
+<text x="1570.0" y="365.0" font-size="20" text-anchor="start" fill="#1d1a16">aparta y murmura.</text>
+<circle cx="1538.0" cy="397.0" r="17.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1538.0" y="404.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#1d1a16">1</text>
+<text x="1570.0" y="404.0" font-size="20" text-anchor="start" fill="#1d1a16">Primer encuentro: un poseído solo. Si su golpe da contra el escudo, se</text>
+<text x="1570.0" y="431.0" font-size="20" text-anchor="start" fill="#1d1a16">desequilibra y queda abierto.</text>
+<circle cx="1538.0" cy="463.0" r="17.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1538.0" y="470.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#1d1a16">2</text>
+<text x="1570.0" y="470.0" font-size="20" text-anchor="start" fill="#1d1a16">Segundo: uno agachado devorando huesos y carne. Caminando despacio, el</text>
+<text x="1570.0" y="497.0" font-size="20" text-anchor="start" fill="#1d1a16">golpe por la espalda lo tumba sin alertar al siguiente.</text>
+<circle cx="1538.0" cy="529.0" r="17.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1538.0" y="536.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#1d1a16">3</text>
+<text x="1570.0" y="536.0" font-size="20" text-anchor="start" fill="#1d1a16">Tercero: dos juntos junto al carro volcado, en el barro. De frente y sin</text>
+<text x="1570.0" y="563.0" font-size="20" text-anchor="start" fill="#1d1a16">cuidar la estamina se pierde media vida.</text>
+<circle cx="1538.0" cy="595.0" r="17.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1538.0" y="602.0" font-size="20" text-anchor="middle" font-weight="bold" fill="#1d1a16">E</text>
+<text x="1570.0" y="602.0" font-size="20" text-anchor="start" fill="#1d1a16">Retorno al patio: Ezequiel espera con su carro junto a la puerta sur y</text>
+<text x="1570.0" y="629.0" font-size="20" text-anchor="start" fill="#1d1a16">ofrece el trabajo (fin de la Quest 01).</text>
+<text x="1520.0" y="676.0" font-size="27" text-anchor="start" font-weight="bold" fill="#1d1a16">Primera lectura sin carteles</text>
+<text x="1520.0" y="712.0" font-size="20" text-anchor="start" fill="#1d1a16">• Al salir por la puerta sur, la línea de vista baja por el corredor de barro</text>
+<text x="1520.0" y="739.0" font-size="20" text-anchor="start" fill="#1d1a16">entre tapias; los charcos reflejan los faroles y marcan el paso.</text>
+<text x="1520.0" y="772.0" font-size="20" text-anchor="start" fill="#1d1a16">• Cada tramo tiene un foco cálido: farol en la boca del corredor, farol junto a</text>
+<text x="1520.0" y="799.0" font-size="20" text-anchor="start" fill="#1d1a16">la carroña, y el resplandor del puente al fondo.</text>
+<text x="1520.0" y="832.0" font-size="20" text-anchor="start" fill="#1d1a16">• El sonido de comer anuncia al segundo antes de verlo; el carro volcado recorta</text>
+<text x="1520.0" y="859.0" font-size="20" text-anchor="start" fill="#1d1a16">la silueta de los dos del barro.</text>
+<text x="1520.0" y="892.0" font-size="20" text-anchor="start" fill="#1d1a16">• Al volver, los braseros del patio y la cruz guían hacia Ezequiel.</text>
+<text x="1520.0" y="931.0" font-size="27" text-anchor="start" font-weight="bold" fill="#1d1a16">Escala y transición</text>
+<text x="1520.0" y="967.0" font-size="20" text-anchor="start" fill="#1d1a16">El exterior es parte del mundo abierto continuo. El salón de alistamiento es un</text>
+<text x="1520.0" y="994.0" font-size="20" text-anchor="start" fill="#1d1a16">stage cerrado aparte: desde afuera solo se ven los muros de ladrillo del fuerte,</text>
+<text x="1520.0" y="1021.0" font-size="20" text-anchor="start" fill="#1d1a16">sin ventanas que revelen la sala.</text>
+<text x="1520.0" y="1054.0" font-size="20" text-anchor="start" fill="#1d1a16">El patio mide unos 20 × 20 m, igual que el salón; la carga entre escenarios</text>
+<text x="1520.0" y="1081.0" font-size="20" text-anchor="start" fill="#1d1a16">evita compararlos.</text>
+<text x="1520.0" y="1120.0" font-size="27" text-anchor="start" font-weight="bold" fill="#1d1a16">Preguntas abiertas (decide Ignacio)</text>
+<text x="1520.0" y="1156.0" font-size="20" text-anchor="start" fill="#1d1a16">• ¿Se sale a los encuentros por la puerta sur/trasera o por north-gate? Linear</text>
+<text x="1520.0" y="1183.0" font-size="20" text-anchor="start" fill="#1d1a16">lista courtyard, north-gate y pier. El plano dibuja la sur y marca la norte como</text>
+<text x="1520.0" y="1210.0" font-size="20" text-anchor="start" fill="#1d1a16">alternativa.</text>
+<text x="1520.0" y="1243.0" font-size="20" text-anchor="start" fill="#1d1a16">• El campamento del padre Mateo y su empalizada, del Borrador, no son canónicos</text>
+<text x="1520.0" y="1270.0" font-size="20" text-anchor="start" fill="#1d1a16">en la Misión 01: la Historia base y Linear cierran la quest con Ezequiel, y el</text>
+<text x="1520.0" y="1297.0" font-size="20" text-anchor="start" fill="#1d1a16">cura aparece en la 02.</text>
+<text x="1520.0" y="1330.0" font-size="20" text-anchor="start" fill="#1d1a16">• En la Historia base los poseídos están en el camino de llegada; Linear los</text>
+<text x="1520.0" y="1357.0" font-size="20" text-anchor="start" fill="#1d1a16">pone afuera después de firmar (propuesta sin confirmar).</text>
+<text x="1520.0" y="1396.0" font-size="27" text-anchor="start" font-weight="bold" fill="#1d1a16">Leyenda</text>
+<rect x="1530.0" y="1440.0" width="44.0" height="20.0" fill="url(#brick)" stroke="#3a342c" stroke-width="1.2"/>
+<text x="1586.0" y="1457.0" font-size="19" text-anchor="start" fill="#1d1a16">Muro de ladrillo del fuerte</text>
+<rect x="1990.0" y="1440.0" width="44.0" height="20.0" fill="url(#adobe)" stroke="#3a342c" stroke-width="1.2"/>
+<text x="2046.0" y="1457.0" font-size="19" text-anchor="start" fill="#1d1a16">Tapia de adobe (propuesta)</text>
+<line x1="1530.0" y1="1488.0" x2="1574.0" y2="1488.0" stroke="#7a5a36" stroke-width="3" stroke-dasharray="7 5"/>
+<circle cx="1534.0" cy="1488.0" r="4.0" fill="#5a4028"/>
+<circle cx="1570.0" cy="1488.0" r="4.0" fill="#5a4028"/>
+<text x="1586.0" y="1495.0" font-size="19" text-anchor="start" fill="#1d1a16">Cerca rota (propuesta)</text>
+<rect x="1990.0" y="1478.0" width="44.0" height="20.0" fill="url(#water)" stroke="#3a342c" stroke-width="1.2"/>
+<text x="2046.0" y="1495.0" font-size="19" text-anchor="start" fill="#1d1a16">Río</text>
+<rect x="1530.0" y="1516.0" width="44.0" height="20.0" fill="url(#mud)" stroke="#3a342c" stroke-width="1.2"/>
+<text x="1586.0" y="1533.0" font-size="19" text-anchor="start" fill="#1d1a16">Barro del corredor</text>
+<rect x="1990.0" y="1518.0" width="44.0" height="16.0" fill="#cbbd9f" stroke="#a89878" stroke-width="1.2"/>
+<text x="2046.0" y="1533.0" font-size="19" text-anchor="start" fill="#1d1a16">Camino existente</text>
+<rect x="1542.0" y="1552.0" width="20.0" height="26.0" fill="#7a5a36" stroke="#2e1d0e" stroke-width="1.2"/>
+<text x="1586.0" y="1571.0" font-size="19" text-anchor="start" fill="#1d1a16">Muelle de tablones</text>
+<rect x="2002.0" y="1552.0" width="20.0" height="26.0" fill="#8a6236" stroke="#2e1d0e" stroke-width="1.5"/>
+<text x="2046.0" y="1571.0" font-size="19" text-anchor="start" fill="#1d1a16">Puente levadizo</text>
+<rect x="1534.0" y="1597.0" width="36.0" height="10.0" fill="#8a5a2b" stroke="#2b1a0a" stroke-width="1.2"/>
+<text x="1586.0" y="1609.0" font-size="19" text-anchor="start" fill="#1d1a16">Puerta norte</text>
+<rect x="2009.0" y="1589.0" width="6.0" height="26.0" fill="#d8c8a8" stroke="#2a2018" stroke-width="1"/>
+<rect x="2001.0" y="1596.0" width="22.0" height="6.0" fill="#d8c8a8" stroke="#2a2018" stroke-width="1"/>
+<text x="2046.0" y="1609.0" font-size="19" text-anchor="start" fill="#1d1a16">Cruz del patio</text>
+<rect x="1534.0" y="1631.0" width="36.0" height="18.0" fill="#7a5a36" stroke="#2e1d0e" stroke-width="1.2" transform="rotate(-15 1552 1640)"/>
+<text x="1586.0" y="1647.0" font-size="19" text-anchor="start" fill="#1d1a16">Carro volcado</text>
+<ellipse cx="2012.0" cy="1640.0" rx="18.0" ry="10.0" fill="#cfc6b0" stroke="#5a5040" stroke-width="1.2"/>
+<text x="2046.0" y="1647.0" font-size="19" text-anchor="start" fill="#1d1a16">Carroña (huesos y carne)</text>
+<ellipse cx="1552.0" cy="1678.0" rx="20.0" ry="9.0" fill="#2f3d47" stroke="#7f98a8" stroke-width="1.2"/>
+<text x="1586.0" y="1685.0" font-size="19" text-anchor="start" fill="#1d1a16">Charco</text>
+<circle cx="2012.0" cy="1678.0" r="8.0" fill="#ffd27a" stroke="#7a4a10" stroke-width="2"/>
+<text x="2046.0" y="1685.0" font-size="19" text-anchor="start" fill="#1d1a16">Farol existente</text>
+<circle cx="1552.0" cy="1716.0" r="8.0" fill="#ffd27a" stroke="#7a4a10" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="1586.0" y="1723.0" font-size="19" text-anchor="start" fill="#1d1a16">Farol propuesto</text>
+<circle cx="2012.0" cy="1716.0" r="9.0" fill="#ff8c2b" stroke="#5a2a08" stroke-width="2"/>
+<text x="2046.0" y="1723.0" font-size="19" text-anchor="start" fill="#1d1a16">Brasero del patio</text>
+<circle cx="1552.0" cy="1754.0" r="10.0" fill="#e8e2d4" stroke="#111" stroke-width="2"/>
+<text x="1586.0" y="1761.0" font-size="19" text-anchor="start" fill="#1d1a16">Jugador</text>
+<circle cx="2012.0" cy="1754.0" r="10.0" fill="#3f7fbf" stroke="#111" stroke-width="2"/>
+<text x="2046.0" y="1761.0" font-size="19" text-anchor="start" fill="#1d1a16">Ezequiel</text>
+<circle cx="1552.0" cy="1792.0" r="6.0" fill="#8c8478" stroke="#111" stroke-width="2"/>
+<text x="1586.0" y="1799.0" font-size="19" text-anchor="start" fill="#1d1a16">Aldeanos del patio</text>
+<circle cx="2012.0" cy="1792.0" r="10.0" fill="#7d2b2b" stroke="#111" stroke-width="2"/>
+<text x="2046.0" y="1799.0" font-size="19" text-anchor="start" fill="#1d1a16">Poseído famélico</text>
+<line x1="1530.0" y1="1830.0" x2="1570.0" y2="1830.0" stroke="#6a4fa3" stroke-width="4" stroke-dasharray="10 6" marker-end="url(#arrArr)"/>
+<text x="1586.0" y="1837.0" font-size="19" text-anchor="start" fill="#1d1a16">Llegada por el muelle (Historia base)</text>
+<line x1="1990.0" y1="1830.0" x2="2030.0" y2="1830.0" stroke="#b8321e" stroke-width="5" marker-end="url(#arrOut)"/>
+<text x="2046.0" y="1837.0" font-size="19" text-anchor="start" fill="#1d1a16">Salida hacia los encuentros</text>
+<line x1="1530.0" y1="1868.0" x2="1570.0" y2="1868.0" stroke="#2e7d4f" stroke-width="4" stroke-dasharray="9 5" marker-end="url(#arrBack)"/>
+<text x="1586.0" y="1875.0" font-size="19" text-anchor="start" fill="#1d1a16">Retorno a Ezequiel</text>
+<line x1="1990.0" y1="1868.0" x2="2030.0" y2="1868.0" stroke="#2f5f9e" stroke-width="3" stroke-dasharray="3 6" marker-end="url(#arrSight)"/>
+<text x="2046.0" y="1875.0" font-size="19" text-anchor="start" fill="#1d1a16">Línea de vista al salir</text>
+<line x1="1530.0" y1="1906.0" x2="1570.0" y2="1906.0" stroke="#8a6a20" stroke-width="3" stroke-dasharray="4 5" marker-end="url(#arrOut)"/>
+<text x="1586.0" y="1913.0" font-size="19" text-anchor="start" fill="#1d1a16">Salida norte (alternativa abierta)</text>
+<circle cx="1400.0" cy="250.0" r="46.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2"/>
+<polygon points="1400.0,212.0 1387.0,264.0 1400.0,256.0 1413.0,264.0" fill="#1d1a16"/>
+<text x="1400.0" y="324.0" font-size="26" text-anchor="middle" font-weight="bold" fill="none" stroke="#f4efe4" stroke-width="5.7" stroke-linejoin="round" opacity="0.92">N</text><text x="1400.0" y="324.0" font-size="26" text-anchor="middle" font-weight="bold" fill="#1d1a16">N</text>
+<rect x="80.0" y="1900.0" width="86.0" height="12.0" fill="#1d1a16" stroke="#1d1a16" stroke-width="1.5"/>
+<rect x="166.0" y="1900.0" width="86.0" height="12.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="1.5"/>
+<text x="80.0" y="1936.0" font-size="20" text-anchor="middle" fill="none" stroke="#f4efe4" stroke-width="4.4" stroke-linejoin="round" opacity="0.92">0</text><text x="80.0" y="1936.0" font-size="20" text-anchor="middle" fill="#1d1a16">0</text>
+<text x="252.0" y="1936.0" font-size="20" text-anchor="middle" fill="none" stroke="#f4efe4" stroke-width="4.4" stroke-linejoin="round" opacity="0.92">20 m</text><text x="252.0" y="1936.0" font-size="20" text-anchor="middle" fill="#1d1a16">20 m</text>
+<text x="300.0" y="1928.0" font-size="19" text-anchor="start" fill="#4a4036">Norte arriba = −y del mundo. Escala aproximada: posiciones tomadas de first-fort.json.</text>
+</g>
+<g id="interior-walls">
+</g>
+<g id="pillars">
+</g>
+</svg>

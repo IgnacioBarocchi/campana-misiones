@@ -1,0 +1,440 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2800" height="2000" viewBox="0 0 2800 2000">
+  <defs>
+    <pattern id="forestHatch" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <line x1="0" y1="0" x2="0" y2="26" stroke="#2c3328" stroke-width="1.2" opacity="0.85"/>
+    </pattern>
+    <pattern id="rockHatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#6a5e50" stroke-width="1.1" opacity="0.7"/>
+    </pattern>
+    <pattern id="brick" width="28" height="16" patternUnits="userSpaceOnUse">
+      <rect width="28" height="16" fill="#8d5a45"/>
+      <path d="M0 0.6 H28 M0 8 H28 M0 15.4 H28 M14 0 V8 M4 8 V16 M24 8 V16" fill="none" stroke="#5c382c" stroke-width="0.9"/>
+    </pattern>
+    <pattern id="rubble" width="18" height="18" patternUnits="userSpaceOnUse">
+      <rect width="18" height="18" fill="#3a342c"/>
+      <circle cx="5" cy="6" r="2.2" fill="#6d6256"/>
+      <circle cx="13" cy="12" r="2.6" fill="#5a5046"/>
+      <circle cx="9" cy="3" r="1.4" fill="#7a6e60"/>
+    </pattern>
+    <pattern id="snow" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="10" r="1.1" fill="#d5dde4" opacity="0.35"/>
+      <circle cx="26" cy="22" r="0.9" fill="#d5dde4" opacity="0.28"/>
+      <circle cx="18" cy="32" r="1.2" fill="#c9d3dc" opacity="0.22"/>
+    </pattern>
+    <radialGradient id="lantern" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd089" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#e09a3c" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#e09a3c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="brazier" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffb15a" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#c46a22" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1.1 L9.2 5 L0 8.9 Z" fill="#e0a24a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1.1 L9.2 5 L0 8.9 Z" fill="#d0685a"/>
+    </marker>
+    <marker id="arrowPale" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1.1 L9.2 5 L0 8.9 Z" fill="#d5c4aa"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 1.1 L9.2 5 L0 8.9 Z" fill="#8fb4c9"/>
+    </marker>
+    <style>
+      .title { font-family: "Liberation Serif", "DejaVu Serif", serif; fill: #f3eadb; }
+      .sub { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; fill: #cbbba4; }
+      .lbl { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; fill: #f4ecdf; }
+      .note { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; fill: #e7dccb; }
+      .small { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; fill: #d9ccb8; }
+      .zone { font-family: "Liberation Serif", "DejaVu Serif", serif; fill: #f0c27a; }
+      .halo { paint-order: stroke; stroke: #16140f; stroke-width: 5px; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <rect width="2800" height="2000" fill="#12100e"/>
+  <rect x="28" y="28" width="2744" height="1944" fill="none" stroke="#3a332c" stroke-width="2"/>
+
+  <text x="64" y="92" class="title" font-size="42">MISIÓN 03 — LA TORRE DEL ARCABUZ</text>
+  <text x="64" y="136" class="sub" font-size="26">Exterior · Camino desde la puerta oeste del fuerte, pie de la torre y zona de caída</text>
+  <text x="2736" y="88" class="sub" font-size="22" text-anchor="end">Acto I · La carne y el contrato · Año 1213</text>
+  <text x="2736" y="122" class="sub" font-size="20" text-anchor="end">Plano de diseño · no es el plano del motor</text>
+
+  <!-- LEFT NOTES -->
+  <g id="labels-left">
+    <rect x="56" y="168" width="430" height="262" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="78" y="206" class="zone" font-size="22">E1 · PUERTA OESTE</text>
+    <text x="78" y="240" class="note" font-size="18">Salida del fuerte por la puerta</text>
+    <text x="78" y="266" class="note" font-size="18">que estaba cerrada. Mateo tira</text>
+    <text x="78" y="292" class="note" font-size="18">del carro con la cruz grande.</text>
+    <text x="78" y="318" class="note" font-size="18">Juan y Pedro van con ellos.</text>
+    <text x="78" y="352" class="small" font-size="17">El tramo de media legua se</text>
+    <text x="78" y="376" class="small" font-size="17">comprime: acá se dibuja el</text>
+    <text x="78" y="400" class="small" font-size="17">último tramo jugable.</text>
+
+    <rect x="56" y="450" width="430" height="236" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="78" y="488" class="zone" font-size="22">E2 · CRUCES ROTAS</text>
+    <text x="78" y="522" class="note" font-size="18">El camino está sembrado de</text>
+    <text x="78" y="548" class="note" font-size="18">cruces rotas. Cerca de la torre</text>
+    <text x="78" y="574" class="note" font-size="18">se cuentan por decenas.</text>
+    <text x="78" y="608" class="note" font-size="18">Poseídos sueltos: pelea junto</text>
+    <text x="78" y="634" class="note" font-size="18">a los aliados. Sin carteles:</text>
+    <text x="78" y="660" class="note" font-size="18">las cruces apuntan a la torre.</text>
+
+    <rect x="56" y="706" width="430" height="262" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="78" y="744" class="zone" font-size="22">E3 · PATIO EN RUINAS</text>
+    <text x="78" y="778" class="note" font-size="18">Patio nevado al pie de la torre.</text>
+    <text x="78" y="804" class="note" font-size="18">Muros bajos de ladrillo, estacas,</text>
+    <text x="78" y="830" class="note" font-size="18">cadáveres y armaduras abolladas.</text>
+    <text x="78" y="864" class="note" font-size="18">El carro queda acá, con faroles.</text>
+    <text x="78" y="890" class="note" font-size="18">Linear: limpiar el pie permite</text>
+    <text x="78" y="916" class="note" font-size="18">llevar la cruz a su lugar.</text>
+    <text x="78" y="946" class="small" font-size="17">Abierto: ¿la bendición es acá</text>
+    <text x="78" y="968" class="small" font-size="17">o adentro? Ver nota al pie.</text>
+
+    <rect x="56" y="988" width="430" height="262" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="78" y="1026" class="zone" font-size="22">E4 · UMBRAL ANGOSTO</text>
+    <text x="78" y="1060" class="note" font-size="18">Puerta angosta en recodo, bajo</text>
+    <text x="78" y="1086" class="note" font-size="18">un porche en sombra. Es el corte</text>
+    <text x="78" y="1112" class="note" font-size="18">de carga al interior.</text>
+    <text x="78" y="1146" class="note" font-size="18">Zócalo ciego, contrafuertes y</text>
+    <text x="78" y="1172" class="note" font-size="18">talud de escombros tapan la</text>
+    <text x="78" y="1198" class="note" font-size="18">planta real de la cámara.</text>
+    <text x="78" y="1228" class="small" font-size="17">El interior es otro stage.</text>
+  </g>
+
+  <!-- RIGHT NOTES -->
+  <g id="labels-right">
+    <rect x="2314" y="168" width="430" height="262" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="2336" y="206" class="zone" font-size="22">E5 · SILUETA DE LA TORRE</text>
+    <text x="2336" y="240" class="note" font-size="18">Torre de vigilancia de ladrillo,</text>
+    <text x="2336" y="266" class="note" font-size="18">unos 10 × 14 × 10 m, galería</text>
+    <text x="2336" y="292" class="note" font-size="18">de madera y parte del techo</text>
+    <text x="2336" y="318" class="note" font-size="18">caído (props.cursed-tower).</text>
+    <text x="2336" y="352" class="note" font-size="18">Desde afuera es un volumen</text>
+    <text x="2336" y="378" class="note" font-size="18">macizo: no se lee la cámara.</text>
+
+    <rect x="2314" y="450" width="430" height="236" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="2336" y="488" class="zone" font-size="22">E6 · EL OTRO LADO</text>
+    <text x="2336" y="522" class="note" font-size="18">Lado norte, opuesto a la puerta.</text>
+    <text x="2336" y="548" class="note" font-size="18">Juan y Mateo bajan por acá</text>
+    <text x="2336" y="574" class="note" font-size="18">después del salto.</text>
+    <text x="2336" y="608" class="note" font-size="18">Cuerpo de Pedro junto a la</text>
+    <text x="2336" y="634" class="note" font-size="18">pólvora que llevaba.</text>
+    <text x="2336" y="664" class="small" font-size="17">La cúspide es otro lugar del mapa.</text>
+
+    <rect x="2314" y="706" width="430" height="236" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="2336" y="744" class="zone" font-size="22">E7 · SALIDA AL NORTE</text>
+    <text x="2336" y="778" class="note" font-size="18">Barranca cerrada con palizada</text>
+    <text x="2336" y="804" class="note" font-size="18">(tower-ravine). Se abre hacia</text>
+    <text x="2336" y="830" class="note" font-size="18">el bosque maderero.</text>
+    <text x="2336" y="864" class="note" font-size="18">Los tiros de Juan atraen a un</text>
+    <text x="2336" y="890" class="note" font-size="18">grupo que pide ir al pueblo.</text>
+    <text x="2336" y="920" class="small" font-size="17">El ruido llama.</text>
+
+    <rect x="2314" y="962" width="430" height="236" rx="8" fill="#1b1814" stroke="#6a5438" stroke-width="1.5"/>
+    <text x="2336" y="1000" class="zone" font-size="22">E8 · CEMENTERIO VIEJO</text>
+    <text x="2336" y="1034" class="note" font-size="18">Desvío opcional 1, El Enterrador</text>
+    <text x="2336" y="1060" class="note" font-size="18">de Plomo. Se ve desde el camino;</text>
+    <text x="2336" y="1086" class="note" font-size="18">nadie lo marca.</text>
+    <text x="2336" y="1120" class="note" font-size="18">Fuera del plano jugable de la</text>
+    <text x="2336" y="1146" class="note" font-size="18">torre. Indicado como salida</text>
+    <text x="2336" y="1172" class="note" font-size="18">lateral.</text>
+  </g>
+
+  <!-- MAP. Origin of map: (520,168). Scale: 30 px = 1 m. -->
+  <g id="map" transform="translate(520,168)">
+    <rect x="0" y="0" width="1760" height="1240" fill="#1a1814" stroke="#4a4036" stroke-width="2"/>
+
+    <g id="terrain-rock">
+      <rect x="0" y="0" width="1760" height="1240" fill="#1c1a16"/>
+      <rect x="0" y="0" width="1760" height="1240" fill="url(#snow)"/>
+      <path d="M0 0 H1760 V120 C1500 160 1280 100 1040 140 C820 176 620 110 380 156 C220 186 80 130 0 166 Z" fill="#141812"/>
+      <path d="M0 0 H1760 V120 C1500 160 1280 100 1040 140 C820 176 620 110 380 156 C220 186 80 130 0 166 Z" fill="url(#forestHatch)"/>
+      <path d="M0 1060 C200 1020 380 1090 560 1050 C800 1000 1020 1100 1260 1056 C1480 1016 1620 1080 1760 1046 V1240 H0 Z" fill="#141812"/>
+      <path d="M0 1060 C200 1020 380 1090 560 1050 C800 1000 1020 1100 1260 1056 C1480 1016 1620 1080 1760 1046 V1240 H0 Z" fill="url(#forestHatch)"/>
+      <!-- ravine -->
+      <path d="M700 120 C780 170 860 150 940 176 C1040 206 1120 160 1220 190 L1240 120 Z" fill="#26221c"/>
+      <path d="M760 140 L840 196 L930 150 L1020 206 L1110 158 L1180 190" fill="none" stroke="#6a5e50" stroke-width="3"/>
+      <!-- talus north and west of tower -->
+      <path d="M560 470 C600 400 760 380 900 392 C1040 404 1160 420 1200 480 C1120 450 980 440 860 446 C740 452 640 470 560 470 Z" fill="#2c2822"/>
+      <path d="M560 470 C600 400 760 380 900 392 C1040 404 1160 420 1200 480 C1120 450 980 440 860 446 C740 452 640 470 560 470 Z" fill="url(#rockHatch)"/>
+      <ellipse cx="600" cy="620" rx="46" ry="120" fill="#2a2620"/>
+      <ellipse cx="600" cy="620" rx="46" ry="120" fill="url(#rockHatch)"/>
+      <!-- path -->
+      <path d="M1760 800 C1600 790 1480 820 1360 800 C1260 784 1200 820 1120 850" fill="none" stroke="#3a3328" stroke-width="84" stroke-linecap="round"/>
+      <path d="M1760 800 C1600 790 1480 820 1360 800 C1260 784 1200 820 1120 850" fill="none" stroke="#4a4032" stroke-width="56" stroke-linecap="round"/>
+      <!-- courtyard -->
+      <path d="M560 760 C640 690 1120 680 1240 760 C1320 830 1280 980 1160 1030 C980 1100 680 1090 560 1000 C480 930 480 820 560 760 Z" fill="#2a261f"/>
+      <path d="M560 760 C640 690 1120 680 1240 760 C1320 830 1280 980 1160 1030 C980 1100 680 1090 560 1000 C480 930 480 820 560 760 Z" fill="url(#snow)" opacity="0.65"/>
+    </g>
+
+    <g id="exterior-walls">
+      <!-- ruined courtyard walls -->
+      <path d="M520 740 L580 690 L700 676 L724 716 L660 746 L560 756 Z" fill="url(#brick)" stroke="#3e281f" stroke-width="2"/>
+      <path d="M486 800 L530 786 L544 920 L500 950 L470 880 Z" fill="url(#brick)" stroke="#3e281f" stroke-width="2"/>
+      <path d="M540 990 L650 1040 L636 1076 L530 1036 Z" fill="url(#brick)" stroke="#3e281f" stroke-width="2"/>
+      <path d="M1100 690 L1230 672 L1270 730 L1200 756 L1120 736 Z" fill="url(#brick)" stroke="#3e281f" stroke-width="2"/>
+      <path d="M1260 800 L1320 830 L1300 950 L1246 926 Z" fill="url(#brick)" stroke="#3e281f" stroke-width="2"/>
+      <path d="M1120 1030 L1230 1006 L1250 1050 L1140 1074 Z" fill="url(#brick)" stroke="#3e281f" stroke-width="2"/>
+
+      <!-- tower: 10 m = 300 px, gallery outside -->
+      <rect x="700" y="470" width="340" height="340" fill="none" stroke="#6b4a2e" stroke-width="12"/>
+      <rect x="724" y="494" width="292" height="292" fill="url(#brick)" stroke="#2c1c16" stroke-width="3"/>
+      <!-- buttresses -->
+      <rect x="688" y="458" width="40" height="40" fill="#7a4e3c" stroke="#2c1c16" stroke-width="2"/>
+      <rect x="1012" y="458" width="40" height="40" fill="#7a4e3c" stroke="#2c1c16" stroke-width="2"/>
+      <rect x="688" y="782" width="40" height="40" fill="#7a4e3c" stroke="#2c1c16" stroke-width="2"/>
+      <rect x="1012" y="782" width="40" height="40" fill="#7a4e3c" stroke="#2c1c16" stroke-width="2"/>
+      <!-- solid core: blind from above where roof remains, collapsed opening -->
+      <rect x="776" y="546" width="188" height="188" fill="#5a382c" stroke="#3a241c" stroke-width="2"/>
+      <rect x="812" y="580" width="116" height="90" fill="#161310" stroke="#8a6848" stroke-width="2"/>
+      <!-- talus at south-east and west base -->
+      <ellipse cx="1060" cy="640" rx="30" ry="78" fill="url(#rubble)"/>
+      <ellipse cx="690" cy="700" rx="26" ry="60" fill="url(#rubble)"/>
+    </g>
+
+    <g id="interior-walls"></g>
+    <g id="pillars"></g>
+
+    <g id="doors">
+      <!-- recessed narrow door, south face, slightly west of centre so the porch turns -->
+      <rect x="846" y="760" width="48" height="30" fill="#120e0b" stroke="#e0c48a" stroke-width="2.5"/>
+      <path d="M830 800 L846 790 L846 760 M894 760 L894 790 L910 800" fill="none" stroke="#c4a574" stroke-width="2.5"/>
+      <rect x="826" y="790" width="88" height="26" fill="#241c16" stroke="#8a6848" stroke-width="1.5"/>
+    </g>
+
+    <g id="props">
+      <!-- stakes -->
+      <g fill="#6a5238" stroke="#2a2018" stroke-width="1">
+        <rect x="600" y="820" width="8" height="30" transform="rotate(-12 604 835)"/>
+        <rect x="640" y="900" width="8" height="28" transform="rotate(8 644 914)"/>
+        <rect x="1180" y="840" width="8" height="30" transform="rotate(14 1184 855)"/>
+        <rect x="1160" y="940" width="8" height="28" transform="rotate(-6 1164 954)"/>
+        <rect x="700" y="990" width="8" height="28"/>
+        <rect x="1060" y="1000" width="8" height="28" transform="rotate(10 1064 1014)"/>
+      </g>
+      <!-- broken crosses along the path, denser near the tower -->
+      <g stroke="#d8c6a6" stroke-width="3.2" fill="none" stroke-linecap="round">
+        <path d="M1660 760 v38 M1646 772 h28" transform="rotate(16 1660 778)"/>
+        <path d="M1560 830 v34 M1548 840 h26" transform="rotate(-22 1560 846)"/>
+        <path d="M1470 770 v36 M1456 782 h28" transform="rotate(30 1470 788)"/>
+        <path d="M1380 826 v32 M1368 836 h24" transform="rotate(-14 1380 842)"/>
+        <path d="M1300 776 v34 M1288 786 h26" transform="rotate(20 1300 792)"/>
+        <path d="M1230 840 v32 M1218 850 h24" transform="rotate(-28 1230 856)"/>
+        <path d="M1160 790 v30 M1150 800 h22" transform="rotate(12 1160 804)"/>
+        <path d="M1420 880 v28 M1410 890 h22" transform="rotate(-10 1420 894)"/>
+        <path d="M1520 730 v28 M1510 740 h20" transform="rotate(36 1520 744)"/>
+        <path d="M1100 900 v28 M1090 910 h20" transform="rotate(-18 1100 914)"/>
+        <path d="M1040 960 v26 M1030 970 h20" transform="rotate(14 1040 972)"/>
+        <path d="M1180 930 v26 M1170 940 h20" transform="rotate(24 1180 942)"/>
+      </g>
+      <!-- cart -->
+      <g transform="translate(760,930)">
+        <rect x="0" y="8" width="100" height="48" rx="3" fill="#6a4a2c" stroke="#2a1c12" stroke-width="2"/>
+        <circle cx="18" cy="64" r="15" fill="none" stroke="#d8c4a0" stroke-width="3"/>
+        <circle cx="82" cy="64" r="15" fill="none" stroke="#d8c4a0" stroke-width="3"/>
+        <path d="M50 6 V-40 M30 -24 H70" stroke="#e6d3ae" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="12" cy="18" r="5.5" fill="#ffd089"/>
+        <circle cx="88" cy="18" r="5.5" fill="#ffd089"/>
+        <circle cx="50" cy="40" r="4.5" fill="#ffd089"/>
+      </g>
+      <!-- corpses -->
+      <g fill="#9a8e80" stroke="#2a2622" stroke-width="1">
+        <ellipse cx="1000" cy="900" rx="18" ry="7" transform="rotate(20 1000 900)"/>
+        <ellipse cx="1080" cy="960" rx="16" ry="6" transform="rotate(-30 1080 960)"/>
+        <ellipse cx="680" cy="900" rx="16" ry="6" transform="rotate(50 680 900)"/>
+        <ellipse cx="960" cy="1000" rx="17" ry="6"/>
+      </g>
+      <g fill="#7d8890" stroke="#2c3338" stroke-width="1">
+        <rect x="1026" y="888" width="15" height="10" rx="2" transform="rotate(15 1033 893)"/>
+        <rect x="986" y="988" width="14" height="9" rx="2"/>
+      </g>
+      <!-- Pedro body, north side -->
+      <g transform="translate(870,330)">
+        <ellipse cx="0" cy="0" rx="24" ry="9" fill="#b0a08c" stroke="#2a241e" stroke-width="1.5" transform="rotate(-16)"/>
+        <circle cx="20" cy="-6" r="6.5" fill="#9a8c7c"/>
+      </g>
+      <g transform="translate(916,344)">
+        <ellipse cx="0" cy="0" rx="13" ry="9" fill="#3e3428" stroke="#e0c48a" stroke-width="1.6"/>
+        <ellipse cx="0" cy="-3" rx="13" ry="5" fill="#5a4a36" stroke="#e0c48a" stroke-width="1"/>
+      </g>
+      <!-- trees -->
+      <g fill="#1e281c" stroke="#3d4a36" stroke-width="1.5">
+        <circle cx="160" cy="80" r="22"/>
+        <circle cx="250" cy="60" r="16"/>
+        <circle cx="1500" cy="70" r="22"/>
+        <circle cx="1600" cy="56" r="15"/>
+        <circle cx="200" cy="1160" r="24"/>
+        <circle cx="320" cy="1180" r="16"/>
+        <circle cx="1520" cy="1160" r="22"/>
+        <circle cx="1640" cy="1130" r="16"/>
+        <circle cx="70" cy="480" r="18"/>
+        <circle cx="90" cy="860" r="16"/>
+      </g>
+      <!-- palisade -->
+      <g stroke="#a07a4c" stroke-width="4">
+        <line x1="800" y1="150" x2="800" y2="180"/>
+        <line x1="830" y1="146" x2="830" y2="178"/>
+        <line x1="860" y1="144" x2="860" y2="176"/>
+        <line x1="890" y1="146" x2="890" y2="178"/>
+        <line x1="920" y1="148" x2="920" y2="180"/>
+        <line x1="950" y1="146" x2="950" y2="178"/>
+        <line x1="980" y1="148" x2="980" y2="180"/>
+      </g>
+      <!-- cemetery hint -->
+      <g stroke="#c8bba6" stroke-width="2.2" fill="none">
+        <path d="M150 560 v30 M139 570 h22"/>
+        <path d="M206 586 v26 M197 594 h18"/>
+        <rect x="128" y="606" width="24" height="14" rx="2"/>
+        <rect x="184" y="624" width="22" height="13" rx="2"/>
+      </g>
+    </g>
+
+    <g id="lighting">
+      <circle cx="772" cy="948" r="78" fill="url(#lantern)"/>
+      <circle cx="848" cy="948" r="78" fill="url(#lantern)"/>
+      <circle cx="810" cy="970" r="60" fill="url(#lantern)"/>
+      <circle cx="800" cy="830" r="42" fill="url(#brazier)"/>
+      <circle cx="800" cy="830" r="7" fill="#f0a24a"/>
+      <circle cx="940" cy="830" r="42" fill="url(#brazier)"/>
+      <circle cx="940" cy="830" r="7" fill="#f0a24a"/>
+    </g>
+
+    <g id="encounters-flow">
+      <!-- approach along path, stops at courtyard edge -->
+      <path d="M1700 800 C1540 792 1420 816 1300 806 C1220 800 1160 830 1100 860" fill="none" stroke="#e0a24a" stroke-width="4.5" stroke-dasharray="16 10" marker-end="url(#arrowAmber)"/>
+      <!-- from courtyard to door, east of cart -->
+      <path d="M980 900 C960 870 920 850 890 826" fill="none" stroke="#e0a24a" stroke-width="4" stroke-dasharray="12 8" marker-end="url(#arrowAmber)"/>
+      <!-- possessed -->
+      <path d="M540 860 C600 880 640 900 690 910" fill="none" stroke="#d0685a" stroke-width="4" stroke-dasharray="9 7" marker-end="url(#arrowRed)"/>
+      <path d="M1260 900 C1200 910 1160 920 1110 930" fill="none" stroke="#d0685a" stroke-width="4" stroke-dasharray="9 7" marker-end="url(#arrowRed)"/>
+      <!-- descent to body: from tower north face -->
+      <path d="M800 470 C780 430 800 390 840 350" fill="none" stroke="#d5c4aa" stroke-width="4" stroke-dasharray="11 8" marker-end="url(#arrowPale)"/>
+      <!-- north exit -->
+      <path d="M900 300 C910 250 900 210 890 186" fill="none" stroke="#8fb4c9" stroke-width="4" stroke-dasharray="11 8" marker-end="url(#arrowBlue)"/>
+      <!-- cemetery branch, from path south-west, stays low -->
+      <path d="M470 900 C380 820 300 740 220 690" fill="none" stroke="#9a8d7c" stroke-width="2.6" stroke-dasharray="6 8"/>
+      <!-- group attracted, arrives on the path -->
+      <path d="M1620 900 C1540 880 1480 860 1420 846" fill="none" stroke="#d5c4aa" stroke-width="3.2" stroke-dasharray="4 8" marker-end="url(#arrowPale)"/>
+    </g>
+
+    <g id="labels">
+      <text x="1720" y="736" class="lbl halo" font-size="21" text-anchor="end">Desde la puerta oeste del fuerte</text>
+      <text x="1720" y="762" class="small halo" font-size="17" text-anchor="end">(fuera de plano, a media legua)</text>
+
+      <text x="1330" y="700" class="lbl halo" font-size="21" text-anchor="middle">Cruces rotas</text>
+
+      <text x="1110" y="560" class="lbl halo" font-size="21" text-anchor="start">Torre de ladrillo</text>
+
+      <text x="870" y="250" class="lbl halo" font-size="21" text-anchor="middle">Cuerpo de Pedro y la pólvora</text>
+      <text x="870" y="276" class="small halo" font-size="17" text-anchor="middle">el otro lado, al norte</text>
+
+      <text x="890" y="112" class="lbl halo" font-size="21" text-anchor="middle">Barranca al norte · salida</text>
+
+      <text x="870" y="846" class="lbl halo" font-size="18" text-anchor="middle">Puerta angosta</text>
+
+      <text x="810" y="1046" class="lbl halo" font-size="21" text-anchor="middle">Carro con la cruz y faroles</text>
+
+      <text x="900" y="1124" class="zone halo" font-size="24" text-anchor="middle">Patio / pie de la torre</text>
+
+      <text x="170" y="530" class="lbl halo" font-size="19" text-anchor="middle">Cementerio viejo</text>
+      <text x="170" y="668" class="small halo" font-size="16" text-anchor="middle">desvío opcional</text>
+
+      <text x="1560" y="960" class="small halo" font-size="17" text-anchor="middle">Grupo atraído por los tiros</text>
+
+      <text x="470" y="640" class="small halo" font-size="16" text-anchor="middle">Talud</text>
+
+      <text x="560" y="470" class="small halo" font-size="16" text-anchor="end">Contrafuertes</text>
+      <line x1="568" y1="466" x2="684" y2="474" stroke="#d9ccb8" stroke-width="1.4"/>
+
+      <!-- north arrow -->
+      <g transform="translate(1660,200)">
+        <circle cx="0" cy="0" r="36" fill="#1b1814" stroke="#cbb89a" stroke-width="1.5"/>
+        <path d="M0 -26 L9 12 L0 5 L-9 12 Z" fill="#f3eadb"/>
+        <text x="0" y="30" class="lbl" font-size="16" text-anchor="middle">N</text>
+      </g>
+
+      <!-- scale: 30 px = 1 m -->
+      <g transform="translate(70,1188)">
+        <line x1="0" y1="0" x2="300" y2="0" stroke="#f3eadb" stroke-width="3"/>
+        <line x1="0" y1="-8" x2="0" y2="8" stroke="#f3eadb" stroke-width="3"/>
+        <line x1="150" y1="-6" x2="150" y2="6" stroke="#f3eadb" stroke-width="2"/>
+        <line x1="300" y1="-8" x2="300" y2="8" stroke="#f3eadb" stroke-width="3"/>
+        <text x="0" y="28" class="small" font-size="16">0</text>
+        <text x="150" y="28" class="small" font-size="16" text-anchor="middle">5 m</text>
+        <text x="300" y="28" class="small" font-size="16" text-anchor="middle">10 m</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- LEGEND -->
+  <g id="legend" transform="translate(56,1450)">
+    <rect x="0" y="0" width="2688" height="490" rx="8" fill="#171410" stroke="#4a4036" stroke-width="1.5"/>
+    <text x="28" y="42" class="zone" font-size="24">LEYENDA</text>
+
+    <rect x="28" y="68" width="36" height="22" fill="url(#brick)" stroke="#3e281f"/>
+    <text x="76" y="86" class="note" font-size="18">Ladrillo / muro de la torre y ruinas</text>
+
+    <rect x="28" y="106" width="36" height="22" fill="url(#rubble)" stroke="#5a5046"/>
+    <text x="76" y="124" class="note" font-size="18">Escombros y talud</text>
+
+    <rect x="28" y="144" width="36" height="22" fill="#2a261f" stroke="#6a5e50"/>
+    <text x="76" y="162" class="note" font-size="18">Patio nevado</text>
+
+    <rect x="28" y="182" width="36" height="22" fill="#4a4032" stroke="#6a5e50"/>
+    <text x="76" y="200" class="note" font-size="18">Camino</text>
+
+    <rect x="28" y="220" width="36" height="22" fill="#141812" stroke="#3d4a36"/>
+    <text x="76" y="238" class="note" font-size="18">Bosque</text>
+
+    <rect x="28" y="258" width="36" height="22" fill="#120e0b" stroke="#e0c48a" stroke-width="2"/>
+    <text x="76" y="276" class="note" font-size="18">Puerta angosta / umbral de carga</text>
+
+    <circle cx="46" cy="312" r="10" fill="#f0c27a"/>
+    <text x="76" y="318" class="note" font-size="18">Farol / brasero (luz práctica)</text>
+
+    <path d="M30 352 h40" stroke="#e0a24a" stroke-width="4" stroke-dasharray="10 7" marker-end="url(#arrowAmber)"/>
+    <text x="86" y="358" class="note" font-size="18">Avance del grupo y del carro</text>
+
+    <path d="M560 80 h46" stroke="#d0685a" stroke-width="4" stroke-dasharray="8 6" marker-end="url(#arrowRed)"/>
+    <text x="620" y="86" class="note" font-size="18">Poseídos en el patio</text>
+
+    <path d="M560 118 h46" stroke="#d5c4aa" stroke-width="4" stroke-dasharray="8 6" marker-end="url(#arrowPale)"/>
+    <text x="620" y="124" class="note" font-size="18">Bajada por el otro lado / grupo atraído</text>
+
+    <path d="M560 156 h46" stroke="#8fb4c9" stroke-width="4" stroke-dasharray="8 6" marker-end="url(#arrowBlue)"/>
+    <text x="620" y="162" class="note" font-size="18">Salida al norte, bosque maderero</text>
+
+    <path d="M560 194 h46" stroke="#9a8d7c" stroke-width="3" stroke-dasharray="5 7"/>
+    <text x="620" y="200" class="note" font-size="18">Desvío al cementerio viejo</text>
+
+    <path d="M576 236 v28 M564 246 h24" stroke="#d8c6a6" stroke-width="3" fill="none"/>
+    <text x="620" y="250" class="note" font-size="18">Cruz rota</text>
+
+    <rect x="564" y="274" width="28" height="16" fill="#6a4a2c" stroke="#d8c4a0"/>
+    <text x="620" y="288" class="note" font-size="18">Carro de dos ruedas con la cruz grande</text>
+
+    <ellipse cx="578" cy="322" rx="14" ry="6" fill="#b0a08c"/>
+    <text x="620" y="328" class="note" font-size="18">Cadáver</text>
+
+    <rect x="564" y="348" width="8" height="24" fill="#6a5238"/>
+    <text x="620" y="366" class="note" font-size="18">Estaca</text>
+
+    <text x="1120" y="42" class="zone" font-size="24">PRIMERA LECTURA AL ACERCARSE</text>
+    <text x="1120" y="80" class="note" font-size="18">1. La silueta de la torre se recorta contra el bosque negro, al fondo del camino.</text>
+    <text x="1120" y="110" class="note" font-size="18">2. Las cruces rotas se espesan hacia ella: el camino se lee sin carteles.</text>
+    <text x="1120" y="140" class="note" font-size="18">3. En el patio, los faroles del carro son el único calor. El resto es nieve y noche.</text>
+    <text x="1120" y="170" class="note" font-size="18">4. Cadáveres y armaduras abolladas anticipan lo que hay adentro.</text>
+    <text x="1120" y="200" class="note" font-size="18">5. Dos braseros marcan la puerta angosta, hundida en sombra bajo el porche.</text>
+    <text x="1120" y="230" class="note" font-size="18">6. El lado norte queda más oscuro: ahí cae Pedro, fuera de la vista de la entrada.</text>
+
+    <text x="1120" y="282" class="zone" font-size="24">DESACOPLE DE ESCALA</text>
+    <text x="1120" y="320" class="note" font-size="18">Zócalo ciego de ladrillo, contrafuertes, talud de escombros y nieve, y puerta</text>
+    <text x="1120" y="348" class="note" font-size="18">angosta en recodo bajo un porche. Desde afuera no se ve la cámara.</text>
+    <text x="1120" y="376" class="note" font-size="18">Cruzar el umbral carga el interior como stage propio. La cúspide es otro lugar,</text>
+    <text x="1120" y="404" class="note" font-size="18">con fundido: su tamaño no tiene que coincidir con la galería exterior.</text>
+    <text x="1120" y="446" class="small" font-size="17">La torre mide unos 10 m de lado. El camino hasta el fuerte no está a escala. Abierto: si la bendición ocurre en el patio o dentro.</text>
+  </g>
+</svg>

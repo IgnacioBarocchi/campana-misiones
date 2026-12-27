@@ -1,0 +1,309 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1800" viewBox="0 0 2400 1800">
+<defs>
+  <pattern id="rockHatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+    <rect width="14" height="14" fill="#1d1915"/>
+    <line x1="0" y1="0" x2="0" y2="14" stroke="#2e2720" stroke-width="2"/>
+  </pattern>
+  <pattern id="cliffFace" width="26" height="16" patternUnits="userSpaceOnUse">
+    <rect width="26" height="16" fill="#3a3228"/>
+    <path d="M0 8H26M8 0V8M18 8V16" stroke="#554a3b" stroke-width="1"/>
+  </pattern>
+  <pattern id="stoneBlocks" width="28" height="14" patternUnits="userSpaceOnUse">
+    <rect width="28" height="14" fill="#cfc2ab"/>
+    <path d="M0 0H28M0 7H28M7 0V7M21 7V14" stroke="#8d806c" stroke-width="1"/>
+  </pattern>
+  <pattern id="tiles" width="12" height="8" patternUnits="userSpaceOnUse">
+    <rect width="12" height="8" fill="#6a4a36"/>
+    <path d="M0 4H12M6 0V4M0 4V8" stroke="#4a3224" stroke-width="0.8"/>
+  </pattern>
+  <radialGradient id="warm" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#f0a23a" stop-opacity="0.55"/>
+    <stop offset="60%" stop-color="#d9822b" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#d9822b" stop-opacity="0"/>
+  </radialGradient>
+  <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10z" fill="#e0a84a"/>
+  </marker>
+  <marker id="arrowPale" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10z" fill="#d9cdb6"/>
+  </marker>
+</defs>
+<g id="bg">
+<rect x="0.0" y="0.0" width="2400.0" height="1800.0" fill="#100e0c"/>
+<rect x="24.0" y="24.0" width="2352.0" height="1752.0" fill="none" stroke="#5a4e3e" stroke-width="1.5"/>
+<rect x="32.0" y="32.0" width="2336.0" height="1736.0" fill="none" stroke="#3a3228" stroke-width="1"/>
+</g>
+<g id="terrain-rock">
+<rect x="422.0" y="218.0" width="1120.0" height="1040.0" fill="#26211b" stroke="#3d342a" stroke-width="2"/>
+<path d="M 422.0 218.0 L 1542.0 218.0 L 1542.0 506.0 C 1366.0 538.0, 1270.0 498.0, 1174.0 522.0 C 1078.0 546.0, 1014.0 506.0, 918.0 530.0 C 790.0 554.0, 662.0 514.0, 422.0 538.0 Z" fill="url(#rockHatch)"/>
+<path d="M 422.0 538.0 C 662.0 514.0, 790.0 554.0, 918.0 530.0 C 1014.0 506.0, 1078.0 546.0, 1174.0 522.0 C 1270.0 498.0, 1366.0 538.0, 1542.0 506.0 L 1542.0 578.0 C 1366.0 610.0, 1270.0 570.0, 1174.0 594.0 C 1078.0 618.0, 1014.0 578.0, 918.0 602.0 C 790.0 626.0, 662.0 586.0, 422.0 610.0 Z" fill="url(#cliffFace)" stroke="#6a5c48" stroke-width="1.2"/>
+<path d="M 902.0 1258.0 L 902.0 1050.0 C 902.0 954.0, 854.0 890.0, 886.0 826.0 L 1046.0 826.0 C 1078.0 906.0, 1030.0 986.0, 1030.0 1050.0 L 1030.0 1258.0 Z" fill="#4a3c2c"/>
+<ellipse cx="966.0" cy="794.0" rx="208.0" ry="120.0" fill="#46392a"/>
+<path d="M 1110.0 746.0 C 1238.0 730.0, 1334.0 746.0, 1398.0 698.0 L 1462.0 698.0 L 1462.0 314.0 L 1366.0 314.0 C 1366.0 474.0, 1382.0 602.0, 1302.0 642.0 C 1238.0 666.0, 1174.0 658.0, 1110.0 666.0 Z" fill="#4a3c2c"/>
+</g>
+<g id="exterior-walls">
+<rect x="566.0" y="573.2" width="307.2" height="35.2" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.2"/>
+<rect x="1046.0" y="573.2" width="264.0" height="35.2" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.2"/>
+<rect x="873.2" y="483.6" width="171.2" height="128.0" fill="url(#tiles)" stroke="#e6d8c0" stroke-width="1.6"/>
+<rect x="873.2" y="589.2" width="171.2" height="22.4" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1.1"/>
+<rect x="927.6" y="611.6" width="11.2" height="102.4" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1"/>
+<rect x="978.8" y="611.6" width="11.2" height="102.4" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1"/>
+</g>
+<g id="interior-walls">
+</g>
+<g id="pillars">
+</g>
+<g id="doors">
+<line x1="938.8" y1="621.2" x2="978.8" y2="621.2" stroke="#cbb99a" stroke-width="2"/>
+<line x1="938.8" y1="635.6" x2="978.8" y2="635.6" stroke="#cbb99a" stroke-width="2"/>
+<line x1="938.8" y1="650.0" x2="978.8" y2="650.0" stroke="#cbb99a" stroke-width="2"/>
+<line x1="938.8" y1="664.4" x2="978.8" y2="664.4" stroke="#cbb99a" stroke-width="2"/>
+<line x1="938.8" y1="678.8" x2="978.8" y2="678.8" stroke="#cbb99a" stroke-width="2"/>
+<line x1="938.8" y1="693.2" x2="978.8" y2="693.2" stroke="#cbb99a" stroke-width="2"/>
+<rect x="940.4" y="591.6" width="36.8" height="8.8" fill="#5a3c24" stroke="#e2c79a" stroke-width="1.3"/>
+</g>
+<g id="props">
+<circle cx="881.2" cy="512.4" r="3.2" fill="#e6dcc8"/>
+<circle cx="1036.4" cy="512.4" r="3.2" fill="#e6dcc8"/>
+<circle cx="881.2" cy="541.2" r="3.2" fill="#e6dcc8"/>
+<circle cx="1036.4" cy="541.2" r="3.2" fill="#e6dcc8"/>
+<circle cx="881.2" cy="570.0" r="3.2" fill="#e6dcc8"/>
+<circle cx="1036.4" cy="570.0" r="3.2" fill="#e6dcc8"/>
+<circle cx="534.0" cy="346.0" r="27.2" fill="#2e3828" stroke="#8a7c62" stroke-width="1.1"/>
+<circle cx="630.0" cy="298.0" r="27.2" fill="#3a3428" stroke="#8a7c62" stroke-width="1.1"/>
+<line x1="616.4" y1="298.0" x2="643.6" y2="298.0" stroke="#8a7c62" stroke-width="1"/>
+<line x1="630.0" y1="284.4" x2="630.0" y2="311.6" stroke="#8a7c62" stroke-width="1"/>
+<circle cx="726.0" cy="378.0" r="27.2" fill="#2e3828" stroke="#8a7c62" stroke-width="1.1"/>
+<circle cx="822.0" cy="314.0" r="27.2" fill="#2e3828" stroke="#8a7c62" stroke-width="1.1"/>
+<circle cx="1110.0" cy="330.0" r="27.2" fill="#3a3428" stroke="#8a7c62" stroke-width="1.1"/>
+<line x1="1096.4" y1="330.0" x2="1123.6" y2="330.0" stroke="#8a7c62" stroke-width="1"/>
+<line x1="1110.0" y1="316.4" x2="1110.0" y2="343.6" stroke="#8a7c62" stroke-width="1"/>
+<circle cx="1206.0" cy="394.0" r="27.2" fill="#2e3828" stroke="#8a7c62" stroke-width="1.1"/>
+<circle cx="598.0" cy="442.0" r="27.2" fill="#2e3828" stroke="#8a7c62" stroke-width="1.1"/>
+<circle cx="1238.0" cy="298.0" r="27.2" fill="#2e3828" stroke="#8a7c62" stroke-width="1.1"/>
+<circle cx="502.0" cy="698.0" r="27.2" fill="#3a3428" stroke="#8a7c62" stroke-width="1.1"/>
+<line x1="488.4" y1="698.0" x2="515.6" y2="698.0" stroke="#8a7c62" stroke-width="1"/>
+<line x1="502.0" y1="684.4" x2="502.0" y2="711.6" stroke="#8a7c62" stroke-width="1"/>
+<circle cx="1494.0" cy="826.0" r="27.2" fill="#2e3828" stroke="#8a7c62" stroke-width="1.1"/>
+<circle cx="518.0" cy="986.0" r="27.2" fill="#2e3828" stroke="#8a7c62" stroke-width="1.1"/>
+<circle cx="1462.0" cy="1018.0" r="27.2" fill="#3a3428" stroke="#8a7c62" stroke-width="1.1"/>
+<line x1="1448.4" y1="1018.0" x2="1475.6" y2="1018.0" stroke="#8a7c62" stroke-width="1"/>
+<line x1="1462.0" y1="1004.4" x2="1462.0" y2="1031.6" stroke="#8a7c62" stroke-width="1"/>
+<circle cx="566.0" cy="1146.0" r="27.2" fill="#2e3828" stroke="#8a7c62" stroke-width="1.1"/>
+<path d="M 599.0 908.0 L 599.0 894.0 A 7 7 0 0 1 613.0 894.0 L 613.0 908.0 Z" fill="#8d8270" stroke="#e4d8c2" stroke-width="1"/>
+<path d="M 674.2 935.2 L 674.2 921.2 A 7 7 0 0 1 688.2 921.2 L 688.2 935.2 Z" fill="#8d8270" stroke="#e4d8c2" stroke-width="1"/>
+<rect x="632.6" y="951.6" width="14.0" height="24.0" fill="#3a332b" stroke="#cbb99a" stroke-width="1.1" rx="2"/>
+<ellipse cx="662.0" cy="874.0" rx="14.0" ry="9.0" fill="#d9cdb4" stroke="#8d8068" stroke-width="1"/>
+<circle cx="657.0" cy="873.0" r="3.4" fill="#efe6d2"/>
+<circle cx="666.0" cy="875.0" r="3.0" fill="#efe6d2"/>
+<ellipse cx="585.2" cy="947.6" rx="14.0" ry="9.0" fill="#d9cdb4" stroke="#8d8068" stroke-width="1"/>
+<circle cx="580.2" cy="946.6" r="3.4" fill="#efe6d2"/>
+<circle cx="589.2" cy="948.6" r="3.0" fill="#efe6d2"/>
+<line x1="652.4" y1="839.4" x2="652.4" y2="857.4" stroke="#e0d0ae" stroke-width="2.4"/>
+<line x1="647.0" y1="845.7" x2="657.8" y2="845.7" stroke="#e0d0ae" stroke-width="2.4"/>
+<line x1="572.4" y1="995.6" x2="719.6" y2="995.6" stroke="#b9b0a0" stroke-width="2"/>
+<line x1="575.6" y1="989.2" x2="575.6" y2="1002.0" stroke="#b9b0a0" stroke-width="1.4"/>
+<line x1="602.8" y1="989.2" x2="602.8" y2="1002.0" stroke="#b9b0a0" stroke-width="1.4"/>
+<line x1="630.0" y1="989.2" x2="630.0" y2="1002.0" stroke="#b9b0a0" stroke-width="1.4"/>
+<line x1="657.2" y1="989.2" x2="657.2" y2="1002.0" stroke="#b9b0a0" stroke-width="1.4"/>
+<line x1="684.4" y1="989.2" x2="684.4" y2="1002.0" stroke="#b9b0a0" stroke-width="1.4"/>
+<line x1="711.6" y1="989.2" x2="711.6" y2="1002.0" stroke="#b9b0a0" stroke-width="1.4"/>
+<ellipse cx="892.4" cy="675.6" rx="14.0" ry="9.0" fill="#d9cdb4" stroke="#8d8068" stroke-width="1"/>
+<circle cx="887.4" cy="674.6" r="3.4" fill="#efe6d2"/>
+<circle cx="896.4" cy="676.6" r="3.0" fill="#efe6d2"/>
+<ellipse cx="1023.6" cy="678.8" rx="14.0" ry="9.0" fill="#d9cdb4" stroke="#8d8068" stroke-width="1"/>
+<circle cx="1018.6" cy="677.8" r="3.4" fill="#efe6d2"/>
+<circle cx="1027.6" cy="679.8" r="3.0" fill="#efe6d2"/>
+<ellipse cx="1017.2" cy="704.4" rx="6.0" ry="7.5" fill="#8a6a48" stroke="#e0c9a2" stroke-width="1.1"/>
+<ellipse cx="1034.8" cy="717.2" rx="6.0" ry="7.5" fill="#8a6a48" stroke="#e0c9a2" stroke-width="1.1"/>
+<circle cx="879.6" cy="710.8" r="6.0" fill="#3a3028" stroke="#cbb99a" stroke-width="1"/>
+<g transform="translate(1182.0 898.0) rotate(-25)">
+<rect x="-22" y="-11" width="44" height="22" rx="2" fill="#5a4330" stroke="#e0c9a2" stroke-width="1.4"/>
+<circle cx="-16" cy="-15" r="5.5" fill="none" stroke="#e0c9a2" stroke-width="1.6"/>
+<circle cx="16" cy="15" r="5.5" fill="none" stroke="#e0c9a2" stroke-width="1.6"/>
+<line x1="-18" y1="-7" x2="16" y2="8" stroke="#a33b2c" stroke-width="1.3"/>
+</g>
+<circle cx="1145.2" cy="941.2" r="8.0" fill="#4a3020" stroke="#e0a060" stroke-width="1.2"/>
+<ellipse cx="1218.8" cy="947.6" rx="14.0" ry="9.0" fill="#d9cdb4" stroke="#8d8068" stroke-width="1"/>
+<circle cx="1213.8" cy="946.6" r="3.4" fill="#efe6d2"/>
+<circle cx="1222.8" cy="948.6" r="3.0" fill="#efe6d2"/>
+<ellipse cx="1126.0" cy="893.2" rx="8.0" ry="6.0" fill="#6a6254" stroke="#d8ccb4" stroke-width="1"/>
+<line x1="798.0" y1="1048.0" x2="798.0" y2="1068.0" stroke="#e0d0ae" stroke-width="2.4"/>
+<line x1="792.0" y1="1055.0" x2="804.0" y2="1055.0" stroke="#e0d0ae" stroke-width="2.4"/>
+<line x1="761.2" y1="1092.2" x2="761.2" y2="1110.2" stroke="#e0d0ae" stroke-width="2.4"/>
+<line x1="755.8" y1="1098.5" x2="766.6" y2="1098.5" stroke="#e0d0ae" stroke-width="2.4"/>
+<line x1="755.2" y1="1105.2" x2="768.2" y2="1095.2" stroke="#a33b2c" stroke-width="1.3"/>
+<rect x="822.4" y="1082.4" width="12.0" height="12.0" fill="#7a6e5c" stroke="#e4d8c2" stroke-width="1"/>
+<ellipse cx="694.0" cy="730.0" rx="14.4" ry="10.1" fill="#5a5146" stroke="#b3a690" stroke-width="1"/>
+<ellipse cx="758.0" cy="682.0" rx="14.4" ry="10.1" fill="#5a5146" stroke="#b3a690" stroke-width="1"/>
+<ellipse cx="1222.0" cy="794.0" rx="14.4" ry="10.1" fill="#5a5146" stroke="#b3a690" stroke-width="1"/>
+<ellipse cx="1270.0" cy="858.0" rx="14.4" ry="10.1" fill="#5a5146" stroke="#b3a690" stroke-width="1"/>
+<ellipse cx="598.0" cy="794.0" rx="14.4" ry="10.1" fill="#5a5146" stroke="#b3a690" stroke-width="1"/>
+<ellipse cx="1110.0" cy="1082.0" rx="14.4" ry="10.1" fill="#5a5146" stroke="#b3a690" stroke-width="1"/>
+<ellipse cx="1302.0" cy="986.0" rx="14.4" ry="10.1" fill="#5a5146" stroke="#b3a690" stroke-width="1"/>
+<ellipse cx="822.0" cy="1178.0" rx="14.4" ry="10.1" fill="#5a5146" stroke="#b3a690" stroke-width="1"/>
+<ellipse cx="1174.0" cy="1162.0" rx="14.4" ry="10.1" fill="#5a5146" stroke="#b3a690" stroke-width="1"/>
+<circle cx="1375.6" cy="349.2" r="4.2" fill="#6b5438" stroke="#e0c9a2" stroke-width="1"/>
+<circle cx="1394.8" cy="349.2" r="4.2" fill="#6b5438" stroke="#e0c9a2" stroke-width="1"/>
+<circle cx="1414.0" cy="349.2" r="4.2" fill="#6b5438" stroke="#e0c9a2" stroke-width="1"/>
+<circle cx="1433.2" cy="349.2" r="4.2" fill="#6b5438" stroke="#e0c9a2" stroke-width="1"/>
+<circle cx="1452.4" cy="349.2" r="4.2" fill="#6b5438" stroke="#e0c9a2" stroke-width="1"/>
+</g>
+<g id="lighting">
+<circle cx="905.2" cy="643.6" r="5.0" fill="#f0b24a" stroke="#ffe2a0" stroke-width="1"/>
+<circle cx="905.2" cy="643.6" r="34.0" fill="url(#warm)"/>
+<circle cx="1012.4" cy="643.6" r="5.0" fill="#f0b24a" stroke="#ffe2a0" stroke-width="1"/>
+<circle cx="1012.4" cy="643.6" r="34.0" fill="url(#warm)"/>
+<circle cx="742.0" cy="1066.0" r="4.5" fill="#f0b24a" stroke="#ffe2a0" stroke-width="1"/>
+<circle cx="1414.0" cy="418.0" r="5.0" fill="#f0b24a" stroke="#ffe2a0" stroke-width="1"/>
+<circle cx="1414.0" cy="418.0" r="34.0" fill="url(#warm)"/>
+</g>
+<g id="encounters-flow">
+<path d="M 966.0 1226.0 L 966.0 1018.0 L 959.6 858.0 L 959.6 733.2" fill="none" stroke="#e0a84a" stroke-width="2.6" marker-end="url(#arrowGold)"/>
+<path d="M 1006.0 730.0 L 1142.0 704.4 L 1302.0 675.6 L 1410.8 602.0 L 1414.0 378.0" fill="none" stroke="#d9cdb6" stroke-width="2.3" marker-end="url(#arrowPale)" stroke-dasharray="8 6"/>
+</g>
+<g id="labels">
+<text x="56.0" y="92.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="40" text-anchor="start" fill="#f1e6d2" font-weight="normal" letter-spacing="1.5">MISIÓN 08 — LAS TINAJAS DE GEDEÓN</text>
+<text x="58.0" y="128.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="24" text-anchor="start" fill="#c9b89a" font-weight="normal" font-style="italic">Acceso al Osario de San Lorenzo · Planta del exterior (mundo abierto)</text>
+<text x="2344.0" y="88.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="20" text-anchor="end" fill="#c9b89a" font-weight="normal">Acto III · La miseria humana · Año 1213</text>
+<text x="2344.0" y="118.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="20" text-anchor="end" fill="#c9b89a" font-weight="normal">Región ossuary del mundo abierto · paso ossuary-gap al norte</text>
+<line x1="56.0" y1="150.0" x2="2344.0" y2="150.0" stroke="#5a4e3e" stroke-width="1"/>
+<text x="958.0" y="547.6" font-family="Noto Serif, DejaVu Serif, serif" font-size="16" text-anchor="middle" fill="#f0e4cc" font-weight="600">OSARIO</text>
+<text x="958.0" y="573.2" font-family="Noto Serif, DejaVu Serif, serif" font-size="12" text-anchor="middle" fill="#f6ecd8" font-weight="600">fachada</text>
+<text x="895.6" y="739.6" font-family="Noto Serif, DejaVu Serif, serif" font-size="12" text-anchor="end" fill="#f0d7a4" font-weight="600">atrio angosto</text>
+<text x="966.0" y="1154.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14" text-anchor="middle" fill="#e6d3b0" font-weight="600">camino de barro</text>
+<text x="966.0" y="1181.2" font-family="Noto Serif, DejaVu Serif, serif" font-size="13" text-anchor="middle" fill="#cbb99a" font-weight="600">desde Valdelodo</text>
+<text x="646.0" y="829.2" font-family="Noto Serif, DejaVu Serif, serif" font-size="14" text-anchor="middle" fill="#f0e4cc" font-weight="600">CAMPO DE HUESOS</text>
+<text x="1190.0" y="1005.2" font-family="Noto Serif, DejaVu Serif, serif" font-size="13" text-anchor="middle" fill="#e6d3b0" font-weight="600">campamento</text>
+<text x="1190.0" y="1027.6" font-family="Noto Serif, DejaVu Serif, serif" font-size="13" text-anchor="middle" fill="#e6d3b0" font-weight="600">de dolientes</text>
+<text x="790.0" y="1155.6" font-family="Noto Serif, DejaVu Serif, serif" font-size="13" text-anchor="middle" fill="#e6d3b0" font-weight="600">procesión</text>
+<text x="1414.0" y="298.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="13" text-anchor="middle" fill="#f0d7a4" font-weight="600">paso al norte</text>
+<text x="854.0" y="402.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="18" text-anchor="middle" fill="#f0e4cc" font-weight="600">ESCARPE DE CALIZA</text>
+<text x="854.0" y="435.6" font-family="Noto Serif, DejaVu Serif, serif" font-size="13" text-anchor="middle" fill="#cbb99a" font-weight="600">el interior queda debajo y detrás</text>
+<text x="718.0" y="632.4" font-family="Noto Serif, DejaVu Serif, serif" font-size="13" text-anchor="middle" fill="#f0d7a4" font-weight="600">muro ciego</text>
+<text x="1182.0" y="632.4" font-family="Noto Serif, DejaVu Serif, serif" font-size="13" text-anchor="middle" fill="#f0d7a4" font-weight="600">muro ciego</text>
+<text x="1278.0" y="771.6" font-family="Noto Serif, DejaVu Serif, serif" font-size="13" text-anchor="middle" fill="#e6d3b0" font-weight="600">camino que sigue</text>
+<text x="1278.0" y="795.6" font-family="Noto Serif, DejaVu Serif, serif" font-size="13" text-anchor="middle" fill="#e6d3b0" font-weight="600">al norte</text>
+<circle cx="1500.0" cy="230.0" r="26.0" fill="#1a1612" stroke="#d9cdb6" stroke-width="1.4"/>
+<path d="M 1500 212 L 1508 242 L 1500 236 L 1492 242 Z" fill="#e8dcc6"/>
+<text x="1500.0" y="198.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="16" text-anchor="middle" fill="#e8dcc6" font-weight="700">N</text>
+<line x1="560.0" y1="1330.0" x2="880.0" y2="1330.0" stroke="#e8dcc6" stroke-width="3"/>
+<line x1="560.0" y1="1323.0" x2="560.0" y2="1337.0" stroke="#e8dcc6" stroke-width="2"/>
+<line x1="720.0" y1="1325.0" x2="720.0" y2="1335.0" stroke="#e8dcc6" stroke-width="2"/>
+<line x1="880.0" y1="1323.0" x2="880.0" y2="1337.0" stroke="#e8dcc6" stroke-width="2"/>
+<text x="560.0" y="1354.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14" text-anchor="middle" fill="#e8dcc6" font-weight="normal">0</text>
+<text x="880.0" y="1354.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14" text-anchor="middle" fill="#e8dcc6" font-weight="normal">20 m</text>
+<text x="720.0" y="1318.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="13" text-anchor="middle" fill="#b9aa90" font-weight="normal">escala</text>
+<rect x="48.0" y="190.0" width="360.0" height="250.0" fill="#171410" stroke="#5c5040" stroke-width="1.2" rx="4"/>
+<rect x="48.0" y="190.0" width="5.0" height="250.0" fill="#c9a36a"/>
+<text x="66.0" y="218.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="16" text-anchor="start" fill="#f0e2c8" font-weight="700" letter-spacing="0.6">LLEGADA DESDE EL SUR</text>
+<text x="66.0" y="244.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">Juan viene por el camino de</text>
+<text x="66.0" y="265.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">barro desde Valdelodo.</text>
+<text x="66.0" y="286.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">A los lados: procesión de</text>
+<text x="66.0" y="307.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">cruces, santuario de camino</text>
+<text x="66.0" y="328.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">y un farol colgado.</text>
+<text x="66.0" y="349.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">La silueta que ve es baja:</text>
+<text x="66.0" y="370.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">una fachada de osario contra</text>
+<text x="66.0" y="391.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">el escarpe, no un edificio hondo.</text>
+<rect x="48.0" y="460.0" width="360.0" height="292.0" fill="#171410" stroke="#5c5040" stroke-width="1.2" rx="4"/>
+<rect x="48.0" y="460.0" width="5.0" height="292.0" fill="#c9a36a"/>
+<text x="66.0" y="488.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="16" text-anchor="start" fill="#f0e2c8" font-weight="700" letter-spacing="0.6">CÓMO SE OCULTA EL INTERIOR</text>
+<text x="66.0" y="514.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">El osario está excavado en un</text>
+<text x="66.0" y="535.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">escarpe de caliza. Un muro</text>
+<text x="66.0" y="556.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">ciego alto, sin ventanas,</text>
+<text x="66.0" y="577.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">corre a ambos lados de la</text>
+<text x="66.0" y="598.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">fachada y se pierde en la roca.</text>
+<text x="66.0" y="619.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">El atrio de bajada es angosto:</text>
+<text x="66.0" y="640.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">solo se ve la escalera y la</text>
+<text x="66.0" y="661.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">puerta. Al cruzarla se carga</text>
+<text x="66.0" y="682.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">el stage interior, independiente.</text>
+<rect x="48.0" y="772.0" width="360.0" height="250.0" fill="#171410" stroke="#5c5040" stroke-width="1.2" rx="4"/>
+<rect x="48.0" y="772.0" width="5.0" height="250.0" fill="#c9a36a"/>
+<text x="66.0" y="800.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="16" text-anchor="start" fill="#f0e2c8" font-weight="700" letter-spacing="0.6">LO QUE YA EXISTE</text>
+<text x="66.0" y="826.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">En regions/ossuary.json ya</text>
+<text x="66.0" y="847.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">está props.saint-lorenzo-ossuary</text>
+<text x="66.0" y="868.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">(10,7 × 6,3 × 7,4 m), con</text>
+<text x="66.0" y="889.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">antorchas, huesos, cántaros</text>
+<text x="66.0" y="910.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">y el campo de huesos al oeste.</text>
+<text x="66.0" y="931.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">Es un edificio exterior:</text>
+<text x="66.0" y="952.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">no hay interior armado.</text>
+<rect x="48.0" y="1042.0" width="360.0" height="230.0" fill="#171410" stroke="#5c5040" stroke-width="1.2" rx="4"/>
+<rect x="48.0" y="1042.0" width="5.0" height="230.0" fill="#c9a36a"/>
+<text x="66.0" y="1070.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="16" text-anchor="start" fill="#f0e2c8" font-weight="700" letter-spacing="0.6">SALIDA AL NORTE</text>
+<text x="66.0" y="1096.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">El camino bordea el escarpe</text>
+<text x="66.0" y="1117.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">hacia el este y sube al paso</text>
+<text x="66.0" y="1138.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">del norte (ossuary-gap).</text>
+<text x="66.0" y="1159.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">ARP-770: al bendecir el osario</text>
+<text x="66.0" y="1180.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">se abre la salida al norte.</text>
+<rect x="1668.0" y="190.0" width="680.0" height="250.0" fill="#171410" stroke="#5c5040" stroke-width="1.2" rx="4"/>
+<rect x="1668.0" y="190.0" width="5.0" height="250.0" fill="#c9a36a"/>
+<text x="1686.0" y="218.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="16" text-anchor="start" fill="#f0e2c8" font-weight="700" letter-spacing="0.6">SILUETA</text>
+<text x="1686.0" y="244.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">Fachada de caliza con tejas y huesos metidos</text>
+<text x="1686.0" y="265.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">en las ventanas. Detrás, el escarpe sube y</text>
+<text x="1686.0" y="286.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">tapa cualquier profundidad. No hay una</text>
+<text x="1686.0" y="307.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">nave larga visible desde el camino.</text>
+<rect x="1668.0" y="460.0" width="680.0" height="250.0" fill="#171410" stroke="#5c5040" stroke-width="1.2" rx="4"/>
+<rect x="1668.0" y="460.0" width="5.0" height="250.0" fill="#c9a36a"/>
+<text x="1686.0" y="488.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="16" text-anchor="start" fill="#f0e2c8" font-weight="700" letter-spacing="0.6">UMBRAL</text>
+<text x="1686.0" y="514.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">Dos antorchas marcan la boca del atrio.</text>
+<text x="1686.0" y="535.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">La escalera baja hacia la puerta: es el</text>
+<text x="1686.0" y="556.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">portal de transición al interior.</text>
+<text x="1686.0" y="577.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">Huesos y cántaros junto a la fachada</text>
+<text x="1686.0" y="598.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">anticipan el osario sin explicar las trampas.</text>
+<rect x="1668.0" y="730.0" width="680.0" height="230.0" fill="#171410" stroke="#5c5040" stroke-width="1.2" rx="4"/>
+<rect x="1668.0" y="730.0" width="5.0" height="230.0" fill="#c9a36a"/>
+<text x="1686.0" y="758.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="16" text-anchor="start" fill="#f0e2c8" font-weight="700" letter-spacing="0.6">ALREDEDORES</text>
+<text x="1686.0" y="784.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">Campo de huesos al oeste, con tumbas,</text>
+<text x="1686.0" y="805.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">fosa abierta y cruces.</text>
+<text x="1686.0" y="826.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">Campamento de dolientes al sureste,</text>
+<text x="1686.0" y="847.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">con carro roto, pira y tina.</text>
+<rect x="1668.0" y="980.0" width="680.0" height="250.0" fill="#171410" stroke="#5c5040" stroke-width="1.2" rx="4"/>
+<rect x="1668.0" y="980.0" width="5.0" height="250.0" fill="#c9a36a"/>
+<text x="1686.0" y="1008.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="16" text-anchor="start" fill="#f0e2c8" font-weight="700" letter-spacing="0.6">DECISIÓN ABIERTA</text>
+<text x="1686.0" y="1034.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">ARP-770 deja elegir: pasillos entre muros</text>
+<text x="1686.0" y="1055.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">en el mapa, sin techo, o un escenario</text>
+<text x="1686.0" y="1076.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">interior aparte. Este plano propone</text>
+<text x="1686.0" y="1097.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">exterior en el mundo abierto e interior</text>
+<text x="1686.0" y="1118.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">como stage cerrado. No resuelve la elección.</text>
+</g>
+<g id="legend">
+<rect x="48.0" y="1500.0" width="2304.0" height="258.0" fill="#141210" stroke="#5c5040" stroke-width="1.2"/>
+<text x="72.0" y="1536.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="18" text-anchor="start" fill="#f0e2c8" font-weight="700" letter-spacing="1.2">LEYENDA</text>
+<rect x="72.0" y="1560.0" width="36.0" height="16.0" fill="url(#stoneBlocks)" stroke="#efe6d6" stroke-width="1"/>
+<text x="120.0" y="1574.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Muro ciego / fachada</text>
+<rect x="72.0" y="1590.0" width="36.0" height="16.0" fill="url(#rockHatch)" stroke="#6a5c4a" stroke-width="1"/>
+<text x="120.0" y="1604.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Escarpe de caliza</text>
+<rect x="72.0" y="1620.0" width="36.0" height="16.0" fill="#4a3c2c" stroke="#8a7458" stroke-width="1"/>
+<text x="120.0" y="1634.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Camino de barro</text>
+<rect x="72.0" y="1650.0" width="36.0" height="14.0" fill="#5a3c24" stroke="#e2c79a" stroke-width="1"/>
+<text x="120.0" y="1662.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Puerta / portal de descenso</text>
+<circle cx="470.0" cy="1568.0" r="12.0" fill="#2e3828" stroke="#8a7c62" stroke-width="1"/>
+<text x="494.0" y="1574.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Árbol</text>
+<ellipse cx="470.0" cy="1598.0" rx="12.0" ry="8.0" fill="#5a5146" stroke="#b3a690" stroke-width="1"/>
+<text x="494.0" y="1604.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Rocas sueltas</text>
+<ellipse cx="470.0" cy="1628.0" rx="14.0" ry="8.0" fill="#d9cdb4" stroke="#8d8068" stroke-width="1"/>
+<text x="496.0" y="1634.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Montón de huesos</text>
+<line x1="470.0" y1="1650.0" x2="470.0" y2="1670.0" stroke="#e0d0ae" stroke-width="2.4"/>
+<line x1="464.0" y1="1656.0" x2="476.0" y2="1656.0" stroke="#e0d0ae" stroke-width="2.4"/>
+<text x="494.0" y="1664.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Cruz</text>
+<circle cx="760.0" cy="1568.0" r="6.0" fill="#f0b24a" stroke="#ffe2a0" stroke-width="1"/>
+<text x="780.0" y="1574.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Antorcha / farol</text>
+<rect x="744.0" y="1590.0" width="34.0" height="18.0" fill="#5a4330" stroke="#e0c9a2" stroke-width="1.2"/>
+<text x="790.0" y="1604.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Carro roto</text>
+<ellipse cx="760.0" cy="1628.0" rx="6.0" ry="8.0" fill="#8a6a48" stroke="#e0c9a2" stroke-width="1"/>
+<text x="780.0" y="1634.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Cántaro</text>
+<circle cx="760.0" cy="1658.0" r="5.0" fill="#6b5438" stroke="#e0c9a2" stroke-width="1"/>
+<text x="780.0" y="1664.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Empalizada del paso</text>
+<line x1="1100.0" y1="1568.0" x2="1164.0" y2="1568.0" stroke="#e0a84a" stroke-width="2.6" marker-end="url(#arrowGold)"/>
+<text x="1178.0" y="1574.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Llegada desde el sur</text>
+<line x1="1100.0" y1="1600.0" x2="1164.0" y2="1600.0" stroke="#d9cdb6" stroke-width="2.3" stroke-dasharray="8 6" marker-end="url(#arrowPale)"/>
+<text x="1178.0" y="1606.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#e4d6be" font-weight="normal">Camino al norte, se abre al bendecir</text>
+<text x="1100.0" y="1638.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14" text-anchor="start" fill="#b9aa90" font-weight="normal" font-style="italic">El portal carga el stage interior.</text>
+<text x="1100.0" y="1662.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14" text-anchor="start" fill="#b9aa90" font-weight="normal" font-style="italic">La escala interior no se lee desde afuera.</text>
+<text x="1760.0" y="1574.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="15" text-anchor="start" fill="#f0e2c8" font-weight="700">LECTURA AL ACERCARSE</text>
+<text x="1760.0" y="1602.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">Fachada baja contra el escarpe.</text>
+<text x="1760.0" y="1624.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">Muro ciego a los costados.</text>
+<text x="1760.0" y="1646.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">Atrio angosto con dos antorchas.</text>
+<text x="1760.0" y="1668.0" font-family="Noto Serif, DejaVu Serif, serif" font-size="14.5" text-anchor="start" fill="#d5c6ae" font-weight="normal">La puerta es el paso al interior.</text>
+</g>
+</svg>
