@@ -100,8 +100,8 @@
 <path d="M1314.4 894.0 L1412.4 894.0" fill="none" stroke="#1d1a16" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
 <path d="M1314.4 950.0 L1412.4 950.0" fill="none" stroke="#1d1a16" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
 <rect x="347.0" y="846.4" width="163.8" height="25.2" fill="url(#wood)" stroke="#1d1a16" stroke-width="1.5" />
-<rect x="1177.2" y="859.0" width="22.4" height="19.6" fill="#7b5a38" stroke="#1d1a16" stroke-width="1.5" />
-<rect x="1177.2" y="965.4" width="22.4" height="19.6" fill="#7b5a38" stroke="#1d1a16" stroke-width="1.5" />
+<rect x="1163.2" y="861.8" width="22.4" height="19.6" fill="#7b5a38" stroke="#1d1a16" stroke-width="1.5" />
+<rect x="1163.2" y="962.6" width="22.4" height="19.6" fill="#7b5a38" stroke="#1d1a16" stroke-width="1.5" />
 <path d="M904.2000000000002 807.2000000000002V880.0M883.2000000000002 829.6000000000001H925.2000000000002" stroke="#2b2118" stroke-width="11"/>
 <rect x="852.4" y="899.6" width="39.2" height="8.4" fill="#7b5a38" stroke="#33261a" stroke-width="1" />
 <rect x="916.8" y="899.6" width="39.2" height="8.4" fill="#7b5a38" stroke="#33261a" stroke-width="1" />
@@ -110,11 +110,21 @@
 <rect x="852.4" y="944.4" width="39.2" height="8.4" fill="#7b5a38" stroke="#33261a" stroke-width="1" />
 <rect x="916.8" y="944.4" width="39.2" height="8.4" fill="#7b5a38" stroke="#33261a" stroke-width="1" />
 <rect x="737.6" y="566.4" width="30.8" height="12.6" fill="#d9d0bf" stroke="#1d1a16" stroke-width="1.5" />
+<rect x="846.1" y="539.1" width="12.6" height="26.6" fill="#d8ccae" stroke="#1d1a16" stroke-width="1.5" />
+<rect x="937.1" y="539.1" width="12.6" height="26.6" fill="#d8ccae" stroke="#1d1a16" stroke-width="1.5" />
+<rect x="984.7" y="547.5" width="12.6" height="26.6" fill="#d8ccae" stroke="#1d1a16" stroke-width="1.5" />
+<rect x="1007.1" y="548.9" width="12.6" height="26.6" fill="#d8ccae" stroke="#1d1a16" stroke-width="1.5" />
+<rect x="650.1" y="1040.3" width="12.6" height="26.6" fill="#d8ccae" stroke="#1d1a16" stroke-width="1.5" />
+<rect x="975.6" y="544.0" width="56.0" height="36.4" fill="#8c7f66" stroke="#1d1a16" stroke-width="1.5" opacity="0.6"/>
+<rect x="968.6" y="735.8" width="14.0" height="14.0" fill="#7b5a38" stroke="#1d1a16" stroke-width="1.5" />
+<rect x="964.4" y="755.4" width="14.0" height="14.0" fill="#7b5a38" stroke="#1d1a16" stroke-width="1.5" />
+<rect x="940.6" y="735.8" width="14.0" height="14.0" fill="#7b5a38" stroke="#1d1a16" stroke-width="1.5" />
+<rect x="734.8" y="1042.4" width="11.2" height="28.0" fill="#5d4630" stroke="#1d1a16" stroke-width="1.5" />
+<rect x="719.4" y="1043.8" width="11.2" height="28.0" fill="#5d4630" stroke="#1d1a16" stroke-width="1.5" />
 <circle cx="774.0" cy="978.0" r="15.4" fill="#8d877c" stroke="#33261a" stroke-width="3" />
 <circle cx="642.4" cy="628.0" r="7.7" fill="#7b5a38" stroke="#1d1a16" stroke-width="1.5" />
 <circle cx="659.2" cy="619.6" r="7.7" fill="#7b5a38" stroke="#1d1a16" stroke-width="1.5" />
 <circle cx="636.8" cy="647.6" r="7.7" fill="#7b5a38" stroke="#1d1a16" stroke-width="1.5" />
-<rect x="704.0" y="1045.2" width="44.8" height="30.8" fill="#8c7f66" stroke="#1d1a16" stroke-width="1.5" />
 <rect x="767.0" y="1050.8" width="44.8" height="30.8" fill="#8c7f66" stroke="#1d1a16" stroke-width="1.5" />
 <rect x="970.0" y="1048.0" width="44.8" height="30.8" fill="#8c7f66" stroke="#1d1a16" stroke-width="1.5" />
 <rect x="1031.6" y="1045.2" width="44.8" height="30.8" fill="#8c7f66" stroke="#1d1a16" stroke-width="1.5" />
@@ -149,16 +159,20 @@
 <text x="978.4" y="1026.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d1a16">5</text>
 <circle cx="904.2" cy="787.6" r="14.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5" />
 <text x="904.2" y="793.6" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d1a16">6</text>
-<circle cx="1188.4" cy="838.0" r="14.0" fill="#f4efe4" stroke="#b8321e" stroke-width="2.5" />
-<text x="1188.4" y="844.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#b8321e">7</text>
-<circle cx="1143.6" cy="888.4" r="14.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5" />
-<text x="1143.6" y="894.4" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d1a16">8</text>
+<circle cx="1174.4" cy="840.8" r="14.0" fill="#f4efe4" stroke="#b8321e" stroke-width="2.5" />
+<text x="1174.4" y="846.8" font-size="17" text-anchor="middle" font-weight="bold" fill="#b8321e">7</text>
+<circle cx="1140.8" cy="894.0" r="14.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5" />
+<text x="1140.8" y="900.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d1a16">8</text>
 <circle cx="1040.0" cy="812.8" r="14.0" fill="#f4efe4" stroke="#b8321e" stroke-width="2.5" />
 <text x="1040.0" y="818.8" font-size="17" text-anchor="middle" font-weight="bold" fill="#b8321e">9</text>
 <circle cx="1107.2" cy="978.0" r="14.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5" />
 <text x="1107.2" y="984.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d1a16">10</text>
 <circle cx="774.0" cy="1014.4" r="14.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5" />
 <text x="774.0" y="1020.4" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d1a16">11</text>
+<circle cx="936.4" cy="773.6" r="14.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5" />
+<text x="936.4" y="779.6" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d1a16">12</text>
+<circle cx="705.4" cy="1039.6" r="14.0" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5" />
+<text x="705.4" y="1045.6" font-size="17" text-anchor="middle" font-weight="bold" fill="#1d1a16">13</text>
 <text x="1194.0" y="628.0" font-size="19" text-anchor="middle" fill="#1d1a16" stroke="#e9e1d2" stroke-width="4" paint-order="stroke" font-weight="bold" >SALÓN DE</text>
 <text x="1194.0" y="656.0" font-size="19" text-anchor="middle" fill="#1d1a16" stroke="#e9e1d2" stroke-width="4" paint-order="stroke" font-weight="bold" >ALISTAMIENTO</text>
 <text x="1194.0" y="684.0" font-size="14" text-anchor="middle" fill="#1d1a16" stroke="#e9e1d2" stroke-width="4" paint-order="stroke"  >(ver el plano del interior)</text>
@@ -191,63 +205,69 @@
 <text x="1944.0" y="222" font-size="27" text-anchor="start" fill="#1d1a16" font-weight="bold">Qué hay adentro</text>
 <circle cx="1959.0" cy="260" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
 <text x="1959.0" y="266" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">1</text>
-<text x="1988.0" y="266" font-size="20" text-anchor="start" fill="#1d1a16" >Camilla. Un herido se retuerce de</text>
-<text x="1988.0" y="291" font-size="20" text-anchor="start" fill="#1d1a16" >dolor y alguien lo atiende.</text>
-<circle cx="1959.0" cy="328" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
-<text x="1959.0" y="334" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">2</text>
-<text x="1988.0" y="334" font-size="20" text-anchor="start" fill="#1d1a16" >Contra el muro norte, sentados,</text>
-<text x="1988.0" y="359" font-size="20" text-anchor="start" fill="#1d1a16" >pegados, dándose calor.</text>
-<circle cx="1959.0" cy="396" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
-<text x="1959.0" y="402" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">3</text>
-<text x="1988.0" y="402" font-size="20" text-anchor="start" fill="#1d1a16" >El borracho, chapita, habla solo</text>
-<text x="1988.0" y="427" font-size="20" text-anchor="start" fill="#1d1a16" >junto a los toneles.</text>
-<circle cx="1959.0" cy="464" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
-<text x="1959.0" y="470" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">4</text>
-<text x="1988.0" y="470" font-size="20" text-anchor="start" fill="#1d1a16" >El viejo que se aísla del resto.</text>
-<circle cx="1959.0" cy="507" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
-<text x="1959.0" y="513" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">5</text>
-<text x="1988.0" y="513" font-size="20" text-anchor="start" fill="#1d1a16" >El niño juega con el perro.</text>
-<circle cx="1959.0" cy="550" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
-<text x="1959.0" y="556" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">6</text>
-<text x="1988.0" y="556" font-size="20" text-anchor="start" fill="#1d1a16" >La cruz y los bancos: van a rezar.</text>
-<text x="1988.0" y="581" font-size="20" text-anchor="start" fill="#1d1a16" >Es el único lugar con luz.</text>
-<circle cx="1959.0" cy="618" r="16" fill="#f4efe4" stroke="#b8321e" stroke-width="2.5"/>
-<text x="1959.0" y="624" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">7</text>
-<text x="1988.0" y="624" font-size="20" text-anchor="start" fill="#1d1a16" >Manivelas del puente, una a cada</text>
-<text x="1988.0" y="649" font-size="20" text-anchor="start" fill="#1d1a16" >lado del portón.</text>
-<circle cx="1959.0" cy="686" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
-<text x="1959.0" y="692" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">8</text>
-<text x="1988.0" y="692" font-size="20" text-anchor="start" fill="#1d1a16" >Guardias. Bajan el puente cuando</text>
-<text x="1988.0" y="717" font-size="20" text-anchor="start" fill="#1d1a16" >alguien se acerca a salir.</text>
-<circle cx="1959.0" cy="754" r="16" fill="#f4efe4" stroke="#b8321e" stroke-width="2.5"/>
-<text x="1959.0" y="760" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">9</text>
-<text x="1988.0" y="760" font-size="20" text-anchor="start" fill="#1d1a16" >Puerta del salón, donde uno</text>
-<text x="1988.0" y="785" font-size="20" text-anchor="start" fill="#1d1a16" >aparece al salir.</text>
-<circle cx="1959.0" cy="822" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
-<text x="1959.0" y="828" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">10</text>
-<text x="1988.0" y="828" font-size="20" text-anchor="start" fill="#1d1a16" >Ezequiel y su carro.</text>
-<circle cx="1959.0" cy="865" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
-<text x="1959.0" y="871" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">11</text>
-<text x="1988.0" y="871" font-size="20" text-anchor="start" fill="#1d1a16" >Aljibe.</text>
-<text x="1944.0" y="934" font-size="27" text-anchor="start" fill="#1d1a16" font-weight="bold">Cómo se mueven</text>
-<path d="M1944.0 964h32" stroke="#b8321e" stroke-width="5" stroke-dasharray="10 6"/>
-<text x="1988.0" y="970" font-size="20" text-anchor="start" fill="#1d1a16" >Salida de la quest 01: salón, puente,</text>
-<text x="1988.0" y="995" font-size="20" text-anchor="start" fill="#1d1a16" >corredor de los tres encuentros.</text>
-<path d="M1944.0 1028h32" stroke="#2f5f9e" stroke-width="5" stroke-dasharray="10 6"/>
-<text x="1988.0" y="1034" font-size="20" text-anchor="start" fill="#1d1a16" >Ronda de la gente: sentarse, rezar,</text>
-<text x="1988.0" y="1059" font-size="20" text-anchor="start" fill="#1d1a16" >pasear y volver a sentarse.</text>
-<text x="1944.0" y="1120" font-size="27" text-anchor="start" fill="#1d1a16" font-weight="bold">Por qué así</text>
-<text x="1944.0" y="1156" font-size="20" text-anchor="start" fill="#1d1a16" >El río defiende el este, el oeste y el</text>
-<text x="1944.0" y="1182" font-size="20" text-anchor="start" fill="#1d1a16" >norte. Al sur queda una lengua de</text>
-<text x="1944.0" y="1208" font-size="20" text-anchor="start" fill="#1d1a16" >tierra que solo da al agua.</text>
-<text x="1944.0" y="1234" font-size="20" text-anchor="start" fill="#1d1a16" ></text>
-<text x="1944.0" y="1246" font-size="20" text-anchor="start" fill="#1d1a16" >Los muros altos van al norte y al</text>
-<text x="1944.0" y="1272" font-size="20" text-anchor="start" fill="#1d1a16" >oeste, que la cámara ve de frente.</text>
-<text x="1944.0" y="1298" font-size="20" text-anchor="start" fill="#1d1a16" >Los del sur y el este son bajos para</text>
-<text x="1944.0" y="1324" font-size="20" text-anchor="start" fill="#1d1a16" >no tapar el patio.</text>
-<text x="1944.0" y="1350" font-size="20" text-anchor="start" fill="#1d1a16" ></text>
-<text x="1944.0" y="1362" font-size="20" text-anchor="start" fill="#1d1a16" >Nada se tira: los muros viejos pasan</text>
-<text x="1944.0" y="1388" font-size="20" text-anchor="start" fill="#1d1a16" >al campamento del otro lado del río.</text>
+<text x="1988.0" y="266" font-size="20" text-anchor="start" fill="#1d1a16" >Camilla. Bastián, mordido, se retuerce</text>
+<text x="1988.0" y="291" font-size="20" text-anchor="start" fill="#1d1a16" >y la hermana Casilda lo atiende.</text>
+<circle cx="1959.0" cy="326" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1959.0" y="332" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">2</text>
+<text x="1988.0" y="332" font-size="20" text-anchor="start" fill="#1d1a16" >Blasa, Ginés y Tobías, sentados contra</text>
+<text x="1988.0" y="357" font-size="20" text-anchor="start" fill="#1d1a16" >el muro norte. Fermín cuida el fuego.</text>
+<circle cx="1959.0" cy="392" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1959.0" y="398" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">3</text>
+<text x="1988.0" y="398" font-size="20" text-anchor="start" fill="#1d1a16" >Zacarías, borracho y chapita, habla solo</text>
+<text x="1988.0" y="423" font-size="20" text-anchor="start" fill="#1d1a16" >junto a los toneles.</text>
+<circle cx="1959.0" cy="458" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1959.0" y="464" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">4</text>
+<text x="1988.0" y="464" font-size="20" text-anchor="start" fill="#1d1a16" >Don Evaristo se aísla del resto.</text>
+<circle cx="1959.0" cy="499" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1959.0" y="505" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">5</text>
+<text x="1988.0" y="505" font-size="20" text-anchor="start" fill="#1d1a16" >Nuño, ocho años, juega con su perro.</text>
+<circle cx="1959.0" cy="540" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1959.0" y="546" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">6</text>
+<text x="1988.0" y="546" font-size="20" text-anchor="start" fill="#1d1a16" >La cruz y los bancos. Toribia casi no se</text>
+<text x="1988.0" y="571" font-size="20" text-anchor="start" fill="#1d1a16" >levanta. Es el único lugar con luz.</text>
+<circle cx="1959.0" cy="606" r="16" fill="#f4efe4" stroke="#b8321e" stroke-width="2.5"/>
+<text x="1959.0" y="612" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">7</text>
+<text x="1988.0" y="612" font-size="20" text-anchor="start" fill="#1d1a16" >Manivelas del puente, una a cada</text>
+<text x="1988.0" y="637" font-size="20" text-anchor="start" fill="#1d1a16" >lado del portón.</text>
+<circle cx="1959.0" cy="672" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1959.0" y="678" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">8</text>
+<text x="1988.0" y="678" font-size="20" text-anchor="start" fill="#1d1a16" >Gaspar e Iñigo, los guardias. Bajan el</text>
+<text x="1988.0" y="703" font-size="20" text-anchor="start" fill="#1d1a16" >puente cuando alguien va a salir.</text>
+<circle cx="1959.0" cy="738" r="16" fill="#f4efe4" stroke="#b8321e" stroke-width="2.5"/>
+<text x="1959.0" y="744" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">9</text>
+<text x="1988.0" y="744" font-size="20" text-anchor="start" fill="#1d1a16" >Puerta del salón, donde uno</text>
+<text x="1988.0" y="769" font-size="20" text-anchor="start" fill="#1d1a16" >aparece al salir.</text>
+<circle cx="1959.0" cy="804" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1959.0" y="810" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">10</text>
+<text x="1988.0" y="810" font-size="20" text-anchor="start" fill="#1d1a16" >Ezequiel y su carro (todavía no está).</text>
+<circle cx="1959.0" cy="845" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1959.0" y="851" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">11</text>
+<text x="1988.0" y="851" font-size="20" text-anchor="start" fill="#1d1a16" >Aljibe. Aldonza cuenta los chismes.</text>
+<circle cx="1959.0" cy="886" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1959.0" y="892" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">12</text>
+<text x="1988.0" y="892" font-size="20" text-anchor="start" fill="#1d1a16" >Ruy y Cosme cargan cajones.</text>
+<circle cx="1959.0" cy="927" r="16" fill="#f4efe4" stroke="#1d1a16" stroke-width="2.5"/>
+<text x="1959.0" y="933" font-size="17" text-anchor="middle" fill="#1d1a16" font-weight="bold">13</text>
+<text x="1988.0" y="933" font-size="20" text-anchor="start" fill="#1d1a16" >Los ataúdes. Urraca le habla al suyo.</text>
+<text x="1944.0" y="994" font-size="27" text-anchor="start" fill="#1d1a16" font-weight="bold">Cómo se mueven</text>
+<path d="M1944.0 1024h32" stroke="#b8321e" stroke-width="5" stroke-dasharray="10 6"/>
+<text x="1988.0" y="1030" font-size="20" text-anchor="start" fill="#1d1a16" >Salida de la quest 01: salón, puente,</text>
+<text x="1988.0" y="1055" font-size="20" text-anchor="start" fill="#1d1a16" >corredor de los tres encuentros.</text>
+<path d="M1944.0 1088h32" stroke="#2f5f9e" stroke-width="5" stroke-dasharray="10 6"/>
+<text x="1988.0" y="1094" font-size="20" text-anchor="start" fill="#1d1a16" >Ronda de la gente: sentarse, rezar,</text>
+<text x="1988.0" y="1119" font-size="20" text-anchor="start" fill="#1d1a16" >pasear y volver a sentarse.</text>
+<text x="1944.0" y="1180" font-size="27" text-anchor="start" fill="#1d1a16" font-weight="bold">Por qué así</text>
+<text x="1944.0" y="1216" font-size="20" text-anchor="start" fill="#1d1a16" >El río defiende el este, el oeste y el</text>
+<text x="1944.0" y="1242" font-size="20" text-anchor="start" fill="#1d1a16" >norte. Al sur queda una lengua de</text>
+<text x="1944.0" y="1268" font-size="20" text-anchor="start" fill="#1d1a16" >tierra que solo da al agua.</text>
+<text x="1944.0" y="1294" font-size="20" text-anchor="start" fill="#1d1a16" ></text>
+<text x="1944.0" y="1306" font-size="20" text-anchor="start" fill="#1d1a16" >Los muros altos van al norte y al</text>
+<text x="1944.0" y="1332" font-size="20" text-anchor="start" fill="#1d1a16" >oeste, que la cámara ve de frente.</text>
+<text x="1944.0" y="1358" font-size="20" text-anchor="start" fill="#1d1a16" >Los del sur y el este son bajos para</text>
+<text x="1944.0" y="1384" font-size="20" text-anchor="start" fill="#1d1a16" >no tapar el patio.</text>
+<text x="1944.0" y="1410" font-size="20" text-anchor="start" fill="#1d1a16" ></text>
+<text x="1944.0" y="1422" font-size="20" text-anchor="start" fill="#1d1a16" >Nada se tira: los muros viejos pasan</text>
+<text x="1944.0" y="1448" font-size="20" text-anchor="start" fill="#1d1a16" >al campamento del otro lado del río.</text>
 <text x="60" y="1532.0" font-size="27" text-anchor="start" fill="#1d1a16" font-weight="bold">Corte de la muralla</text>
 <rect x="60" y="1832.0" width="560" height="60" fill="#63533f"/><rect x="60" y="1846.0" width="130" height="46" fill="#2c3a45"/>
 <path d="M258.6 1832.0 L279.0 1770.8 L279.0 1580.4 L299.4 1580.4 L299.4 1628.0 L389.5 1628.0 L389.5 1645.0 L381.0 1662.0 L381.0 1815.0 L387.8 1815.0 L387.8 1832.0Z" fill="url(#stone)" stroke="#1d1a16" stroke-width="2"/>
