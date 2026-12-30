@@ -134,11 +134,14 @@ def herradura():
     c = Layout(2, "horseshoe", "La herradura", "El zarzo corta el viento del norte; los refugios dan la espalda al frío y la boca queda a sotavento.",
                "Llano con viento", grown(v), "13,2 × 13,6 m")
     c.wall(v, "wattle-fence", [(5, .5, 3.2)])
+    for piece in c.props:
+        if (piece["x"], piece["y"]) in ((-6.6, -2.87), (-5.8, -4.9)):
+            piece["model"] = "props.sharpened-stakes"
     c.lean_to(0, 5.3, 0.04)
     c.tent(-50, 5.35, .15); c.tent(50, 5.4, -.1)
     c.add("iron-brazier", 4.6, .6, lit=True); c.add("quay-woodpile", 5.5, 2.5, 0.05)
     c.add("table-bench", -4.7, 1.2, pi / 2 + .15); c.add("cask", -5.6, 3.1); c.add("crate-open", -4.3, 4.7, -2.5)
-    c.add("standing-torch", 2.4, 5.6, 0, lit=True); c.add("burlap-sacks", 4.6, 4.5, .4)
+    c.add("standing-torch", 2.4, 5.6, 0, lit=True)
     c.prayer(); c.guard(-1.9, 5.3); c.guard(4.3, -1.0, False)
     return c.done()
 
@@ -186,7 +189,7 @@ def empalizada():
     c.add("table-bench", 4.9, -.4, -pi / 2)
     c.add("crate", -5.2, 4.2, 1.5); c.add("crate", -5.2, 5.5, 1.7); c.add("cask", -4.0, 5.6)
     c.add("burlap-sacks", -2.4, 5.4, .3); c.add("standing-torch", 1.0, 5.6, 0, lit=True)
-    c.prayer(200, 190); c.guard(3.0, 3.4); c.guard(4.2, -4.9, False)
+    c.prayer(200, 190); c.guard(3.0, 3.4); c.guard(3.7, -4.6, False)
     return c.done()
 
 
@@ -212,11 +215,11 @@ def bosque():
     c = Layout(7, "forest-clearing", "El claro del bosque", "Troncos talados cierran los huecos entre los árboles; las lonas se atan a los que siguen en pie.",
                "Bosque", grown(v), "15,4 × 14,8 m")
     c.wall(v, "cut-logs", [(5, .5, 2.4)])
-    for model, x, y in (("forest-tree", -7.6, -6.4), ("forest-tree-b", -.8, -8.7), ("forest-tree-d", 6.6, -7.6), ("dead-tree", 8.9, -.6), ("forest-tree-c", -9.1, .3)):
+    for model, x, y in (("forest-tree", -7.6, -6.4), ("forest-tree", -.8, -8.7), ("forest-tree", 6.6, -7.6), ("forest-tree", -9.1, .3)):
         c.add(model, x, y, x)
     c.lean_to(-32, 5.2, .1); c.tent(18, 5.4, -.15); c.tent(66, 5.3, .1)
     c.add("iron-brazier", -5.2, .2, lit=True); c.add("chained-firewood", -5.9, 2.0, .2)
-    c.add("cut-logs", 5.1, 1.3, pi / 2 + .1); c.add("burlap-sacks", 4.3, 4.6, .9); c.add("crate", -4.6, 4.4, .6)
+    c.add("cut-logs", 5.1, 1.3, pi / 2 + .1); c.add("crate", -4.6, 4.4, .6)
     c.add("cask", -5.6, 3.6); c.add("fallen-branches", 3.0, 5.6, .5)
     c.add("hanging-lantern-post", -.6, 5.8, 0, lit=True)
     c.prayer(); c.guard(-2.9, 4.7); c.guard(*spot(100, 3.9), away=False)
@@ -231,7 +234,7 @@ def penascal():
     c.tent(-78, 6.6, .1); c.lean_to(-124, 5.1, -.62, beds=2)
     c.lean_to(56, 5.4, .6 - 1.05, beds=2); c.lean_to(118, 5.3, .35, beds=2)
     c.add("iron-brazier", -4.2, -3.5, lit=True); c.add("chained-firewood", -2.6, -4.0, .2)
-    c.add("crate", 1.8, -3.9, .1); c.add("cask", .6, -4.0); c.add("burlap-sacks", -.6 - .3, 4.0, .1)
+    c.add("crate", 1.8, -3.9, .1);
     c.add("standing-torch", 7.2, -1.9, 0, lit=True)
     c.prayer(180, 200, 2.4); c.guard(6.8, .9); c.guard(-4.2, -1.8, False)
     return c.done()
@@ -254,17 +257,17 @@ def hospital():
 
 def bateria():
     v = [(-7.6, -3.2), (-5.2, -6.2), (0, -7.4), (5.2, -6.2), (7.6, -3.2), (7.6, 5.8), (-7.6, 5.8)]
-    c = Layout(10, "battery", "La batería", "Media luna con dos bombardas hacia el camino. La pólvora, seca y a más de seis metros del fuego.",
+    c = Layout(10, "battery", "La batería", "Media luna con una bombarda y un cañón hacia el camino. La pólvora, seca y a más de seis metros del fuego.",
                "Alto sobre un paso", grown(v), "15,2 × 13,2 m")
     c.wall(v, ["sharpened-stakes"] * 5 + ["wattle-fence", "sharpened-stakes"], [(5, .5, 2.8)])
-    c.add("bombard", -2.6, -5.0, pi + .46); c.add("bombard", 2.6, -5.0, pi - .46)
-    c.add("bombard-shot", 0, -5.6, .2)
+    c.add("bombard", -2.6, -5.0, pi + .46); c.add("cannon", 2.6, -5.0, -pi / 2 - .46)
+    c.add("cannonball", 0, -5.6, .2)
     c.lean_to(-92, 5.4, 0); c.tent(88, 5.7, 0); c.tent(121, 6.5, .1)
     c.add("powder-keg", 6.1, -3.2); c.add("powder-keg", 5.6, -3.8); c.add("crate", 5.0, -2.7, .7)
     c.add("iron-brazier", -4.6, 4.0, lit=True); c.add("chained-firewood", -6.1, 4.3, .2)
     c.add("cask", 2.6, 4.8); c.add("burlap-sacks", -2.9, 5.0 - .1, .2)
     c.add("standing-torch", -1.8 - .1, -3.9 + 7.7 + 1.0, 0, lit=True)
-    c.prayer(180, 200); c.guard(-4.3, -3.5); c.guard(4.0, -3.4)
+    c.prayer(180, 200); c.guard(-4.3, -3.5); c.guard(3.7, -2.6)
     return c.done()
 
 

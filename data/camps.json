@@ -68,7 +68,7 @@
   "La cruz de casi cinco metros en cada campamento es una decisión del juego, no un dato histórico.",
   "Las medidas de carpa y refugio salen del cuerpo de 1,7 m y del espacio que necesita el juego.",
   "El refugio de una falda es una extrapolación razonable: no encontramos una fuente que lo mida.",
-  "Las bombardas son la única licencia de época, como en el resto del juego."
+  "La bombarda y el cañón son la única licencia de época, como en el resto del juego."
  ],
  "audit": {
   "reuse": [
@@ -96,7 +96,8 @@
    "props.burlap-sacks",
    "props.stretcher",
    "props.bombard",
-   "props.bombard-shot",
+   "props.cannon",
+   "props.cannonball",
    "props.powder-keg"
   ],
   "modify": [
@@ -121,9 +122,9 @@
   ]
  },
  "decisions": [
-  "Si un campamento arrasado se reconstruye y cuánto tarda.",
-  "Si las bombardas de «La batería» disparan o solo se ven.",
-  "Qué da rezar juntos, además de la animación.",
+  "Hoy un campamento arrasado no se reconstruye. ¿Queda así, o vuelve después de un tiempo?",
+  "Hoy solo el cañón de «La batería» dispara; la bombarda se ve y nada más. ¿Ponemos cañones en otros campamentos?",
+  "Hoy rezar ante la cruz cura a quienes están cerca, cada cuatro minutos. ¿Alcanza, o también da ánimo para la pelea?",
   "Carpas y refugios frenan el paso como un solo bulto: nadie entra a la carpa."
  ]
 }
