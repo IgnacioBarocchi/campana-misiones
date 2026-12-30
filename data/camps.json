@@ -1,0 +1,129 @@
+{
+ "title": "Campamentos de reclutamiento",
+ "issue": "ARP-904",
+ "linear": "https://linear.app/arpgboliviano/project/recruitment-camps-and-ally-population-system-74a9d518a57f",
+ "brief": "Diez variantes de un mismo sistema: refugio militar chico, frío, sucio e improvisado, que el editor de mapas alterna. En todas, la gran cruz del patio del fuerte (props.courtyard-cross, 4,9 m) está en el centro exacto y es lo más alto y lo único que recibe luz del cielo.",
+ "rules": [
+  "Cruz en (0, 0). Alrededor, un anillo de 1,85 m que ningún objeto sólido ocupa.",
+  "Siete lugares de rezo en arco, a 2,4 o 2,6 m del centro: entran los siete de la escuadra, con el jugador, sin tapar los pasos.",
+  "Duermen al menos seis: el tope de soldados de un campamento.",
+  "1 m libre entre sólidos para llegar a cualquier puesto, y pasos de entrada de 1,8 a 3,2 m.",
+  "El perímetro cierra: se entra solo por los pasos marcados.",
+  "Ninguna lona a menos de 1 m de un brasero; la pólvora, a más de 6 m del fuego.",
+  "El script scripts/camps_check.py comprueba todo esto en cada plano."
+ ],
+ "shelters": [
+  {
+   "name": "Carpa a dos aguas",
+   "size": "2,1 × 2,7 m, 1,75 m de alto",
+   "how": "Dos parantes y una cumbrera de rama, lona de lino a dos caídas, seis vientos de cáñamo a estacas de madera. Se entra agachado por el frente, que mira a la cruz. Los triángulos quedan entreabiertos para que salga la humedad. Duermen dos; nadie se para adentro."
+  },
+  {
+   "name": "Refugio de una falda",
+   "size": "3,5 × 2,4 m, 1,9 m adelante y 0,5 m atrás",
+   "how": "Una lona sola sobre dos horcones, con el borde bajo clavado contra el viento y tapado con barro. Abierto hacia la cruz y el brasero: se ve quién descansa. Entran tres jergones."
+  },
+  {
+   "name": "Jergón",
+   "size": "0,75 × 1,9 m",
+   "how": "Ramas abajo para separarse del barro, paja encima y una manta de lino. Se camina por encima: no frena a nadie."
+  }
+ ],
+ "materials": [
+  "Lino y cáñamo con aceite de linaza y resina de pino, remendados",
+  "Madera sin cepillar, ramas y tablas rescatadas",
+  "Paja, barro, tierra apisonada y piedra suelta",
+  "Hierro solo en braseros, clavos y flejes",
+  "Escarcha y barro que sube desde abajo; nada limpio ni simétrico"
+ ],
+ "climate": [
+  "Fondo contra el viento y frente hacia la cruz.",
+  "Lonas a ras del suelo del lado del viento y suelo levantado con ramas.",
+  "Un brasero por campamento y un farol o antorcha en el paso: poca luz, cálida y baja.",
+  "La luz fría viene solo del claro de nubes sobre la cruz."
+ ],
+ "references": [
+  {
+   "title": "In the camp and on the march: military manuals as sources for premodern public health (Medical History, Cambridge)",
+   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8A83CD0EDE0D3133610CF7787B2588A2/S0025727318000625a.pdf/in-the-camp-and-on-the-march-military-manuals-as-sources-for-studying-premodern-public-health.pdf",
+   "use": "Evidencia. Vegecio y los tratados bizantinos: terreno alto y seco, lejos del pantano, agua sana cerca, necesidades fuera del campamento."
+  },
+  {
+   "title": "Moving Altars from the Middle Ages to WWII (Genealogies of Modernity)",
+   "url": "https://genealogiesofmodernity.org/journal/2021/2/21/moving-altars",
+   "use": "Evidencia. Altares portátiles y carpas capilla en campaña, con Joinville y Fulquerio de Chartres."
+  },
+  {
+   "title": "The Tents of History",
+   "url": "https://www.oocities.org/historyoftents/intro.html",
+   "use": "Evidencia secundaria. Tipos de carpa y las imágenes que los muestran, entre ellas la Biblia Maciejowski (hacia 1250)."
+  },
+  {
+   "title": "Tent types in the Middle Ages (Battle Merchant)",
+   "url": "https://www.battlemerchant.com/en/blog/tent-types-in-the-middle-ages-from-simple-to-magnificent",
+   "use": "Sin fuentes citadas: se usa solo como orientación para la carpa de dos o tres soldados, el lino aceitado y las estacas."
+  }
+ ],
+ "invention": [
+  "La cruz de casi cinco metros en cada campamento es una decisión del juego, no un dato histórico.",
+  "Las medidas de carpa y refugio salen del cuerpo de 1,7 m y del espacio que necesita el juego.",
+  "El refugio de una falda es una extrapolación razonable: no encontramos una fuente que lo mida.",
+  "Las bombardas son la única licencia de época, como en el resto del juego."
+ ],
+ "audit": {
+  "reuse": [
+   "props.courtyard-cross",
+   "props.sharpened-stakes",
+   "props.wattle-fence",
+   "props.wooden-fence",
+   "props.palisade",
+   "props.broken-cart",
+   "props.cut-logs",
+   "props.plank-stack",
+   "props.broken-brick-wall",
+   "props.adobe-wall",
+   "props.loose-rocks-b",
+   "props.iron-brazier",
+   "props.chained-firewood",
+   "props.quay-woodpile",
+   "props.standing-torch",
+   "props.hanging-lantern-post",
+   "props.overturned-bench",
+   "props.table-bench",
+   "props.crate",
+   "props.crate-open",
+   "props.cask",
+   "props.burlap-sacks",
+   "props.stretcher",
+   "props.bombard",
+   "props.bombard-shot",
+   "props.powder-keg"
+  ],
+  "modify": [
+   "Ninguno: todo se usa como está. El barro y la escarcha los pone la vista de invierno."
+  ],
+  "missing": [
+   {
+    "name": "props.wedge-tent",
+    "priority": "alta",
+    "note": "El catálogo no tiene ninguna carpa. La usan ocho de los diez planos."
+   },
+   {
+    "name": "props.lean-to",
+    "priority": "alta",
+    "note": "No hay ningún refugio abierto donde se vea descansar a un soldado. Lo usan los diez planos."
+   },
+   {
+    "name": "props.bedroll",
+    "priority": "alta",
+    "note": "Lo más cercano es props.broken-bed, una cama de casa rota."
+   }
+  ]
+ },
+ "decisions": [
+  "Si un campamento arrasado se reconstruye y cuánto tarda.",
+  "Si las bombardas de «La batería» disparan o solo se ven.",
+  "Qué da rezar juntos, además de la animación.",
+  "Carpas y refugios frenan el paso como un solo bulto: nadie entra a la carpa."
+ ]
+}

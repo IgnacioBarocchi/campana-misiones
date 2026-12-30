@@ -1,6 +1,7 @@
 const state = {
   data: null,
-  view: "mission", // "mission" | "world-map" | "assets"
+  camps: null,
+  view: "mission", // "mission" | "world-map" | "assets" | "camps"
   selectedMission: "01",
   chapterFilter: "all",
   classFilter: "all",
@@ -24,6 +25,7 @@ const els = {
   classFilter: document.getElementById("classFilter"),
   navWorldMap: document.getElementById("navWorldMap"),
   navAssets: document.getElementById("navAssets"),
+  navCamps: document.getElementById("navCamps"),
   missionList: document.getElementById("missionList"),
   mainContent: document.getElementById("mainContent"),
 };
@@ -71,6 +73,7 @@ function renderSidebar() {
 
   els.navWorldMap.classList.toggle("active", state.view === "world-map");
   els.navAssets.classList.toggle("active", state.view === "assets");
+  els.navCamps.classList.toggle("active", state.view === "camps");
 
   if (!filtered.length) {
     els.missionList.innerHTML = '<div class="empty-state" style="padding:1rem;font-size:0.82rem;">Sin coincidencias para este filtro.</div>';
@@ -581,6 +584,105 @@ function renderAssetsView() {
   });
 }
 
+function renderCampsView() {
+  const c = state.camps;
+  if (!c) {
+    els.mainContent.innerHTML = '<div class="card"><p>No se pudieron cargar los campamentos.</p></div>';
+    return;
+  }
+  const list = (items) => `<ul class="clean-list">${items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>`;
+  const count = (camp, model) => camp.props.filter((p) => p.model === `props.${model}`).length;
+  const svgs = c.layouts.map((camp) => ({
+    label: `${String(camp.number).padStart(2, "0")} · ${camp.name}`,
+    description: camp.idea,
+    kind: "planta",
+    path: `./svgs/campamentos/${String(camp.number).padStart(2, "0")}-${camp.id}.svg`,
+    sizeKb: camp.sizeKb,
+  }));
+
+  els.mainContent.innerHTML = `
+    <section class="card">
+      <h2>${esc(c.title)}</h2>
+      <p>${esc(c.brief)}</p>
+      <div class="badge-row" style="margin-top:0.8rem;">
+        <span class="badge slate">${svgs.length} planos SVG</span>
+        <span class="badge sage">Hasta 7 personas</span>
+        <span class="badge mono">Siempre de noche</span>
+        <a class="badge brass mono" href="${esc(c.linear)}" target="_blank" rel="noopener">Linear ${esc(c.issue)} ↗</a>
+      </div>
+    </section>
+
+    ${buildSvgViewerHtml(svgs, c.title)}
+
+    <section class="card" style="overflow-x:auto;">
+      <h3>Las diez variantes</h3>
+      <table class="summary-table">
+        <thead><tr><th>Campamento</th><th>Terreno</th><th>Medidas</th><th>Duermen</th><th>Pasos</th></tr></thead>
+        <tbody>${c.layouts
+          .map(
+            (camp, i) => `
+          <tr>
+            <td><a href="#campamentos" class="jump-camp" data-i="${i}"><strong>${esc(camp.name)}</strong></a><div style="font-size:0.78rem;color:var(--text-muted);">${esc(camp.idea)}</div></td>
+            <td>${esc(camp.terrain)}</td>
+            <td style="white-space:nowrap;">${esc(camp.metres)}</td>
+            <td>${count(camp, "bedroll") + 2 * count(camp, "wedge-tent")}</td>
+            <td style="white-space:nowrap;">${camp.gates.map((g) => `${String(g.width).replace(".", ",")} m`).join(" y ")}</td>
+          </tr>`
+          )
+          .join("")}</tbody>
+      </table>
+    </section>
+
+    <div class="grid-2">
+      <section class="card"><h3>Reglas de espacio</h3>${list(c.rules)}</section>
+      <section class="card"><h3>Materiales y clima</h3>${list(c.materials)}<div class="callout canon"><span class="callout-label">Frío, viento y barro</span>${list(c.climate)}</div></section>
+    </div>
+
+    <section class="card">
+      <h3>Carpas y refugios</h3>
+      <div class="spec-cards">${c.shelters
+        .map((s) => `<div class="spec-mini"><div class="spec-mini-title">${esc(s.name)}</div><span class="asset-chip">${esc(s.size)}</span><p class="spec-mini-desc">${esc(s.how)}</p></div>`)
+        .join("")}</div>
+    </section>
+
+    <div class="grid-2">
+      <section class="card">
+        <h3>Assets existentes que se reutilizan <span class="badge sage">${c.audit.reuse.length}</span></h3>
+        <div class="chip-grid">${c.audit.reuse.map((a) => `<span class="asset-chip">${esc(a)}</span>`).join("")}</div>
+        <p style="margin-top:0.8rem;"><strong>A modificar:</strong> ${esc(c.audit.modify.join(" "))}</p>
+      </section>
+      <section class="card">
+        <h3>Assets nuevos <span class="badge crimson">${c.audit.missing.length}</span></h3>
+        <div class="missing-list">${c.audit.missing
+          .map((a) => `<div class="missing-item"><div class="missing-item-head"><span>${esc(a.name)}</span><span class="badge crimson">Prioridad ${esc(a.priority)}</span></div><p>${esc(a.note)}</p></div>`)
+          .join("")}</div>
+      </section>
+    </div>
+
+    <div class="grid-2">
+      <section class="card">
+        <h3>Referencias</h3>
+        <ul class="clean-list">${c.references.map((r) => `<li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a>. ${esc(r.use)}</li>`).join("")}</ul>
+      </section>
+      <section class="card">
+        <h3>Invención y decisiones abiertas</h3>
+        <p><strong>Lo que inventamos:</strong></p>${list(c.invention)}
+        <p style="margin-top:0.8rem;"><strong>Por decidir:</strong></p>${list(c.decisions)}
+      </section>
+    </div>
+  `;
+
+  const viewerEl = document.getElementById("svgViewerBox");
+  initSvgViewer(svgs, viewerEl);
+  els.mainContent.querySelectorAll(".jump-camp").forEach((a) => {
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      viewerEl.querySelectorAll(".svg-tab")[Number(a.dataset.i)].click();
+      viewerEl.scrollIntoView({ behavior: "smooth" });
+    });
+  });
+}
+
 function render() {
   if (!state.data) return;
   renderSidebar();
@@ -588,6 +690,8 @@ function render() {
     renderWorldMapView();
   } else if (state.view === "assets") {
     renderAssetsView();
+  } else if (state.view === "camps") {
+    renderCampsView();
   } else {
     renderMissionView();
   }
@@ -599,9 +703,25 @@ function syncFromHash() {
     state.view = "world-map";
   } else if (h === "assets") {
     state.view = "assets";
+  } else if (h === "campamentos") {
+    state.view = "camps";
   } else if (/^mision-(\d{2})$/.test(h)) {
     state.view = "mission";
     state.selectedMission = h.slice(7);
+  }
+}
+
+async function loadCamps() {
+  const read = async (name) => {
+    const res = await fetch(`./data/${name}.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  };
+  try {
+    const [camps, layouts] = await Promise.all([read("camps"), read("camps-layouts")]);
+    return { ...camps, layouts };
+  } catch {
+    return null;
   }
 }
 
@@ -610,6 +730,7 @@ async function boot() {
     const res = await fetch(`./data/missions.json?t=${Date.now()}`, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     state.data = await res.json();
+    state.camps = await loadCamps();
     const label = state.data.updatedAtLabel || state.data.updatedAt || "—";
     els.hydrationStamp.textContent = `Última hidratación: ${label}`;
     els.mobileHydration.textContent = label.split(" ")[0];
@@ -643,6 +764,13 @@ els.navWorldMap.addEventListener("click", () => {
 els.navAssets.addEventListener("click", () => {
   state.view = "assets";
   window.location.hash = "#assets";
+  els.sidebar.classList.remove("open");
+  render();
+});
+els.navCamps.addEventListener("click", () => {
+  state.view = "camps";
+  state.svgViewer = { scale: 1, x: 0, y: 0, activeIndex: 0 };
+  window.location.hash = "#campamentos";
   els.sidebar.classList.remove("open");
   render();
 });

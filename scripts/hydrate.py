@@ -419,7 +419,9 @@ def hydrate(source_dir: Path, out_dir: Path) -> dict[str, Any]:
 
     svgs_out = out_dir / "svgs"
     if svgs_out.exists():
-        shutil.rmtree(svgs_out)
+        for folder in svgs_out.iterdir():
+            if folder.name != "campamentos":
+                shutil.rmtree(folder)
     (svgs_out / "mapa").mkdir(parents=True, exist_ok=True)
 
     world_map_svgs: list[dict[str, Any]] = []
