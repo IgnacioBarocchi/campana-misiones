@@ -22,7 +22,7 @@ NAMES = {
     "signpost": "Señal del camino", "broken-cartwheel": "Rueda rota", "carpenter-tools": "Banco de carpintero", "tombstones": "Lápidas",
     "forest-tree": "Árbol", "forest-tree-b": "Árbol", "forest-tree-c": "Árbol", "forest-tree-d": "Árbol", "dead-tree": "Árbol seco",
     "fallen-branches": "Ramas caídas", "stretcher": "Camilla", "quay-bucket": "Balde", "quay-folded-linen": "Vendas de lino",
-    "salt-tub": "Tina de sal", "bombard": "Bombarda", "bombard-shot": "Balas de piedra", "powder-keg": "Barril de pólvora",
+    "salt-tub": "Tina de sal", "bombard": "Bombarda", "cannon": "Cañón, lo dispara un soldado", "cannonball": "Bala de cañón", "powder-keg": "Barril de pólvora",
 }
 WOOD, STONE, CLOTH, IRON = "#7a5c38", "#8f8068", "#b9ab8c", "#59606a"
 BOX = {
@@ -34,7 +34,7 @@ BOX = {
 }
 ROUND = {
     "cask": (.37, WOOD), "salt-tub": (.46, WOOD), "powder-keg": (.24, "#b34237"), "quay-bucket": (.14, WOOD), "loose-rocks-b": (.85, STONE),
-    "broken-cartwheel": (.8, WOOD), "bombard-shot": (.5, STONE), "standing-torch": (.2, WOOD), "hanging-lantern-post": (.22, WOOD),
+    "broken-cartwheel": (.8, WOOD), "cannonball": (.28, IRON), "standing-torch": (.2, WOOD), "hanging-lantern-post": (.22, WOOD),
 }
 DEFS = """<defs>
 <pattern id="mud" width="34" height="34" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><rect width="34" height="34" fill="#352d25"/><path d="M3 9q5-4 10 0M19 25q5-4 10 0" fill="none" stroke="#4b4035" stroke-width="1.4"/></pattern>
@@ -83,6 +83,8 @@ def glyph(kind):
                 + line(1.3, 0, 1.9, .3, "#6b5234", 9) + circle(.55, "none", 'stroke="#3a2a18" stroke-width="7"', -.5, .75))
     if kind == "bombard":
         return rect(1.1, 1.9, WOOD) + f'<rect x="{-.27 * K}" y="{-1.0 * K}" width="{.54 * K}" height="{2.1 * K}" fill="{IRON}" stroke="#17120d" stroke-width="2" rx="9"/>'
+    if kind == "cannon":
+        return f'<rect x="{-1.6 * K}" y="{-.4 * K}" width="{1.6 * K}" height="{.8 * K}" fill="{WOOD}" stroke="#17120d" stroke-width="2"/>' + f'<rect x="{-1.2 * K}" y="{-.2 * K}" width="{2.4 * K}" height="{.4 * K}" fill="{IRON}" stroke="#17120d" stroke-width="2" rx="9"/>'
     if kind.startswith("forest-tree"):
         return circle(1.9, "#2f4a35", 'fill-opacity=".55" stroke="#4c7355" stroke-dasharray="9 6"') + circle(.33, WOOD)
     if kind == "dead-tree":
