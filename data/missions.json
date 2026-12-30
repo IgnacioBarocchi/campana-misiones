@@ -348,7 +348,7 @@
           "kind": "exterior",
           "priority": 0,
           "path": "./svgs/mision-01/fuerte-inicial-isla-planta.svg",
-          "sizeKb": 49.8
+          "sizeKb": 51.9
         },
         {
           "id": "interior-salon-alistamiento-planta",
@@ -834,12 +834,12 @@
           "summary": "Spawns: witness, drunk, wounded (arquetipo bystander). Ya implementados** (ARP-613). · Rol:** ambiente. Muestran que el salón es un lugar roto y habitado. · Comportamiento:** quietos. No atacan, no se los puede atacar y no se los puede controlar. Acercarse no muestra aviso de hablar."
         },
         {
-          "name": "Civiles del patio (doce)",
-          "summary": "Spawns (repo, regions/first-fort.json):** · Seis que deambulan, cada uno una persona: villager-devout (the-devout), villager-mourner, villager-gossip, villager-handyman, villager-fire-keeper, villager-distrustful. · Cuatro que rezan alrededor de la cruz (fort-courtyard-cross-1): villager-prayer-1 a villager-prayer-4, r"
+          "name": "La gente del patio (diecisiete)",
+          "summary": "Todos con nombre, historia y rutina en el juego (regions/first-fort.json y dialogue/persons.json). Blasa (panadera), Ginés (barquero) y Tobías (molinero) se sientan contra el muro norte. Marta busca a quien esté más caliente. Fermín cuida los fuegos. Toribia reza. Urraca vela el ataúd de su marido. Aldonza chusmea. Braulio arregla. Lope desconfía. Ruy y Cosme cargan cajones. La hermana Casilda atiende a Bastián, herido en la camilla. Zacarías, borracho, habla solo. Don Evaristo se aísla. Nuño, de ocho años, juega con su perro."
         },
         {
-          "name": "Guardias del puente levadizo (dos)",
-          "summary": "Uno en cada manivela, a los lados del portón. Bajan el puente cuando el grupo se acerca a salir y lo levantan cuando queda solo o hay demonios cerca. En implementación."
+          "name": "Gaspar e Iñigo, guardias del puente levadizo",
+          "summary": "Uno en cada manivela, a los lados del portón. Bajan el puente cuando el grupo se acerca a salir y lo levantan cuando queda solo o hay demonios cerca. Ya implementados."
         },
         {
           "name": "Poseído famélico solo (encuentro 1)",
@@ -885,7 +885,7 @@
         {
           "name": "Cruz del patio",
           "assetId": "props.courtyard-cross",
-          "summary": "Asset:** props.courtyard-cross (prop fort-courtyard-cross-1). · Estados:** uno solo. · Interacción:** ninguna. Los cuatro civiles que rezan miran hacia ella."
+          "summary": "Asset:** props.courtyard-cross (prop fort-courtyard-cross-1). · Estados:** uno solo. · Interacción:** ninguna. La gente se arrodilla frente a ella cuando le toca rezar."
         },
         {
           "name": "Salida del fuerte",
@@ -915,7 +915,7 @@
         {
           "name": "Puente levadizo del fuerte",
           "assetId": "props.fort-drawbridge-leaf",
-          "summary": "Hoja de madera de 7 m (props.fort-drawbridge-leaf) sobre el río, entre la casa de puerta y la calzada de piedra (props.fort-causeway). Dos manivelas (props.fort-windlass) y dos guardias que lo bajan. El movimiento se está implementando."
+          "summary": "Hoja de madera de 7 m (props.fort-drawbridge-leaf) sobre el río, entre la casa de puerta y la calzada de piedra (props.fort-causeway). Dos manivelas (props.fort-windlass) y dos guardias que lo bajan. Cae por su peso, golpea la calzada y rebota. Ya implementado."
         },
         {
           "name": "Tapias, cercas y barro",

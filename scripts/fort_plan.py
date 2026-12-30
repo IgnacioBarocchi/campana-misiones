@@ -140,18 +140,25 @@ rect(-165.6, 170.1, -157, 173.9, "#a59d8d", "none", 0)
 line([(-172.4, 170), (-165.4, 170)], "#1d1a16", 2, 'stroke-dasharray="5 4"')
 line([(-172.4, 174), (-165.4, 174)], "#1d1a16", 2, 'stroke-dasharray="5 4"')
 rect(-241.5, 166.6, -229.8, 168.4, "url(#wood)")
-for y in (168.2, 175.8):
-    rect(-182.2, y - 0.7, -180.6, y + 0.7, "#7b5a38")
+for y in (168.4, 175.6):
+    rect(-183.2, y - 0.7, -181.6, y + 0.7, "#7b5a38")
 
 add(f'<path d="M{px(-201.7)} {py(163.8)}V{py(169)}M{px(-203.2)} {py(165.4)}H{px(-200.2)}" stroke="#2b2118" stroke-width="11"/>')
 for y in (170.4, 172, 173.6):
     for x in (-205.4, -200.8):
         rect(x, y, x + 2.8, y + 0.6, "#7b5a38", "#33261a", 1)
 rect(-213.6, 146.6, -211.4, 147.5, "#d9d0bf")
+for x, y in ((-205.4, 145.6), (-198.9, 145.6), (-195.5, 146.2), (-193.9, 146.3), (-219.4, 181.4)):
+    rect(x - 0.45, y - 0.95, x + 0.45, y + 0.95, "#d8ccae")
+rect(-196.6, 145, -192.6, 147.6, "#8c7f66", extra='opacity="0.6"')
+for x, y in ((-196.6, 159.2), (-196.9, 160.6), (-198.6, 159.2)):
+    rect(x - 0.5, y - 0.5, x + 0.5, y + 0.5, "#7b5a38")
+for x, y in ((-213.4, 181.6), (-214.5, 181.7)):
+    rect(x - 0.4, y - 1, x + 0.4, y + 1, "#5d4630")
 disc(-211, 176, 1.1, "#8d877c", "#33261a", 3)
 for x, y in ((-220.4, 151), (-219.2, 150.4), (-220.8, 152.4)):
     disc(x, y, 0.55, "#7b5a38")
-for x, y in ((-216, 182), (-211.5, 182.4), (-197, 182.2), (-192.6, 182)):
+for x, y in ((-211.5, 182.4), (-197, 182.2), (-192.6, 182)):
     rect(x, y - 1.2, x + 3.2, y + 1, "#8c7f66")
 rect(-189, 177.4, -185.4, 179.4, "#8a5a34", "#1d1a16", 2)
 for x, y in ((-186, 197), (-183, 198.5), (-180, 196.6), (-184.5, 201), (-181, 202)):
@@ -166,7 +173,7 @@ line([(-142.7, 184.3), (-140.3, 184.3)], "#2b2118", 6)
 line(curve([(-192, 163.5), (-194, 169), (-189, 172.5), (-180, 172), (-166, 172), (-155.5, 172.6), (-153.6, 186), (-149, 199), (-138, 209), (-134, 211)]), "#b8321e", 5, 'marker-end="url(#go)" stroke-dasharray="16 9"')
 line(curve([(-203, 147.5), (-206, 158), (-207, 168), (-204, 175), (-197, 176), (-196, 160), (-200, 149)]), "#2f5f9e", 3, 'marker-end="url(#walk)" stroke-dasharray="6 7"')
 
-for x, y, n in ((-212.5, 149.4, 1), (-202, 146.1, 2), (-218, 153, 3), (-219.6, 178.6, 4), (-196.4, 179, 5), (-201.7, 162.4, 6), (-181.4, 166, 7), (-184.6, 169.6, 8), (-192, 164.2, 9), (-187.2, 176, 10), (-211, 178.6, 11)):
+for x, y, n in ((-212.5, 149.4, 1), (-202, 146.1, 2), (-218, 153, 3), (-219.6, 178.6, 4), (-196.4, 179, 5), (-201.7, 162.4, 6), (-182.4, 166.2, 7), (-184.8, 170, 8), (-192, 164.2, 9), (-187.2, 176, 10), (-211, 178.6, 11), (-199.4, 161.4, 12), (-215.9, 180.4, 13)):
     number(x, y, n, "#b8321e" if n in (7, 9) else "#1d1a16")
 label(-181, 151, "SALÓN DE", 19, bold=True)
 label(-181, 153, "ALISTAMIENTO", 19, bold=True)
@@ -203,17 +210,19 @@ add(f'<rect x="{x}" y="{TOP}" width="{2440-x}" height="{H}" fill="#fbf7ee" strok
 x += 24
 y = TOP + 42
 PEOPLE = [
-    ("1", ["Camilla. Un herido se retuerce de", "dolor y alguien lo atiende."]),
-    ("2", ["Contra el muro norte, sentados,", "pegados, dándose calor."]),
-    ("3", ["El borracho, chapita, habla solo", "junto a los toneles."]),
-    ("4", ["El viejo que se aísla del resto."]),
-    ("5", ["El niño juega con el perro."]),
-    ("6", ["La cruz y los bancos: van a rezar.", "Es el único lugar con luz."]),
+    ("1", ["Camilla. Bastián, mordido, se retuerce", "y la hermana Casilda lo atiende."]),
+    ("2", ["Blasa, Ginés y Tobías, sentados contra", "el muro norte. Fermín cuida el fuego."]),
+    ("3", ["Zacarías, borracho y chapita, habla solo", "junto a los toneles."]),
+    ("4", ["Don Evaristo se aísla del resto."]),
+    ("5", ["Nuño, ocho años, juega con su perro."]),
+    ("6", ["La cruz y los bancos. Toribia casi no se", "levanta. Es el único lugar con luz."]),
     ("7", ["Manivelas del puente, una a cada", "lado del portón."]),
-    ("8", ["Guardias. Bajan el puente cuando", "alguien se acerca a salir."]),
+    ("8", ["Gaspar e Iñigo, los guardias. Bajan el", "puente cuando alguien va a salir."]),
     ("9", ["Puerta del salón, donde uno", "aparece al salir."]),
-    ("10", ["Ezequiel y su carro."]),
-    ("11", ["Aljibe."]),
+    ("10", ["Ezequiel y su carro (todavía no está)."]),
+    ("11", ["Aljibe. Aldonza cuenta los chismes."]),
+    ("12", ["Ruy y Cosme cargan cajones."]),
+    ("13", ["Los ataúdes. Urraca le habla al suyo."]),
 ]
 words(x, y, "Qué hay adentro", 27, True)
 y += 44
@@ -222,7 +231,7 @@ for n, text in PEOPLE:
     words(x + 15, y, n, 17, True, anchor="middle")
     for k, row in enumerate(text):
         words(x + 44, y + k * 25, row, 20)
-    y += 25 * len(text) + 18
+    y += 25 * len(text) + 16
 y += 20
 words(x, y, "Cómo se mueven", 27, True)
 y += 36
