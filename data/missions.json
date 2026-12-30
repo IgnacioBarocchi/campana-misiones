@@ -328,7 +328,7 @@
       "stillUrl": "https://res.cloudinary.com/igniukas/image/upload/v1798319972/public-assets/references/campana-quests/mision-01.jpg",
       "description": "En el salón de alistamiento en ruinas acabás de firmar un contrato absurdo: te prestan una espada mellada, un escudo rajado y te prometen 7,50 pesos al terminar la campaña (con una cláusula al pie donde \"renunciás voluntariamente al pago por amor a la Corona y a Dios\"). El cielo lleva semanas tapado por un eclipse negro. El escriba te señala la puerta: \"A dos leguas está el campamento del padre Mateo. Si llegás entero, ayudalo. Si no llegás, devolvé la espada.\"",
       "playableStructure": [
-        "Camino lineal muy cerrado entre tapias de adobe, cercas rotas y charcos.",
+        "Salida del fuerte por el puente levadizo y camino angosto entre el río y el campamento de los muros viejos.",
         "3 encuentros escalonados con Poseídos famélicos (1 solo → 1 distraído comiendo carroña → 2 juntos junto a un carro volcado).",
         "Llegada a la empalizada del campamento y primer contacto con Mateo (adolescente rígido, mirada perdida, recitando el Salmo 91 en voz baja mientras acomoda clavos por tamaño en la carreta)."
       ],
@@ -343,33 +343,37 @@
       "historiaBaseNotes": "Historia base (Capítulo 1): año 1213; Juan llega por el río, cruza un muelle, sube a la puerta trasera del fuerte; los guardias le piden que se desvista y lo mandan a una caja con armas y armaduras; firma un contrato extorsivo con un único pago magro. No sabe leer ni escribir: deja apenas una J. Sale al patio, donde un grupo reza a una cruz; a los mercenarios se los desprecia. En el camino de entrada se abrió paso entre poseídos famélicos, uno agachado devorando huesos y carne. Capítulo 1 de quests: el jugador firma el documento de enlistamiento, sale al patio del fuerte, los habitantes lo evitan, y en la zona de amortiguación un oficial ordena bajar el puente levadizo. El epílogo de la misión 12 cierra con la liquidación: 7,50 devengados, 7,50 de deducción por espada mellada y escudo perdido, saldo 0,00.",
       "svgs": [
         {
-          "id": "exterior-fuerte-camino-planta",
-          "label": "Exterior fuerte camino planta",
+          "id": "fuerte-inicial-isla-planta",
+          "label": "El fuerte en su isla (canónico)",
           "kind": "exterior",
           "priority": 0,
-          "path": "./svgs/mision-01/exterior-fuerte-camino-planta.svg",
-          "sizeKb": 42.2
+          "path": "./svgs/mision-01/fuerte-inicial-isla-planta.svg",
+          "sizeKb": 49.8
         },
         {
-          "id": "interior-fuerte-alistamiento-planta",
-          "label": "Interior fuerte alistamiento planta",
+          "id": "interior-salon-alistamiento-planta",
+          "label": "Salón de alistamiento por dentro (canónico)",
           "kind": "interior",
           "priority": 1,
-          "path": "./svgs/mision-01/interior-fuerte-alistamiento-planta.svg",
-          "sizeKb": 30.9
+          "path": "./svgs/mision-01/interior-salon-alistamiento-planta.svg",
+          "sizeKb": 23.3
         },
         {
-          "id": "audit__repo-enlistment-plan",
-          "label": "Referencia repo (Enlistment)",
-          "kind": "referencia",
+          "id": "exterior-camino-del-fuerte-planta",
+          "label": "El camino al salir del fuerte",
+          "kind": "exterior",
           "priority": 2,
-          "path": "./svgs/mision-01/audit__repo-enlistment-plan.svg",
-          "sizeKb": 5.7
+          "path": "./svgs/mision-01/exterior-camino-del-fuerte-planta.svg",
+          "sizeKb": 45.6
         }
       ],
       "assetsExisting": [
         {
-          "id": "props.adobe-wall",
+          "id": "props.bedroll",
+          "category": "props"
+        },
+        {
+          "id": "props.beheaded-possessed",
           "category": "props"
         },
         {
@@ -377,7 +381,63 @@
           "category": "props"
         },
         {
+          "id": "props.broken-barrels",
+          "category": "props"
+        },
+        {
           "id": "props.broken-cart",
+          "category": "props"
+        },
+        {
+          "id": "props.broken-cartwheel",
+          "category": "props"
+        },
+        {
+          "id": "props.burlap-sacks",
+          "category": "props"
+        },
+        {
+          "id": "props.caltrops",
+          "category": "props"
+        },
+        {
+          "id": "props.candle",
+          "category": "props"
+        },
+        {
+          "id": "props.carpenter-tools",
+          "category": "props"
+        },
+        {
+          "id": "props.cask",
+          "category": "props"
+        },
+        {
+          "id": "props.chained-firewood",
+          "category": "props"
+        },
+        {
+          "id": "props.church-pew-broken",
+          "category": "props"
+        },
+        {
+          "id": "props.clay-jug",
+          "category": "props"
+        },
+        {
+          "id": "props.cobweb-corner",
+          "category": "props"
+        },
+        {
+          "id": "props.cobweb-hanging",
+          "category": "props"
+        },
+        {
+          "id": "props.cobweb-side",
+          "category": "props"
+        },
+        {
+          "id": "props.coffin",
           "category": "props"
         },
         {
@@ -393,11 +453,119 @@
           "category": "props"
         },
         {
+          "id": "props.crooked-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.dead-crops",
+          "category": "props"
+        },
+        {
           "id": "props.drawbridge",
           "category": "props"
         },
         {
+          "id": "props.dungeon-brazier",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-chest",
+          "category": "props"
+        },
+        {
+          "id": "props.dungeon-rubble",
+          "category": "props"
+        },
+        {
+          "id": "props.fallen-branches",
+          "category": "props"
+        },
+        {
+          "id": "props.fallen-gear",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-causeway",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-curtain",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-curtain-low",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-curtain-torch",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-drawbridge-leaf",
+          "category": "props"
+        },
+        {
           "id": "props.fort-gate",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-gatehouse",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-hall",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-portcullis",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-postern",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-stair",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-tower",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-tower-roofed",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-tower-ruined",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-wall",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-wall-corner",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-windlass",
+          "category": "props"
+        },
+        {
+          "id": "props.fort-windlass-drum",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-armor-fitting-form",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-bundled-gambesons",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-contract-archive-case",
           "category": "props"
         },
         {
@@ -409,6 +577,42 @@
           "category": "props"
         },
         {
+          "id": "props.hall-equipment-loan-register",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-field-dressing-satchel",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-garrison-weapon-stand",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-helmet-issue-rail",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-open-armor-issue-crate",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-quartermaster-armor-rack",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-recruitment-notice-board",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-shield-storage-cradle",
+          "category": "props"
+        },
+        {
+          "id": "props.hall-strap-repair-block",
+          "category": "props"
+        },
+        {
           "id": "props.hanging-lantern-post",
           "category": "props"
         },
@@ -417,7 +621,43 @@
           "category": "props"
         },
         {
+          "id": "props.jar-shelf",
+          "category": "props"
+        },
+        {
+          "id": "props.lean-to",
+          "category": "props"
+        },
+        {
+          "id": "props.leaning-cross-broken",
+          "category": "props"
+        },
+        {
+          "id": "props.loose-rocks-b",
+          "category": "props"
+        },
+        {
+          "id": "props.loose-rocks-c",
+          "category": "props"
+        },
+        {
+          "id": "props.moored-rowboat",
+          "category": "props"
+        },
+        {
           "id": "props.mooring-post",
+          "category": "props"
+        },
+        {
+          "id": "props.old-pike",
+          "category": "props"
+        },
+        {
+          "id": "props.overturned-bench",
+          "category": "props"
+        },
+        {
+          "id": "props.palisade",
           "category": "props"
         },
         {
@@ -429,11 +669,131 @@
           "category": "props"
         },
         {
+          "id": "props.plank-stack",
+          "category": "props"
+        },
+        {
+          "id": "props.quay-arch",
+          "category": "props"
+        },
+        {
+          "id": "props.quay-bucket",
+          "category": "props"
+        },
+        {
+          "id": "props.quay-cargo-barrel",
+          "category": "props"
+        },
+        {
+          "id": "props.quay-cargo-crate",
+          "category": "props"
+        },
+        {
+          "id": "props.quay-dock",
+          "category": "props"
+        },
+        {
+          "id": "props.quay-folded-linen",
+          "category": "props"
+        },
+        {
+          "id": "props.quay-jug",
+          "category": "props"
+        },
+        {
+          "id": "props.quay-lantern",
+          "category": "props"
+        },
+        {
+          "id": "props.quay-rope-coil",
+          "category": "props"
+        },
+        {
+          "id": "props.quay-sack",
+          "category": "props"
+        },
+        {
+          "id": "props.quay-stool",
+          "category": "props"
+        },
+        {
+          "id": "props.quay-woodpile",
+          "category": "props"
+        },
+        {
+          "id": "props.reeds",
+          "category": "props"
+        },
+        {
+          "id": "props.road-cross",
+          "category": "props"
+        },
+        {
+          "id": "props.sharpened-stakes",
+          "category": "props"
+        },
+        {
+          "id": "props.shrouded-corpses",
+          "category": "props"
+        },
+        {
+          "id": "props.shrubs-b",
+          "category": "props"
+        },
+        {
+          "id": "props.shrubs-c",
+          "category": "props"
+        },
+        {
           "id": "props.standing-torch",
           "category": "props"
         },
         {
+          "id": "props.stocks",
+          "category": "props"
+        },
+        {
+          "id": "props.stone-well",
+          "category": "props"
+        },
+        {
+          "id": "props.straw-bale",
+          "category": "props"
+        },
+        {
+          "id": "props.stretcher",
+          "category": "props"
+        },
+        {
+          "id": "props.tin-crosses",
+          "category": "props"
+        },
+        {
+          "id": "props.tombstones",
+          "category": "props"
+        },
+        {
+          "id": "props.torn-banner",
+          "category": "props"
+        },
+        {
+          "id": "props.turnip-sack",
+          "category": "props"
+        },
+        {
+          "id": "props.wall-bracket",
+          "category": "props"
+        },
+        {
+          "id": "props.wall-torch",
+          "category": "props"
+        },
+        {
           "id": "props.wattle-fence",
+          "category": "props"
+        },
+        {
+          "id": "props.wedge-tent",
           "category": "props"
         },
         {
@@ -450,11 +810,6 @@
         }
       ],
       "assetsMissing": [
-        {
-          "name": "Hoja abatible para portón oeste del fuerte",
-          "note": "Falta asset nuevo de puerta con hoja para cerrar/abrir el portón oeste de first-fort.",
-          "priority": "alta"
-        },
         {
           "name": "Farol de cadera (pendiente canon)",
           "note": "Mencionado en el borrador; sin asset propio ni issue asignado todavía.",
@@ -483,8 +838,8 @@
           "summary": "Spawns (repo, regions/first-fort.json):** · Seis que deambulan, cada uno una persona: villager-devout (the-devout), villager-mourner, villager-gossip, villager-handyman, villager-fire-keeper, villager-distrustful. · Cuatro que rezan alrededor de la cruz (fort-courtyard-cross-1): villager-prayer-1 a villager-prayer-4, r"
         },
         {
-          "name": "Guardia de la salida del fuerte",
-          "summary": "Spawn: (spawn nuevo)**. No existe en first-fort.json. · Rol:** el guardia seco de la salida (ARP-783). Reemplaza al «guardia del portón» del borrador, sin la parte de Mateo. · Comportamiento:** quieto junto a la salida. No bloquea: la salida es un trigger (ARP-733). Mira pasar al jugador."
+          "name": "Guardias del puente levadizo (dos)",
+          "summary": "Uno en cada manivela, a los lados del portón. Bajan el puente cuando el grupo se acerca a salir y lo levantan cuando queda solo o hay demonios cerca. En implementación."
         },
         {
           "name": "Poseído famélico solo (encuentro 1)",
@@ -513,16 +868,6 @@
       ],
       "interactables": [
         {
-          "name": "Objetivo",
-          "assetId": "",
-          "summary": "Objeto interactuable documentado en borrador."
-        },
-        {
-          "name": "Nota técnica",
-          "assetId": "",
-          "summary": "Objeto interactuable documentado en borrador."
-        },
-        {
           "name": "Contrato de alistamiento",
           "assetId": "props.paper-sheet",
           "summary": "Asset:** props.paper-sheet existe (hoja suelta loose-paper en el salón). El contrato se muestra en el panel de UI, no como objeto del mundo. · Interacción:** acercarse al escriba y usar la tecla de interactuar. Eventos existentes: interactionRequested, interactionCompleted (acción enlistment-contract). · Estados:** sin"
@@ -544,8 +889,8 @@
         },
         {
           "name": "Salida del fuerte",
-          "assetId": "props.fort-gate",
-          "summary": "Asset:** props.fort-gate. · Tipo:** trigger de lugar (ARP-719, todavía no existe; ARP-733 dice «la salida es un trigger»). · Efecto:** al cruzarla se completa la etapa del patio. Hecho propuesto: place.entered con el id del trigger."
+          "assetId": "props.fort-gatehouse",
+          "summary": "Casa de puerta con rastrillo (props.fort-gatehouse y props.fort-portcullis). Se sale por el puente levadizo, hacia el este. Es la única salida abierta en el capítulo 1."
         },
         {
           "name": "Montón de carroña",
@@ -558,9 +903,24 @@
           "summary": "Asset: props.broken-cart. En first-fort no hay ninguno; el más cercano está en gathering-forest (gathering-ambush-5-1). Hay que ubicarlo** en el encuentro 3. · Estados:** uno solo. · Interacción:** ninguna. Sirve de obstáculo: achica el espacio y obliga a moverse para no quedar entre los dos poseídos."
         },
         {
+          "name": "Primer puente del río",
+          "assetId": "props.drawbridge",
+          "summary": "Puente de madera al sur (barrera first-river-crossing), por donde sigue el camino hacia la misión 02. Abierto desde el principio."
+        },
+        {
+          "name": "Poterna oeste",
+          "assetId": "props.fort-postern",
+          "summary": "Puerta chica del muro oeste, con pasarela sobre el río. Cerrada hasta el capítulo 3."
+        },
+        {
+          "name": "Puente levadizo del fuerte",
+          "assetId": "props.fort-drawbridge-leaf",
+          "summary": "Hoja de madera de 7 m (props.fort-drawbridge-leaf) sobre el río, entre la casa de puerta y la calzada de piedra (props.fort-causeway). Dos manivelas (props.fort-windlass) y dos guardias que lo bajan. El movimiento se está implementando."
+        },
+        {
           "name": "Tapias, cercas y barro",
-          "assetId": "props.adobe-wall",
-          "summary": "Assets:** props.adobe-wall, props.wooden-fence-broken, props.wattle-fence. Barro: textures.cold-mud, textures.trampled-mud-relief. · Interacción:** ninguna. Cierran el camino sin paredes invisibles (ARP-734: «El orden lo da el camino»). · Nota:** el barro que frena es mecánica de la Misión 05 (ARP-737). En la Misión 01"
+          "assetId": "props.wooden-fence-broken",
+          "summary": "Cercas rotas, estacas y barro a los lados del camino. El orden lo da el camino, sin paredes invisibles."
         },
         {
           "name": "Luces del camino",
@@ -571,11 +931,6 @@
           "name": "Farol de cadera",
           "assetId": "",
           "summary": "Asset: Asset nuevo a crear.** No hay farol de cadera en el manifest. · Estado: mecánica nueva que el borrador asigna a la Misión 01, pero ningún issue de la Misión 01 la menciona. Abierta:** decidir si entra."
-        },
-        {
-          "name": "Puente levadizo",
-          "assetId": "props.drawbridge",
-          "summary": "Asset:** props.drawbridge (prop first-river-crossing). Barrera first-river-crossing, startsOpen: true. · Misión 01:** no se usa. places.json lo asigna a quest-02."
         },
         {
           "name": "Carro de Ezequiel",

@@ -13,6 +13,13 @@ Sitio estático e hidratable con el diseño vivo de las 12 misiones de campaña 
 3. Hacé `git add . && git commit -m "hydrate: ..." && git push`.
    La página en GitHub Pages lee `./data/missions.json?t=...` en tiempo de ejecución y refleja los cambios automáticamente.
 
+## Misión 01: el fuerte y el salón
+
+Canónico: el fuerte y el salón de alistamiento que están en el juego. Los planos y la lista de props de la misión 01 siguen al juego, no al revés. `hydrate.py` no los conoce: si lo corrés, volvé a poner los `svgs` de la misión 01.
+
+- `python3 scripts/fort_plan.py` dibuja el fuerte en su isla.
+- `python3 scripts/mission_01_plans.py <carpeta de demons-must-die>` dibuja el salón por dentro y el camino de salida desde los datos del juego.
+
 ## Campamentos
 
 La vista `#campamentos` lee `data/camps.json` (brief, referencias, refugios, auditoría de assets) y `data/camps-layouts.json` (los diez planos, en metros, con la cruz en `(0, 0)`). No pasa por `hydrate.py`.
