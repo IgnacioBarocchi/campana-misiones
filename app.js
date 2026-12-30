@@ -15,6 +15,40 @@ const state = {
   },
 };
 
+const PLACE_NAMES = {
+  "first-fort": "Fuerte inicial",
+  "gathering-forest": "Bosque de recolección",
+  "cursed-tower": "Torre maldita y cementerio",
+  "logging-forest": "Bosque de tala",
+  "mill-bank": "Ribera del molino",
+  "timber-valley": "Valle de Maderópolis",
+  valdelodo: "Valdelodo",
+  ossuary: "Osario de San Lorenzo",
+  north: "El norte",
+  "east-bank": "Orilla este",
+  "far-bank": "La otra orilla",
+  "foot-of-the-slope": "Pie de la cuesta",
+  slope: "La cuesta",
+  summit: "La cumbre",
+  "old-bridge": "Viejo puente de piedra",
+  "fort-drawbridge": "Puente levadizo",
+  "first-river-crossing": "Primer cruce del río",
+  "fort-west-gate": "Puerta oeste del fuerte",
+  "tower-ravine": "Barranco de la torre",
+  "logging-gap": "Paso del bosque de tala",
+  ford: "Vado seco del río",
+  "valley-north-gap": "Paso norte del valle",
+  "fort-shortcut": "Atajo al fuerte",
+  "mud-road": "Camino de barro",
+  "ossuary-gap": "Paso del osario",
+  "fort-east-gate": "Puerta este del fuerte",
+  "north-shortcut": "Atajo norte",
+  "slope-gorge": "Garganta de la cuesta",
+  viaduct: "Viaducto de piedra",
+};
+
+const placeNames = (ids) => (ids || []).map((id) => PLACE_NAMES[id] || id).join(", ");
+
 const els = {
   sidebar: document.getElementById("sidebar"),
   menuToggle: document.getElementById("menuToggle"),
@@ -53,6 +87,7 @@ function missionMatches(m) {
     m.title,
     m.subtitle,
     m.region,
+    placeNames(m.regions),
     m.linearProjectId,
     m.description,
     m.coreMechanic,
@@ -98,7 +133,7 @@ function renderSidebar() {
           <span class="mission-item-info">
             <div class="mission-item-title">${esc(m.title)}</div>
             <div class="mission-item-meta">
-              <span>${esc(m.region || "—")}</span>
+              <span>${esc(placeNames(m.regions) || "—")}</span>
               <span>·</span>
               <span>${m.svgs.length} SVG</span>
               ${isMixto ? '<span class="dot-mixto">· Mixto</span>' : ""}
@@ -271,8 +306,8 @@ function renderMissionView() {
         ${m.subtitle ? `<p class="hero-subtitle">${esc(m.subtitle)}${m.biblicalRef ? " — " + esc(m.biblicalRef) : ""}</p>` : ""}
         <div class="badge-row">
           <span class="badge ${isMixto ? "crimson" : "sage"}">${esc(m.classification)}</span>
-          <span class="badge mono">Región: ${esc(m.region || "—")}</span>
-          ${m.opens?.length ? `<span class="badge mono">Abre: ${esc(m.opens.join(", "))}</span>` : ""}
+          <span class="badge mono">Región: ${esc(placeNames(m.regions) || "—")}</span>
+          ${m.opens?.length ? `<span class="badge mono">Abre: ${esc(placeNames(m.opens))}</span>` : ""}
           <a class="badge brass mono" href="${linearHref}" target="_blank" rel="noopener">Linear ${esc(m.linearProjectId)} ↗</a>
           <span class="badge slate">${m.svgs.length} plano${m.svgs.length === 1 ? "" : "s"} SVG</span>
         </div>
@@ -451,8 +486,8 @@ function renderWorldMapView() {
                 return `
                   <tr>
                     <td><a href="#mision-${esc(c.id)}" class="jump-mission" data-m="${esc(c.id)}"><strong>M${esc(c.id)}</strong> · ${esc(m?.title || "")}</a></td>
-                    <td><code>${esc((c.lands || []).join(", "))}</code></td>
-                    <td><code>${esc((c.opens || []).join(", "))}</code></td>
+                    <td>${esc(placeNames(c.lands))}</td>
+                    <td>${esc(placeNames(c.opens))}</td>
                     <td>${esc(m?.classification || "—")}</td>
                   </tr>
                 `;
@@ -530,7 +565,7 @@ function renderAssetsView() {
                 <a href="#mision-${esc(m.number)}" class="jump-mission" data-m="${esc(m.number)}">
                   <strong>M${esc(m.number)}</strong> · ${esc(m.title)}
                 </a>
-                <div style="font-size:0.74rem;color:var(--text-muted);margin-top:0.2rem;">${esc(m.region)}</div>
+                <div style="font-size:0.74rem;color:var(--text-muted);margin-top:0.2rem;">${esc(placeNames(m.regions))}</div>
               </td>
               ${
                 filter !== "existing"

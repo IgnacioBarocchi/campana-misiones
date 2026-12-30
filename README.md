@@ -13,6 +13,10 @@ Sitio estático e hidratable con el diseño vivo de las 12 misiones de campaña 
 3. Hacé `git add . && git commit -m "hydrate: ..." && git push`.
    La página en GitHub Pages lee `./data/missions.json?t=...` en tiempo de ejecución y refleja los cambios automáticamente.
 
+## Nombres de lugares
+
+Los nombres se muestran en español y son los del juego (`src/content/scenarios` de `demons-must-die`). Los datos guardan el id en inglés; `PLACE_NAMES` en `app.js` dice cómo se llama cada región y cada barrera.
+
 ## Misión 01: el fuerte y el salón
 
 Canónico: el fuerte y el salón de alistamiento que están en el juego. Los planos y la lista de props de la misión 01 siguen al juego, no al revés. `hydrate.py` no los conoce: si lo corrés, volvé a poner los `svgs` de la misión 01.
