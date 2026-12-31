@@ -1,18 +1,14 @@
+import { createWiki, esc, hashOf } from "./wiki.js";
+
 const state = {
   data: null,
   camps: null,
-  view: "mission", // "mission" | "world-map" | "assets" | "camps"
-  selectedMission: "01",
-  chapterFilter: "all",
-  classFilter: "all",
+  wiki: null,
+  page: "inicio",
+  quest: null,
+  anchor: null,
   search: "",
   assetViewFilter: "all", // "all" | "missing" | "existing"
-  svgViewer: {
-    scale: 1,
-    x: 0,
-    y: 0,
-    activeIndex: 0,
-  },
 };
 
 const PLACE_NAMES = {
@@ -53,113 +49,48 @@ const els = {
   sidebar: document.getElementById("sidebar"),
   menuToggle: document.getElementById("menuToggle"),
   hydrationStamp: document.getElementById("hydrationStamp"),
-  mobileHydration: document.getElementById("mobileHydration"),
   searchInput: document.getElementById("searchInput"),
-  chapterFilter: document.getElementById("chapterFilter"),
-  classFilter: document.getElementById("classFilter"),
-  navWorldMap: document.getElementById("navWorldMap"),
-  navAssets: document.getElementById("navAssets"),
-  navCamps: document.getElementById("navCamps"),
+  englishToggle: document.getElementById("englishToggle"),
+  globalNav: document.getElementById("globalNav"),
   missionList: document.getElementById("missionList"),
   mainContent: document.getElementById("mainContent"),
 };
 
-function esc(str) {
-  return String(str ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
-}
+const RESULTS_SHOWN = 60;
 
-function missionMatches(m) {
-  if (state.chapterFilter !== "all" && String(m.chapter) !== state.chapterFilter) {
-    return false;
-  }
-  if (state.classFilter !== "all") {
-    const tags = m.classificationTags || [m.classification];
-    if (!tags.includes(state.classFilter)) return false;
-  }
-  const q = state.search.trim().toLowerCase();
-  if (!q) return true;
-  const hay = [
-    m.number,
-    m.title,
-    m.subtitle,
-    m.region,
-    placeNames(m.regions),
-    m.linearProjectId,
-    m.description,
-    m.coreMechanic,
-    m.historiaBaseNotes,
-    ...(m.assetsExisting || []).map((a) => a.id),
-    ...(m.assetsMissing || []).map((a) => a.name + " " + a.note),
-    ...(m.npcs || []).map((n) => n.name + " " + n.summary),
-    ...(m.interactables || []).map((i) => i.name + " " + i.summary),
-  ]
-    .join(" ")
-    .toLowerCase();
-  return hay.includes(q);
+function renderResults() {
+  const found = state.wiki.search(state.search);
+  els.missionList.innerHTML = found.length
+    ? `<div class="chapter-group-title" role="status">${found.length} resultado${found.length === 1 ? "" : "s"}${found.length > RESULTS_SHOWN ? `, los primeros ${RESULTS_SHOWN}` : ""}</div>${found
+        .slice(0, RESULTS_SHOWN)
+        .map(({ type, title, text, href }) => `<a class="result" href="${href}"><span class="result-type">${esc(type)}</span><strong>${esc(title)}</strong><span class="result-text">${esc(text)}</span></a>`)
+        .join("")}`
+    : '<div class="empty-state">Nada con esas palabras. Probá con menos.</div>';
 }
 
 function renderSidebar() {
-  const missions = state.data?.missions || [];
-  const filtered = missions.filter(missionMatches);
-
-  els.navWorldMap.classList.toggle("active", state.view === "world-map");
-  els.navAssets.classList.toggle("active", state.view === "assets");
-  els.navCamps.classList.toggle("active", state.view === "camps");
-
-  if (!filtered.length) {
-    els.missionList.innerHTML = '<div class="empty-state" style="padding:1rem;font-size:0.82rem;">Sin coincidencias para este filtro.</div>';
-    return;
-  }
-
-  const byChapter = new Map();
-  for (const m of filtered) {
-    if (!byChapter.has(m.chapter)) byChapter.set(m.chapter, []);
-    byChapter.get(m.chapter).push(m);
-  }
-
-  let html = "";
-  for (const [ch, list] of [...byChapter.entries()].sort((a, b) => a[0] - b[0])) {
-    html += `<div class="chapter-group-title">Capítulo ${ch}</div>`;
-    for (const m of list) {
-      const isActive = state.view === "mission" && state.selectedMission === m.number;
-      const isMixto = (m.classificationTags || []).includes("Mixto");
-      html += `
-        <button class="mission-item ${isActive ? "active" : ""}" data-mission="${esc(m.number)}" type="button">
-          <span class="mission-num">${esc(m.number)}</span>
-          <span class="mission-item-info">
-            <div class="mission-item-title">${esc(m.title)}</div>
-            <div class="mission-item-meta">
-              <span>${esc(placeNames(m.regions) || "—")}</span>
-              <span>·</span>
-              <span>${m.svgs.length} SVG</span>
-              ${isMixto ? '<span class="dot-mixto">· Mixto</span>' : ""}
-            </div>
-          </span>
-        </button>
-      `;
-    }
-  }
-  els.missionList.innerHTML = html;
-
-  els.missionList.querySelectorAll(".mission-item").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      state.view = "mission";
-      state.selectedMission = btn.dataset.mission;
-      state.svgViewer = { scale: 1, x: 0, y: 0, activeIndex: 0 };
-      window.location.hash = `#mision-${state.selectedMission}`;
-      els.sidebar.classList.remove("open");
-      render();
-    });
+  els.globalNav.querySelectorAll("a").forEach((a) => {
+    const isHere = !state.quest && a.getAttribute("href") === `#${state.page}`;
+    a.classList.toggle("active", isHere);
+    if (isHere) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
   });
+  if (state.search.trim()) return renderResults();
+
+  const link = (quest) => `<a class="mission-item ${quest === state.quest ? "active" : ""}" href="${hashOf(quest)}"><span class="mission-num">${esc(quest.number)}</span><span class="mission-item-title">${esc(quest.title)}</span></a>`;
+  const chapters = new Map();
+  for (const quest of state.wiki.quests) {
+    const group = quest.kind === "detour" ? "Desvíos opcionales" : `Capítulo ${designOf(quest).chapter}`;
+    chapters.set(group, [...(chapters.get(group) || []), quest]);
+  }
+  els.missionList.innerHTML = [...chapters].map(([name, quests]) => `<div class="chapter-group-title">${esc(name)}</div>${quests.map(link).join("")}`).join("");
 }
+
+const designOf = (quest) => (quest.kind === "mission" ? state.data.missions.find((m) => m.number === quest.number) : null);
 
 function initSvgViewer(svgs, containerEl) {
   if (!svgs || !svgs.length) return;
-  let activeIdx = Math.min(state.svgViewer.activeIndex, svgs.length - 1);
+  let activeIdx = 0;
   let scale = 1;
   let tx = 0;
   let ty = 0;
@@ -182,7 +113,6 @@ function initSvgViewer(svgs, containerEl) {
 
   function selectTab(idx) {
     activeIdx = idx;
-    state.svgViewer.activeIndex = idx;
     scale = 1;
     tx = 0;
     ty = 0;
@@ -289,33 +219,14 @@ function buildSvgViewerHtml(svgs, title) {
   `;
 }
 
-function renderMissionView() {
-  const m = (state.data.missions || []).find((x) => x.number === state.selectedMission) || state.data.missions[0];
-  if (!m) return;
-
-  const isMixto = (m.classificationTags || []).includes("Mixto");
+function designHtml(m) {
   const linearHref = `https://linear.app/${encodeURIComponent(state.data.campaign.linearWorkspace)}/projects/all`;
-
-  els.mainContent.innerHTML = `
-    <header class="hero">
-      <img class="hero-bg" src="${esc(m.stillUrl)}" alt="Still de referencia Misión ${esc(m.number)}" loading="eager" />
-      <div class="hero-scrim"></div>
-      <div class="hero-content">
-        <div class="hero-kicker">Misión ${esc(m.number)} · ${esc(m.chapterLabel)} ${m.act ? "· " + esc(m.act) : ""}</div>
-        <h2 class="hero-title">${esc(m.title)}</h2>
-        ${m.subtitle ? `<p class="hero-subtitle">${esc(m.subtitle)}${m.biblicalRef ? " — " + esc(m.biblicalRef) : ""}</p>` : ""}
-        <div class="badge-row">
-          <span class="badge ${isMixto ? "crimson" : "sage"}">${esc(m.classification)}</span>
-          <span class="badge mono">Región: ${esc(placeNames(m.regions) || "—")}</span>
-          ${m.opens?.length ? `<span class="badge mono">Abre: ${esc(placeNames(m.opens))}</span>` : ""}
-          <a class="badge brass mono" href="${linearHref}" target="_blank" rel="noopener">Linear ${esc(m.linearProjectId)} ↗</a>
-          <span class="badge slate">${m.svgs.length} plano${m.svgs.length === 1 ? "" : "s"} SVG</span>
-        </div>
-      </div>
-    </header>
-
-    ${buildSvgViewerHtml(m.svgs, m.title)}
-
+  return `
+    <div class="badge-row">
+      <span class="badge">${esc(m.classification)}</span>
+      <span class="badge">Región: ${esc(placeNames(m.regions) || "—")}</span>
+      <a class="badge brass" href="${linearHref}" target="_blank" rel="noopener">Linear ${esc(m.linearProjectId)} ↗</a>
+    </div>
     <div class="grid-2">
       <section class="card">
         <h3>Premisa y Estructura Jugable</h3>
@@ -449,7 +360,16 @@ function renderMissionView() {
       </div>
     </details>
   `;
+}
 
+function renderQuestView() {
+  const m = designOf(state.quest);
+  els.mainContent.innerHTML = state.wiki.questPage(state.quest.id, {
+    still: m?.stillUrl,
+    subtitle: m?.biblicalRef,
+    plans: m && buildSvgViewerHtml(m.svgs, m.title),
+    design: m && designHtml(m),
+  });
   const viewerEl = document.getElementById("svgViewerBox");
   if (viewerEl) initSvgViewer(m.svgs, viewerEl);
 }
@@ -462,7 +382,7 @@ function renderWorldMapView() {
   els.mainContent.innerHTML = `
     <section class="card">
       <h2>Mapa del Mundo Abierto · 1400 × 820 m</h2>
-      <p>Recorrido completo de las 12 misiones de campaña en <code>open-world</code> con sus 7 fragmentos aprobables y las barreras que abre cada capítulo según <code>journey.json</code>.</p>
+      <p>Es el plano de diseño. Dónde empieza cada misión en el juego está en el <a href="#inicio">inicio</a>. Recorrido completo de las 12 misiones de campaña en <code>open-world</code> con sus 7 fragmentos aprobables y las barreras que abre cada capítulo según <code>journey.json</code>.</p>
     </section>
 
     ${buildSvgViewerHtml(allMapSvgs, "Mapa del Mundo Abierto")}
@@ -485,7 +405,7 @@ function renderWorldMapView() {
                 const m = state.data.missions.find((x) => x.number === c.id);
                 return `
                   <tr>
-                    <td><a href="#mision-${esc(c.id)}" class="jump-mission" data-m="${esc(c.id)}"><strong>M${esc(c.id)}</strong> · ${esc(m?.title || "")}</a></td>
+                    <td><a href="#mision-${esc(c.id)}"><strong>M${esc(c.id)}</strong> · ${esc(m?.title || "")}</a></td>
                     <td>${esc(placeNames(c.lands))}</td>
                     <td>${esc(placeNames(c.opens))}</td>
                     <td>${esc(m?.classification || "—")}</td>
@@ -502,16 +422,6 @@ function renderWorldMapView() {
   const viewerEl = document.getElementById("svgViewerBox");
   if (viewerEl) initSvgViewer(allMapSvgs, viewerEl);
 
-  els.mainContent.querySelectorAll(".jump-mission").forEach((a) => {
-    a.addEventListener("click", (e) => {
-      e.preventDefault();
-      state.view = "mission";
-      state.selectedMission = a.dataset.m;
-      state.svgViewer = { scale: 1, x: 0, y: 0, activeIndex: 0 };
-      window.location.hash = `#mision-${state.selectedMission}`;
-      render();
-    });
-  });
 }
 
 function renderAssetsView() {
@@ -562,7 +472,7 @@ function renderAssetsView() {
               (m) => `
             <tr>
               <td style="white-space:nowrap;">
-                <a href="#mision-${esc(m.number)}" class="jump-mission" data-m="${esc(m.number)}">
+                <a href="#mision-${esc(m.number)}">
                   <strong>M${esc(m.number)}</strong> · ${esc(m.title)}
                 </a>
                 <div style="font-size:0.74rem;color:var(--text-muted);margin-top:0.2rem;">${esc(placeNames(m.regions))}</div>
@@ -607,16 +517,6 @@ function renderAssetsView() {
     });
   });
 
-  els.mainContent.querySelectorAll(".jump-mission").forEach((a) => {
-    a.addEventListener("click", (e) => {
-      e.preventDefault();
-      state.view = "mission";
-      state.selectedMission = a.dataset.m;
-      state.svgViewer = { scale: 1, x: 0, y: 0, activeIndex: 0 };
-      window.location.hash = `#mision-${state.selectedMission}`;
-      render();
-    });
-  });
 }
 
 function renderCampsView() {
@@ -718,103 +618,83 @@ function renderCampsView() {
   });
 }
 
-function render() {
-  if (!state.data) return;
-  renderSidebar();
-  if (state.view === "world-map") {
-    renderWorldMapView();
-  } else if (state.view === "assets") {
-    renderAssetsView();
-  } else if (state.view === "camps") {
-    renderCampsView();
-  } else {
-    renderMissionView();
-  }
+const ATLAS_PAGES = { mapa: renderWorldMapView, assets: renderAssetsView, campamentos: renderCampsView };
+const ANCHOR_PREFIXES = { personajes: "persona-", enemigos: "enemigo-", lugares: "lugar-" };
+
+function showAnchor() {
+  if (!state.anchor) return window.scrollTo(0, 0);
+  const id = state.quest ? `etapa-${state.anchor}` : `${ANCHOR_PREFIXES[state.page] || ""}${state.anchor}`;
+  const target = document.getElementById(id) || document.getElementById(state.anchor);
+  if (!target) return;
+  for (let one = target; one; one = one.parentElement) if (one.tagName === "DETAILS") one.open = true;
+  target.scrollIntoView();
 }
 
-function syncFromHash() {
-  const h = window.location.hash.replace(/^#/, "");
-  if (h === "mapa") {
-    state.view = "world-map";
-  } else if (h === "assets") {
-    state.view = "assets";
-  } else if (h === "campamentos") {
-    state.view = "camps";
-  } else if (/^mision-(\d{2})$/.test(h)) {
-    state.view = "mission";
-    state.selectedMission = h.slice(7);
-  }
+function renderPage() {
+  if (state.quest) renderQuestView();
+  else if (ATLAS_PAGES[state.page]) ATLAS_PAGES[state.page]();
+  else els.mainContent.innerHTML = state.wiki.pages[state.page]();
+  const title = els.mainContent.querySelector("h2")?.firstChild?.textContent.trim();
+  document.title = title && state.page !== "inicio" ? `${title} · Demons Must Die` : "Demons Must Die · Wiki de la campaña";
+}
+
+function go() {
+  const [page, anchor = null] = decodeURIComponent(window.location.hash.replace(/^#/, "")).split("/");
+  const quest = state.wiki.quests.find((one) => hashOf(one) === `#${page}`) || null;
+  const known = state.wiki.pages[page] || ATLAS_PAGES[page] ? page : "inicio";
+  const next = quest ? page : known;
+  const isAnother = next !== state.shown;
+  Object.assign(state, { quest, page: next, anchor, shown: next });
+  if (isAnother) renderPage();
+  renderSidebar();
+  els.sidebar.classList.remove("open");
+  showAnchor();
 }
 
 async function loadCamps() {
-  const read = async (name) => {
-    const res = await fetch(`./data/${name}.json?t=${Date.now()}`, { cache: "no-store" });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return res.json();
-  };
   try {
-    const [camps, layouts] = await Promise.all([read("camps"), read("camps-layouts")]);
+    const [camps, layouts] = await Promise.all([readData("camps"), readData("camps-layouts")]);
     return { ...camps, layouts };
   } catch {
     return null;
   }
 }
 
+async function readData(name) {
+  const res = await fetch(`./data/${name}.json?t=${Date.now()}`, { cache: "no-store" });
+  if (!res.ok) throw new Error(`${name}.json: HTTP ${res.status}`);
+  return res.json();
+}
+
 async function boot() {
   try {
-    const res = await fetch(`./data/missions.json?t=${Date.now()}`, { cache: "no-store" });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    state.data = await res.json();
-    state.camps = await loadCamps();
-    const label = state.data.updatedAtLabel || state.data.updatedAt || "—";
-    els.hydrationStamp.textContent = `Última hidratación: ${label}`;
-    els.mobileHydration.textContent = label.split(" ")[0];
-    syncFromHash();
-    render();
+    const [data, wiki, camps] = await Promise.all([readData("missions"), readData("wiki"), loadCamps()]);
+    Object.assign(state, { data, camps, wiki: createWiki(wiki) });
+    els.hydrationStamp.textContent = `Datos del juego del ${wiki.game.date.split("-").reverse().join("/")} (${wiki.game.commit})`;
+    go();
+    window.addEventListener("hashchange", go);
   } catch (err) {
-    els.hydrationStamp.textContent = "Error al hidratar";
-    els.mainContent.innerHTML = `<div class="card"><h3>No se pudo cargar <code>./data/missions.json</code></h3><p>${esc(err.message)}</p></div>`;
+    els.hydrationStamp.textContent = "No se pudieron cargar los datos";
+    els.mainContent.innerHTML = `<div class="card"><h3>No se pudo cargar la wiki</h3><p>${esc(err.message)}</p></div>`;
   }
 }
 
 els.searchInput.addEventListener("input", (e) => {
   state.search = e.target.value;
-  renderSidebar();
+  if (state.wiki) renderSidebar();
 });
-els.chapterFilter.addEventListener("change", (e) => {
-  state.chapterFilter = e.target.value;
-  renderSidebar();
+els.englishToggle.addEventListener("click", () => {
+  const isOn = document.body.classList.toggle("with-english");
+  els.englishToggle.setAttribute("aria-pressed", String(isOn));
 });
-els.classFilter.addEventListener("change", (e) => {
-  state.classFilter = e.target.value;
-  renderSidebar();
-});
-els.navWorldMap.addEventListener("click", () => {
-  state.view = "world-map";
-  state.svgViewer = { scale: 1, x: 0, y: 0, activeIndex: 0 };
-  window.location.hash = "#mapa";
-  els.sidebar.classList.remove("open");
-  render();
-});
-els.navAssets.addEventListener("click", () => {
-  state.view = "assets";
-  window.location.hash = "#assets";
-  els.sidebar.classList.remove("open");
-  render();
-});
-els.navCamps.addEventListener("click", () => {
-  state.view = "camps";
-  state.svgViewer = { scale: 1, x: 0, y: 0, activeIndex: 0 };
-  window.location.hash = "#campamentos";
-  els.sidebar.classList.remove("open");
-  render();
-});
-els.menuToggle.addEventListener("click", () => {
-  els.sidebar.classList.toggle("open");
-});
-window.addEventListener("hashchange", () => {
-  syncFromHash();
-  render();
+els.menuToggle.addEventListener("click", () => els.sidebar.classList.toggle("open"));
+els.mainContent.addEventListener("click", (e) => {
+  const button = e.target.closest("[data-open-lines]");
+  if (!button) return;
+  const all = [...els.mainContent.querySelectorAll(".stage details.lines")];
+  const open = all.some((one) => !one.open);
+  all.forEach((one) => (one.open = open));
+  button.textContent = open ? "Cerrar todos los diálogos" : "Abrir todos los diálogos";
 });
 
 boot();
