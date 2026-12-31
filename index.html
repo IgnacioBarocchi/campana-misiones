@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Demons Must Die — Atlas de Campaña (12 Misiones)</title>
-  <meta name="description" content="Atlas vivo e hidratable de las 12 misiones de campaña de Demons Must Die: planos SVG interactivos, assets, NPCs y lógica Observer." />
+  <title>Demons Must Die · Wiki de la campaña</title>
+  <meta name="description" content="Wiki de la campaña de Demons Must Die: guía paso a paso de cada misión, acciones, decisiones, diálogos, personajes, enemigos, lugares y planos." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
@@ -12,51 +12,44 @@
 </head>
 <body>
   <div class="mobile-topbar">
-    <button id="menuToggle" class="menu-btn" aria-label="Abrir navegación">☰ Misiones</button>
+    <button id="menuToggle" class="menu-btn" aria-label="Abrir navegación">☰ Menú</button>
     <span style="font-family: var(--font-serif); font-weight: 700; color: var(--brass-bright); font-size: 0.95rem;">Demons Must Die</span>
-    <span id="mobileHydration" style="font-size: 0.7rem; color: var(--text-muted);"></span>
   </div>
 
   <div class="app-shell">
     <aside id="sidebar" class="sidebar">
       <div class="brand">
-        <div class="brand-eyebrow">Año 1213 · Campaña Principal</div>
-        <h1>Demons Must Die</h1>
+        <div class="brand-eyebrow">Año 1213 · Wiki</div>
+        <h1><a href="#inicio">Demons Must Die</a></h1>
         <div class="hydration-meta">
           <span class="hydration-dot" aria-hidden="true"></span>
-          <span id="hydrationStamp">Hidratando datos…</span>
+          <span id="hydrationStamp">Cargando…</span>
         </div>
       </div>
 
       <div class="sidebar-controls">
-        <input id="searchInput" class="search-input" type="search" placeholder="Buscar misión, asset, NPC o región…" autocomplete="off" />
-        <div class="filter-row">
-          <select id="chapterFilter" class="filter-select" aria-label="Filtrar por capítulo">
-            <option value="all">Todos los capítulos</option>
-            <option value="1">Capítulo 1 (01–04)</option>
-            <option value="2">Capítulo 2 (05–08)</option>
-            <option value="3">Capítulo 3 (09–12)</option>
-          </select>
-          <select id="classFilter" class="filter-select" aria-label="Filtrar por tipo de campo">
-            <option value="all">Todos los campos</option>
-            <option value="Campo abierto">Campo abierto</option>
-            <option value="Campo cerrado">Campo cerrado</option>
-            <option value="Mixto">Mixto</option>
-          </select>
-        </div>
+        <input id="searchInput" class="search-input" type="search" aria-label="Buscar en la wiki" placeholder="Buscar misión, frase, persona o lugar" autocomplete="off" />
+        <button id="englishToggle" class="nav-pill" type="button" aria-pressed="false">Mostrar los textos en inglés</button>
       </div>
 
-      <div class="global-nav">
-        <button id="navWorldMap" class="nav-pill" type="button">🗺 Mapa del Mundo</button>
-        <button id="navAssets" class="nav-pill" type="button">📦 Resumen Assets</button>
-        <button id="navCamps" class="nav-pill" type="button" style="grid-column: 1 / -1;">✝ Campamentos</button>
-      </div>
+      <nav id="globalNav" class="global-nav" aria-label="Secciones">
+        <a class="nav-pill" href="#inicio">Inicio</a>
+        <a class="nav-pill" href="#acciones">Acciones</a>
+        <a class="nav-pill" href="#decisiones">Decisiones</a>
+        <a class="nav-pill" href="#dialogos">Diálogos</a>
+        <a class="nav-pill" href="#personajes">Personajes</a>
+        <a class="nav-pill" href="#enemigos">Enemigos</a>
+        <a class="nav-pill" href="#lugares">Lugares</a>
+        <a class="nav-pill" href="#mapa">Mapa</a>
+        <a class="nav-pill" href="#campamentos">Campamentos</a>
+        <a class="nav-pill" href="#assets">Assets</a>
+      </nav>
 
-      <nav id="missionList" class="mission-list" aria-label="Lista de misiones"></nav>
+      <nav id="missionList" class="mission-list" aria-label="Misiones"></nav>
     </aside>
 
     <main id="mainContent" class="main">
-      <div class="empty-state">Cargando atlas de campaña…</div>
+      <div class="empty-state">Cargando la wiki…</div>
     </main>
   </div>
 

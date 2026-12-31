@@ -1,0 +1,364 @@
+{
+  "start": [
+    "La partida empieza en el salón de alistamiento. Hablá con el escribano y firmá el contrato con el nombre de tu historia: con ese nombre se guarda la partida.",
+    "Si el nombre ya existe, el juego avisa que se borra lo anterior y pide escribir una palabra entera para confirmarlo.",
+    "Con el contrato firmado los guardias se corren y la puerta del salón da al patio del fuerte. Ahí arranca sola la misión 01."
+  ],
+  "quests": {
+    "quest-01": {
+      "summary": "Con el contrato recién firmado, el grupo sale del fuerte, limpia el camino de poseídos y cruza el puente viejo, donde Ezequiel ofrece el primer trabajo pago. Enseña a cubrirse, pegar y esquivar.",
+      "stages": {
+        "leave-the-fort": { "do": "Salí del patio hacia el este y acercate a la casa de la puerta. Los guardias bajan el puente levadizo cuando estás cerca. Cruzalo.", "tips": ["El puente tarda en bajar: esperá junto a las manivelas."] },
+        "one-alone": { "do": "Seguí el camino al sur hasta el poseído que anda solo. Cubrite, dejá pasar su golpe y pegale." },
+        "one-eating": { "do": "Más adelante hay otro que come un cuerpo, de espaldas al camino. Llegale por atrás y pegale primero." },
+        "two-together": { "do": "Quedan dos juntos. Ponelos a los dos del mismo lado y esquivá si uno te busca la espalda.", "tips": ["Tus cuatro compañeros también pelean: dejá que cada uno agarre al suyo."] },
+        "road": { "do": "Con el camino limpio, cruzá el puente viejo al sur del fuerte." },
+        "hired": { "do": "Ezequiel espera al lado de su carro, del otro lado del puente. Hablale y aceptá el trabajo con «Vamos.».", "tips": ["Preguntar «¿Quiénes son?» no acepta el trabajo. La misión termina recién con «Vamos.»."] }
+      }
+    },
+    "quest-02": {
+      "summary": "Ezequiel paga por traer dos cuerpos del bosque: un cura y un soldado. El cura respira. Mientras el grupo busca al soldado, algo mata a Ezequiel. Al volver hay dos ataúdes y dos compañeros nuevos: Mateo y Pedro.",
+      "stages": {
+        "go-with-ezequiel": { "do": "Caminá al oeste desde el puente viejo hasta el umbral de árboles, donde Ezequiel frenó el carro." },
+        "carry-the-priest": { "do": "Entrá al bosque, levantá el cuerpo del cura y dejalo en el carro.", "tips": ["Cargando un cuerpo caminás al 60 % y no podés pelear. Si atacás, lo soltás ahí mismo y se puede volver a levantar.", "Mandá primero al grupo y levantá el cuerpo con el camino limpio."] },
+        "find-the-soldier": { "do": "Volvé a entrar, más al oeste que antes, hasta el soldado." },
+        "kill-the-devourer": { "do": "Al llegar al soldado se oye algo del lado del carro. Volvé y matá al devorador.", "tips": ["Es buen momento para probar el golpe pesado y fijar al enemigo.", "Podés dejar al soldado donde está o traerlo de camino."] },
+        "load-the-dead": { "do": "Subí al carro al soldado y a Ezequiel. También podés subir la cabeza del soldado, que quedó en una bolsa cerca del carro.", "tips": ["Los saqueadores se llevan cualquier cuerpo que esté a más de 14 m del carro. Matá al que lo arrastra y lo suelta.", "La cabeza es opcional y vale 0,14: sin ella el soldado cuenta 0,86. Cargala antes que el último cuerpo, porque la etapa termina cuando están los dos."] },
+        "burial": { "do": "El juego vuelve solo al patio. Esperá el rezo de Mateo y hablá con Pedro: elegí «Vamos.».", "tips": ["Preguntá «¿Y el tercer ataúd?» para saber por qué son dos y no tres."] }
+      },
+      "fails": ["Ningún cuerpo se pierde para siempre: si se lo llevan, aparece en el borde del bosque."]
+    },
+    "quest-03": {
+      "summary": "Pedro sabe dónde quedó el rifle de su hijo: en la torre maldita. Hay que llevar una cruz hasta adentro y cuidar a Mateo un minuto entero mientras la bendice. Arriba, Pedro entrega el rifle y se tira.",
+      "stages": {
+        "broken-crosses": { "do": "Salí por la puerta oeste, que se abrió después del entierro, y seguí el camino de las cruces rotas." },
+        "clear-the-foot": { "do": "Matá a los poseídos del claro de cruces vandalizadas y a los del pie de la torre.", "tips": ["Son 14 en dos grupos. Atraelos de a pocos en lugar de meterte en el medio.", "Acá se enseña a pasar el control a otro del grupo: sirve para no perder al que está herido."] },
+        "plant-the-cross": { "do": "Levantá la cruz grande que está junto al carro, entrá a la torre con ella y dejala en la marca del centro.", "tips": ["Con la cruz se camina a la mitad y no se pelea. Pasa por la puerta en los brazos."] },
+        "call-mateo": { "do": "Acomodá al grupo y, cuando estés listo, decile a Mateo que empiece a rezar.", "tips": ["Esta etapa no tiene apuro: curá y ordená antes. El reloj empieza cuando Mateo empieza."] },
+        "blessing": { "do": "Mateo reza 60 segundos. Entran por las brechas de los costados y por el fondo. Que nadie lo toque.", "tips": ["Cada golpe que recibe Mateo frena el rezo 3 segundos.", "A los 48 segundos entra el demonio de la torre. Pegale abajo, en una pierna: a los tres golpes se cae, y en el piso cualquier golpe lo remata.", "En el pecho casi no recibe daño."] },
+        "pedros-rifle": { "do": "Subí por la escalera a la cúspide y hablá con Pedro. Elegí «Lo llevo.».", "tips": ["Preguntale antes por su hijo: es la última vez que se puede."] },
+        "powder": { "do": "Pedro se tiró. Bajá, salí de la torre y juntá la pólvora al lado de su cuerpo." },
+        "first-shot": { "do": "Sacá el arma de fuego y disparala una vez. No hace falta pegarle a nada." },
+        "leave-north": { "do": "El tiro atrajo a tres poseídos. Peleá o corré, y salí por la barranca del norte." }
+      },
+      "fails": ["Si Mateo muere, se vuelve al momento anterior a pedirle que rece."]
+    },
+    "quest-04": {
+      "summary": "Una manada corta el camino al norte. Son demasiados para pelear, pero siguen cualquier luz. El plan es tapar las salidas del corral, poner un farol al borde del barranco y prender fuego atrás.",
+      "stages": {
+        "look": { "do": "Subí hasta el mirador de la laguna para ver el corral desde arriba." },
+        "breaches": { "do": "Juntá las dos pilas de tablas, una a cada lado del corral, y tapá las brechas del oeste y del este.", "tips": ["La manada no te hace caso hasta que se prende el fuego: podés trabajar al lado."] },
+        "dummy": { "do": "Arrastrá el muñeco de paja con el farol desde atrás del corral hasta el borde del barranco, y plantalo." },
+        "fire": { "do": "Volvé atrás de la manada y prendé los fardos.", "tips": ["Prendelos del lado contrario al barranco y no te quedes entre los fardos y el muñeco.", "El fuego pasa solo de un fardo al otro y quema a cualquiera, también a los tuyos."] },
+        "stampede": { "do": "Corren 12 segundos hacia la luz y se caen. Quedate a un costado: atropellan a quien esté en el camino." },
+        "leftovers": { "do": "De los 22, tres no saltan. Matalos.", "tips": ["Acá se enseña la patada, que sirve para sacártelos de encima."] }
+      }
+    },
+    "quest-05": {
+      "summary": "Tres demonios acorazados cuidan el vado. De frente no les entra ningún golpe. Río arriba, un molinero sordo cuida la compuerta que puede inundarlo todo. Se lo puede convencer, correr o ignorar.",
+      "stages": {
+        "ford": { "do": "Acercate al vado y mirá a los tres acorazados. Al lado del camino hay uno muerto: miralo para saber cómo se los lastima.", "tips": ["Si matás a los tres, el paso se abre y no hace falta el molino."] },
+        "upstream": { "do": "Seguí el cauce hacia arriba hasta el molino de Fermín." },
+        "miller": { "do": "Entrá al molino y hablá con Fermín. «Te traigo grano.» pide un encargo más. «Correte.» va directo a la compuerta.", "tips": ["Lo que elijas vuelve en las charlas del grupo y en la cuenta del escribano. Mirá la página de decisiones.", "«¿Qué hay en el vado?» no decide nada: se puede preguntar antes."] },
+        "grain": { "do": "Salí, levantá el saco del patio de granos y lleváselo a la tolva del molino. Pasa por la puerta en los brazos." },
+        "gate": { "do": "Usá la palanca de la compuerta, adentro del molino. Tarda 3,5 segundos." },
+        "cross": { "do": "Salí por la compuerta y cruzá el vado por la pasarela, no por el agua.", "tips": ["En el barro los acorazados van al 30 % y no pueden embestir."] },
+        "over-the-dead": { "do": "Los mataste a los tres: el paso está abierto. Cruzá al otro lado." }
+      },
+      "fails": ["Una embestida contra el escudo levantado rompe la guardia. Hay que esquivarla."]
+    },
+    "quest-06": {
+      "summary": "Un gigante baja cada noche al valle de Maderópolis. El capitán tiene medio cañón. Hay que juntar las piezas, tirarle un árbol encima al gigante y darle un cañonazo mientras está trabado.",
+      "stages": {
+        "hire": { "do": "Entrá a Maderópolis, hablá con el capitán Ordóñez y elegí «¿Qué hace falta?»." },
+        "pieces": { "do": "Llevá cuatro cosas a la loma del cañón, en el orden que quieras: la cureña de la herrería, el tubo del carro volcado, la pólvora de la bodega del fortín quemado y las herramientas del aserradero.", "tips": ["En la bodega del fortín hay cuatro poseídos. Limpiala antes de levantar el barril.", "El tubo es lo que está más lejos, al este del pueblo.", "Con un punto de viaje prendido en Maderópolis la vuelta es más corta."] },
+        "bless": { "do": "Andá al claro del árbol grande y pedile a Mateo que lo bendiga. Reza 15 segundos." },
+        "saw": { "do": "Serrá el árbol: son 6 segundos y el gigante ya viene.", "tips": ["Si te movés mientras serrás, empezás de cero.", "El golpe del gigante mata aunque tengas el escudo arriba. Avisa antes de caer."] },
+        "cannon": { "do": "El árbol lo dejó trabado. Corré a la loma, calzá las ruedas del cañón y da la señal." },
+        "cabin": { "do": "El gigante huyó con el costado abierto. Andá a la cabaña de refugiados." },
+        "return": { "do": "Volvé a Maderópolis. Se abren el paso del norte y el atajo directo al fuerte." }
+      },
+      "fails": ["Al gigante no se lo puede matar en esta misión: ningún golpe ni bala le saca vida.", "Si Mateo muere mientras bendice el árbol, se vuelve al principio de esa etapa."]
+    },
+    "quest-07": {
+      "summary": "En Valdelodo reciben al grupo con caldo y una cama. A la noche atan a un muchacho a un poste iluminado, como ofrenda. Hay que apagar las luces, soltarlo y dejar a un muerto en su lugar.",
+      "stages": {
+        "arrive": { "do": "Seguí el camino del norte desde Maderópolis hasta la aldea." },
+        "bed": { "do": "Escuchá a los vecinos en la plaza, entrá a la casa de huéspedes y aceptá la cama." },
+        "lanterns": { "do": "Es de noche. Salí a la plaza y apagá los tres faroles.", "tips": ["Afuera de la luz los poseídos ven a un tercio de la distancia normal, y a la mitad si te movés rápido.", "Tu antorcha también alumbra: apagala."] },
+        "untie": { "do": "Desatá al muchacho del poste. Tarda 3 segundos." },
+        "decoy": { "do": "Entrá al cobertizo de los muertos, al este de la aldea, levantá un cuerpo y atalo al poste." },
+        "torch": { "do": "Encendé la antorcha al lado del muerto. El demonio que come luz ya baja del norte y va hacia ella." },
+        "unbar": { "do": "Mientras el demonio se ocupa del muerto, destrabá el portón. Tarda 3,5 segundos." },
+        "escape": { "do": "Salí de la aldea por el este. No hace falta pelear con el demonio." }
+      }
+    },
+    "quest-08": {
+      "summary": "Para abrir la ruta al norte hay que bendecir el osario de San Lorenzo, y el rezo despierta a todos. Se gana antes de empezar: cal, brea y un solo paso angosto.",
+      "stages": {
+        "approach": { "do": "Caminá al este desde Valdelodo hasta el borde del osario." },
+        "jars": { "do": "Entrá, buscá en el depósito la tinaja de cal y la de brea, y dejá las dos en el cuello del pasillo.", "tips": ["La tinaja se carga con cuidado: atacar la tira."] },
+        "arch": { "do": "Empujá el carro roto para cerrar el arco del oeste. Así entran todos por el cuello." },
+        "call-mateo": { "do": "Con todo listo, decile a Mateo que empiece." },
+        "coven": { "do": "Mateo reza 45 segundos y entran ocho en tandas. La misión termina cuando acaba el rezo y no queda ninguno.", "tips": ["La cal ciega 4 segundos a quien esté en la nube, y los ciegos se pegan entre ellos.", "La brea frena a quien la pisa y arde si la prendés.", "Las dos tinajas también les hacen efecto a los tuyos."] }
+      },
+      "fails": ["Si Mateo muere, se vuelve al momento anterior a pedirle que rece."]
+    },
+    "quest-09": {
+      "summary": "En el lazareto quedan pólvora, vendas y sal, unos muertos que se vuelven a levantar y un médico que encerró a los sanos con los enfermos. Afuera llega un mensajero: el otro fuerte arde, y ahí está el gigante.",
+      "stages": {
+        "arrive": { "do": "Con el paso del osario abierto, seguí el camino hacia el este hasta el lazareto de las monjas." },
+        "key": { "do": "Entrá y buscá la llave entre las camas de la sala oeste. Abre la puerta de la pólvora.", "tips": ["Hay demonios que escupen fuego. Cuando se les hincha el cuello, un golpe o un tiro en la cabeza les rompe la mandíbula y no escupen más.", "El muerto de la entrada se levanta de nuevo. Cortale una pierna o echale sal."] },
+        "supplies": { "do": "Juntá las tres cosas: la pólvora en la galería del norte, las vendas en la sala oeste y la sal en la sala este.", "tips": ["Hay dos bolsas de sal, una en la entrada y otra en la sala este. Cada una alcanza para tres muertos.", "Dejar quietos a los muertos es opcional."] },
+        "doctor": { "do": "Hablá con el médico por la reja. «Andate.» lo deja ir. «Entrá con ellos.» lo encierra.", "tips": ["«¿Para qué la sal?» no decide nada."] },
+        "spared": { "do": "La reja se abre y el médico se va. No hay que hacer nada." },
+        "locked-up": { "do": "El médico queda encerrado. No hay que hacer nada." },
+        "messenger": { "do": "Salí del lazareto y hablá con el mensajero." },
+        "march": { "do": "Marchá al sur hasta el otro fuerte, el que está en llamas." },
+        "flee": { "do": "No se puede ganar. Corré hasta el patio del primer fuerte por el camino de Maderópolis: el atajo del norte se acaba de abrir.", "tips": ["Un tiro en la cara frena al gigante 2,5 segundos.", "No te quedes a pelear con la horda: la etapa termina cuando pisás el patio."] }
+      }
+    },
+    "quest-10": {
+      "summary": "El escribano presenta la cuenta: el grupo le debe plata al ejército. La paga está en una barcaza, con el gigante durmiendo al lado. Después hay que subir una cruz al hombro por la cuesta, por turnos.",
+      "stages": {
+        "debt": { "do": "Hablá con el escribano en el patio y elegí «¿Dónde se cobra?».", "tips": ["La cuenta depende de tu partida: compañeros muertos, equipo perdido y decisiones."] },
+        "barge": { "do": "Salí por la puerta este, que ahora está abierta, y seguí la ribera hasta la barcaza." },
+        "trail": { "do": "Sacá el barril de la barcaza, dejalo donde termina el reguero y echá la pólvora. El orden no importa.", "tips": ["El gigante duerme al lado. Trabajá sin pelear cerca."] },
+        "light-it": { "do": "Alejate y disparale al reguero. La explosión le quema el brazo derecho al gigante.", "tips": ["El juego toma cualquier disparo: no hace falta apuntar."] },
+        "slope-foot": { "do": "La paga se hundió. Seguí al este hasta el pie de la cuesta." },
+        "ambush": { "do": "Cinco poseídos atacan el carro en dos tandas. Matalos a todos." },
+        "climb-1": { "do": "Levantá la cruz y subila hasta el primer descanso, donde la recibe Mateo.", "tips": ["Aguantás 22 segundos con la cruz. Antes de agotarte, pasásela a un compañero descansado que esté al lado.", "Quien la carga no pelea. El que juega la pasa y queda libre para defender.", "Un compañero con la cruz te sigue: marcá vos el camino."] },
+        "rest-1": { "do": "Mateo plantó la cruz y ningún demonio entra en 9 metros. Cuando termine de rezar, seguí." },
+        "climb-2": { "do": "Lo mismo hasta el segundo descanso. Vienen tres más." },
+        "rest-2": { "do": "Otro descanso protegido. Esperá a que todos recuperen aire antes de seguir." },
+        "climb-3": { "do": "El tramo más largo: hasta el santuario de la montaña. Plantá ahí la cruz." }
+      }
+    },
+    "quest-11": {
+      "summary": "La horda sube por el viaducto. Hay que romper los puntales, poner la pólvora y cruzar antes de que caiga. En la cuesta hay un soldado herido, y la mecha dura quince segundos.",
+      "stages": {
+        "warning": { "do": "Subí hasta el viaducto y miralo. «Cruzar.» no tiene vuelta atrás.", "tips": ["Es el último momento para hacer los desvíos o buscar soldados en los campamentos de este lado."] },
+        "props": { "do": "Bajá a los estribos por la caseta del costado y quebrá los tres puntales." },
+        "kegs": { "do": "Llevá los tres barriles al arco central, de a uno." },
+        "fuse": { "do": "Volvé arriba. Si querés salvar al herido, cargalo primero y bajalo del otro lado del puente. Después prendé la mecha, que está en la otra punta.", "tips": ["Llevar al herido es opcional y se camina a la mitad. Hacelo antes de prender la mecha: después no alcanza el tiempo.", "La horda empieza a los 20 segundos y no se termina: cada uno que muere vuelve a los 6 segundos."] },
+        "burning": { "do": "Quedan 15 segundos. Salí del puente hacia el lado de la cumbre.", "tips": ["El derrumbe mata a quien esté encima."] },
+        "across": { "do": "Con el puente caído, seguí hacia la cumbre." }
+      },
+      "fails": ["Si el puente cae con vos del lado de la cuesta, la etapa se pierde.", "El herido puede morir en la cuesta. Muerto ya no se lo puede levantar."]
+    },
+    "quest-12": {
+      "summary": "La última iglesia no tiene techo ni cabeza. Mateo va a rezar dos minutos y va a venir todo: poseídos, los de púas, los que escupen fuego y el gigante, con las heridas que ya le hiciste.",
+      "stages": {
+        "arrive": { "do": "Llegá a la iglesia decapitada y matá a los ocho poseídos de la nave." },
+        "prepare": { "do": "Arrastrá el banco a la entrada, y llevá la brea y la cruz al altar.", "tips": ["Quedate un rato: en esta etapa cada compañero dice algo, según lo que decidiste antes."] },
+        "call-mateo": { "do": "Dejá las tinajas de cal y de brea donde las quieras y decile a Mateo que empiece. Reza 120 segundos en total." },
+        "possessed-wave": { "do": "La puerta está tapada, así que entran por el costado. Matá a los poseídos.", "tips": ["Vienen tres, y uno más por cada compañero a partir del segundo, hasta seis."] },
+        "first-breath": { "do": "Doce segundos de respiro. Curá, mové las tinajas y poné a alguien entre el fondo y Mateo." },
+        "armoured-wave": { "do": "Entran los de púas por el fondo. De frente no les entra la espada: uno los distrae y otro les pega de atrás.", "tips": ["Los tiros y el fuego sí les entran de frente.", "Con menos de tres compañeros viene uno solo."] },
+        "second-breath": { "do": "Otros doce segundos. Revisá cómo está Mateo." },
+        "spitter-wave": { "do": "Rompieron el banco: ahora también entran por la puerta. Rompeles la mandíbula cuando se les hincha el cuello.", "tips": ["El escudo frena la mitad del fuego y se rompe si lo dejás adentro."] },
+        "giant": { "do": "La cruz lo frena debajo de la campana. Sacá el arma de fuego, elegí una pierna y disparale.", "tips": ["Un tiro en otra parte no sirve. Solo cuentan las piernas."] },
+        "bell": { "do": "Está de rodillas. Cortá la soga de la campana." },
+        "melt": { "do": "La campana lo tapó. Prendé la brea y muere." },
+        "amen": { "do": "Cuidá a Mateo hasta que termine lo que le falta del rezo." },
+        "receipt": { "do": "Hablá con el escribano en la puerta y elegí «Firmar.». Después de unos segundos salen los créditos y podés seguir caminando.", "tips": ["Preguntale «¿Ganamos?» antes de firmar."] }
+      },
+      "fails": ["Si Mateo muere durante el rezo, se vuelve al último respiro, o a la entrada del gigante si ya había entrado.", "La cantidad de enemigos de cada tanda depende de cuántos compañeros quedan vivos."]
+    },
+    "detour-1": {
+      "summary": "En el cementerio viejo, detrás de la torre, un enterrador junta el plomo de la boca de los muertos para hacer balas.",
+      "stages": {
+        "meet": { "do": "Acercate al cementerio viejo, hablá con Crisanto y elegí «Voy.»." },
+        "lead": { "do": "Sacá el plomo de las tres tumbas abiertas. Dos muertos se despiertan mientras tanto.", "tips": ["Cada tumba lleva 3 segundos. Matá primero a los dos y después cavá tranquilo."] },
+        "deliver-the-lead": { "do": "Volvé con Crisanto. Te da las balas y un consejo que sirve para toda la campaña: a los grandes, abajo, a la rodilla." }
+      }
+    },
+    "detour-2": {
+      "summary": "En la ermita, un campanero con tres dedos pide que toquen la campana por él. Al pie de la torre hay sangre fresca.",
+      "stages": {
+        "ask": { "do": "Acercate a la ermita con campanario, hablá con Melquíades y elegí «La toco.»." },
+        "bell": { "do": "Mirá la sangre al pie de la torre antes de tocar la campana. Si tocás primero, el campanero muere.", "tips": ["La etapa pide tocar la campana, pero la pista está en el mismo texto: hay sangre fresca."] },
+        "ambush": { "do": "Había uno escondido. Matalo antes de que llegue al campanero." },
+        "safe-bell": { "do": "Ahora sí, tocá la campana. Melquíades vive." },
+        "too-late": { "do": "Tocaste sin mirar: la campana despertó al que estaba escondido. El desvío termina a los 6 segundos." }
+      }
+    },
+    "detour-3": {
+      "summary": "A un costado del camino del este hay un desertor empalado que todavía respira. Pide una bala.",
+      "stages": {
+        "ask": { "do": "Acercate al empalado. «Me queda una.» acepta. «No.» sigue de largo.", "tips": ["«¿Quién te hizo esto?» no decide nada."] },
+        "mercy": { "do": "Sacá el arma de fuego y disparale." },
+        "powder": { "do": "Desenterrá la pólvora al pie de la cruz del camino, al noreste de la estaca." },
+        "walked-on": { "do": "Seguiste de largo. El desvío termina ahí y no se puede repetir." }
+      }
+    }
+  },
+  "decisions": [
+    { "title": "Fermín y la compuerta", "quest": "quest-05", "options": [
+      { "name": "Darle el grano", "signal": "miller-fed", "choice": "miller.grain", "result": "Un viaje más hasta el patio. Fermín come y deja abrir la compuerta." },
+      { "name": "Correrlo", "without": "miller-fed", "choice": "miller.push", "result": "Se va directo a la palanca. El grupo lo recuerda el resto de la campaña." },
+      { "name": "Matar a los tres acorazados", "without": "miller-fed", "result": "El vado se abre sin tocar la compuerta. Para el grupo cuenta como no haberle dado de comer." }
+    ] },
+    { "title": "El médico del lazareto", "quest": "quest-09", "options": [
+      { "name": "Dejarlo ir", "signal": "doctor-spared", "choice": "doctor.spare", "result": "La reja se abre y el médico se va con sus enfermos." },
+      { "name": "Encerrarlo", "signal": "doctor-locked-up", "choice": "doctor.lock", "result": "El médico queda adentro, con los que encerró." }
+    ] },
+    { "title": "El herido del viaducto", "quest": "quest-11", "options": [
+      { "name": "Cruzarlo al hombro", "cargo": "wounded-soldier", "result": "Llega vivo del otro lado del puente." },
+      { "name": "Dejarlo", "cargo": "wounded-soldier", "isLeft": true, "result": "Queda en la cuesta cuando cae el viaducto." }
+    ] },
+    { "title": "El campanero", "quest": "detour-2", "options": [
+      { "name": "Mirar la sangre primero", "signal": "bell-ringer-saved", "result": "Sale el escondido, se lo mata y Melquíades vive." },
+      { "name": "Tocar la campana directo", "signal": "bell-ringer-dead", "result": "La campana despierta al escondido y Melquíades muere." }
+    ] },
+    { "title": "El desertor empalado", "quest": "detour-3", "options": [
+      { "name": "Darle la bala", "signal": "deserter-shot", "result": "Muere rápido y dice dónde enterró pólvora seca." },
+      { "name": "Seguir de largo", "without": "deserter-shot", "result": "Queda en la estaca. No hay pólvora." }
+    ] }
+  ],
+  "commands": {
+    "move": { "name": "Moverse", "does": "Camina o corre. Cargar algo te hace más lento." },
+    "look": { "name": "Mirar", "does": "Con teclado se apunta con el mouse." },
+    "attack": { "name": "Atacar", "does": "Un golpe con el arma que tenés en la mano, o un tiro si es de fuego. Con una tinaja en brazos, la tira. Con otra carga, la suelta." },
+    "heavyAttack": { "name": "Golpe pesado", "does": "Más lento y más fuerte. Se mantiene el mismo botón de atacar." },
+    "block": { "name": "Cubrirse", "does": "Levanta el escudo. Las armas de dos manos no dejan cubrirse con él." },
+    "roll": { "name": "Esquivar", "does": "Una zambullida de casi 3 metros. Gasta casi la mitad del aire." },
+    "kick": { "name": "Patear", "does": "Aparta a quien está encima." },
+    "interact": { "name": "Usar", "does": "Hablar, levantar, dejar, abrir, rezar en la cruz de un campamento o pasarle la carga a un compañero." },
+    "nextTarget": { "name": "Fijar enemigo", "does": "Elige un enemigo y lo sigue. Cada toque pasa al próximo." },
+    "releaseTarget": { "name": "Soltar enemigo", "does": "Deja de seguirlo." },
+    "turnThroughParts": { "name": "Elegir parte del cuerpo", "does": "Apunta a la cabeza, el torso, un brazo o una pierna del enemigo fijado." },
+    "nextPart": { "name": "Parte siguiente", "does": "Lo mismo que la rueda, con mando." },
+    "previousPart": { "name": "Parte anterior", "does": "Lo mismo que la rueda, con mando." },
+    "takeControl": { "name": "Pasar a otro del grupo", "does": "Tomás el control del compañero siguiente. Si caés, el control pasa solo al más cercano." },
+    "nextFirearm": { "name": "Sacar el arma de fuego", "does": "La primera vez saca la última que usaste. Cada toque pasa a la próxima." },
+    "putAwayFirearm": { "name": "Guardar el arma de fuego", "does": "Vuelve al arma de mano." },
+    "torch": { "name": "Antorcha", "does": "La prende o la apaga. En lo oscuro, apagada te ven de mucho más cerca." },
+    "showObjective": { "name": "Ver el objetivo", "does": "Vuelve a mostrar qué hay que hacer." },
+    "openJournal": { "name": "Abrir el diario", "does": "Pausa y muestra las misiones en curso, las terminadas y los desvíos encontrados." },
+    "firstOption": { "name": "Primera respuesta", "does": "En una charla." },
+    "secondOption": { "name": "Segunda respuesta", "does": "En una charla." },
+    "thirdOption": { "name": "Tercera respuesta", "does": "En una charla." }
+  },
+  "controls": { "pad:button:5": "RB", "pad:button:10": "Stick izquierdo (apretar)", "pad:button:11": "Stick derecho (apretar)", "pad:stick:left": "Stick izquierdo", "pad:stick:right": "Stick derecho" },
+  "mechanics": [
+    { "name": "Cargar cosas y gente", "does": "Con «Usar» se levanta y con «Usar» se deja. Quien carga va más lento y no pelea: si ataca o cae, la carga queda ahí. Pasa por las puertas en los brazos y nunca se pierde.", "quests": ["quest-02", "quest-03", "quest-04", "quest-05", "quest-06", "quest-07", "quest-10", "quest-11", "quest-12"] },
+    { "name": "Pasarse la carga", "does": "Una carga pesada agota. Al lado de un compañero descansado, «Usar» se la pasa, y él te sigue con ella. El agotado la suelta y no la puede levantar hasta descansar.", "quests": ["quest-10"] },
+    { "name": "Trabajos que llevan tiempo", "does": "Abrir, serrar o cavar lleva unos segundos. Si te movés, empezás de cero.", "quests": ["quest-05", "quest-06", "quest-07", "quest-09", "quest-11", "detour-1"] },
+    { "name": "Pedirle a Mateo que rece", "does": "Mateo camina hasta el lugar y reza solo mientras vos hacés otra cosa. Cada golpe que recibe frena el rezo 3 segundos. Si muere, se pierde la etapa.", "quests": ["quest-03", "quest-06", "quest-08", "quest-10", "quest-12"] },
+    { "name": "Tinajas de cal y de brea", "does": "Se dejan en el piso, se tiran con «Atacar», y se rompen de un golpe o de un tiro. La cal ciega 4 segundos. La brea frena y arde. Les hacen efecto a todos, también a los tuyos.", "quests": ["quest-08", "quest-12"] },
+    { "name": "Fuego", "does": "Pasa de una cosa a la otra después de unos segundos y quema a quien lo toca. Los enemigos lo rodean.", "quests": ["quest-04", "quest-08", "quest-12"] },
+    { "name": "Enemigos ciegos", "does": "Pegan a cualquiera que tengan al lado, también entre ellos, y si no hay nadie van hacia el último ruido.", "quests": ["quest-08", "quest-12"] },
+    { "name": "Esconderse en lo oscuro", "does": "En la plaza de Valdelodo, fuera de toda luz, los poseídos te ven a un tercio de la distancia, o a la mitad si vas rápido.", "quests": ["quest-07"] },
+    { "name": "Muertos que se levantan", "does": "Algunos se paran de nuevo a los pocos segundos. Se quedan quietos si perdieron una pierna o la cabeza, o si les echás sal con una bolsa en brazos.", "quests": ["quest-09"] },
+    { "name": "Elegir dónde pegar", "does": "Una pierna rota hace caer, una mandíbula rota corta el fuego, y un tiro en la cara frena al gigante.", "quests": ["quest-03", "quest-09", "quest-12"] },
+    { "name": "Perder y volver a empezar", "does": "Cada misión está partida en tramos. Si no queda nadie o muere alguien imprescindible, se vuelve al principio del tramo con el mundo como estaba. Los compañeros que murieron antes del tramo siguen muertos." },
+    { "name": "Reclutar en los campamentos", "does": "Acercate a un soldado sano que no esté descansando y quedate cerca hasta que termine la charla. El grupo tiene siete lugares, contándote." },
+    { "name": "Rezar en la cruz de un campamento", "does": "«Usar» en la cruz hace rezar al grupo. Al terminar cura el 35 % de la vida, una vez cada 4 minutos. Un golpe o un enemigo lo corta." },
+    { "name": "Viajar rápido", "does": "Cada punto de viaje es una mesa con un mapa y una antorcha. Usalo una vez para prenderlo. Desde cualquiera prendido se va a los otros prendidos, con todo el grupo." },
+    { "name": "Guardar", "does": "La historia se guarda sola y también desde la pausa, con el nombre que firmaste. Al cargar, el grupo aparece en el campamento en pie más cercano." }
+  ],
+  "speakers": {
+    "ezequiel": "ezequiel", "ezequiel-waiting": "ezequiel", "pedro-at-the-burial": "pedro", "pedro-at-the-tower": "pedro",
+    "old-demon": "Lo que se ve", "miller": "miller", "captain": "captain", "doctor": "doctor", "messenger": "messenger",
+    "scribe": "scribe", "last-scribe": "scribe", "last-warning": "Lo que se piensa", "lead-digger": "lead-digger", "lead-digger-again": "lead-digger",
+    "bell-ringer": "bell-ringer", "deserter": "El desertor empalado"
+  },
+  "questPlaces": {
+    "beheaded-soldier": "donde cayó el soldado", "cart-clearing": "el claro del carro", "north-exit": "la salida de la barranca, al norte de la torre",
+    "ford-far-side": "el otro lado del vado", "valdelodo-way-out": "la salida este de Valdelodo", "ossuary-edge": "el borde del osario", "viaduct-far-side": "el otro lado del viaducto"
+  },
+  "barriers": {
+    "fort-drawbridge": "el puente levadizo", "fort-west-gate": "la puerta oeste del fuerte", "fort-west-gate-leaf": "la hoja de la puerta oeste",
+    "tower-ravine": "la barranca de la torre", "logging-gap": "el paso del bosque de tala", "ford": "el vado", "valley-north-gap": "el paso norte del valle",
+    "fort-shortcut": "el atajo de Maderópolis al fuerte", "mud-road": "el camino de barro al osario", "ossuary-west-arch": "el arco oeste del osario", "ossuary-gap": "el paso del osario al norte",
+    "lazaretto-powder-door": "la puerta de la pólvora", "lazaretto-apothecary-grille": "la reja de la botica", "north-shortcut": "el atajo del norte",
+    "fort-east-gate": "la puerta este del fuerte", "old-bridge": "el viejo puente de piedra", "slope-gorge": "la garganta de la cuesta", "viaduct": "el viaducto", "church-door": "la puerta de la iglesia"
+  },
+  "signals": {
+    "tower-blessed": "bendijiste la torre", "pedros-rifle-taken": "tenés el rifle del hijo de Pedro", "stampede": "la manada corre", "miller-fed": "le diste de comer a Fermín", "ford-flooded": "inundaste el vado",
+    "great-tree-fallen": "tiraste el árbol grande", "giant-side": "heriste al gigante en el costado", "decoy-lit": "encendiste el señuelo", "captive-saved": "salvaste al muchacho de Valdelodo",
+    "ossuary-blessed": "bendijiste el osario", "doctor-spared": "dejaste ir al médico", "doctor-locked-up": "encerraste al médico", "other-fort-lost": "cayó el otro fuerte", "maderopolis-evacuated": "Maderópolis fue evacuada",
+    "giant-burnt": "quemaste al gigante", "giant-arm": "el gigante perdió el brazo derecho", "axle-broken": "se rompió el eje del carro", "viaduct-props-broken": "quebraste los puntales", "viaduct-fallen": "volaste el viaducto",
+    "deserter-shot": "le diste la bala al desertor", "deserter-left": "seguiste de largo ante el desertor", "cross-holds-the-giant": "la cruz frena al gigante", "giant-leg": "le rompiste una pierna al gigante", "giant-dead": "mataste al gigante", "campaign-ended": "terminaste la campaña",
+    "lead-digger-helped": "ayudaste al enterrador", "bell-ringer-saved": "salvaste al campanero", "bell-ringer-dead": "murió el campanero"
+  },
+  "routes": {
+    "quest-01": "Recorrido completo", "quest-02": "Con la cabeza del soldado", "quest-03": "Recorrido completo", "quest-04": "Recorrido completo", "quest-05": "Dándole el grano a Fermín", "quest-05-by-force": "Corriendo a Fermín",
+    "quest-06": "Recorrido completo", "quest-07": "Recorrido completo", "quest-08": "Recorrido completo", "quest-09": "Dejando ir al médico", "quest-09-locked-up": "Encerrando al médico", "quest-10": "Recorrido completo",
+    "quest-11": "Salvando al herido", "quest-12": "Recorrido completo", "detour-1": "Recorrido completo", "detour-2": "Salvando al campanero", "detour-2-too-late": "Tocando la campana sin mirar", "detour-3": "Dándole la bala", "detour-3-walked-on": "Siguiendo de largo"
+  },
+  "people": {
+    "the-impulsive": { "name": "El impulsivo", "bio": "Soldado del grupo, con espada. Quiere entrar primero en todo y se queja de la paga. Sueña con comprarse una mula y ponerle Escribano." },
+    "the-superstitious": { "name": "El supersticioso", "bio": "Soldado del grupo, con lanza. Iba a ser fraile y lo echaron por reírse en un entierro. Ve señales en todos lados." },
+    "the-pragmatic": { "name": "El pragmático", "bio": "Soldado del grupo, con hacha. Hace cuentas y dice lo que nadie quiere oír. Tiene una hija en la costa que no sabe leer, y le escribe igual." },
+    "the-secret-coward": { "name": "El cobarde secreto", "bio": "Soldado del grupo, con maza. Se anotó para no ir a la guerra. Tiene miedo todo el tiempo y no se va." },
+    "the-devout": { "bio": "Sesenta y un años. Enterró cuatro hijos y no faltó nunca a misa. Se arrodilla hasta sangrar, porque sacó la cuenta de que el frío se lleva a los que paran. Cuenta a los que vienen a rezar y se acuerda de los que no." },
+    "the-mourner": { "bio": "Treinta y cuatro años. Uno de los dos cajones del muro sur es el de su marido: la tierra está demasiado dura. Le habla a la madera y le guarda la mitad del pan. De noche se lo come y se odia." },
+    "the-gossip": { "bio": "Veintinueve años. Vendía cintas en Maderópolis. Sabe quién le debe a quién y qué hizo cada uno para que lo dejaran entrar. Habla porque la última vez que el patio quedó callado alguien se había congelado." },
+    "the-handyman": { "bio": "Cuarenta y cinco años, carpintero. Arregla lo roto y también lo que no. Midió el portón once veces. Oyó ceder la bisagra en su propio pueblo y no volvió a dormir una noche entera." },
+    "the-fire-keeper": { "name": "Fermín, el del fuego", "bio": "Cincuenta años, carbonero. La primera noche decidió que los fuegos eran suyos. Sabe hasta el último leño cuánto dura la madera, y miente cuando le preguntan. No es el molinero." },
+    "the-distrustful": { "bio": "Treinta y ocho años. Trabajaba para un recaudador y medio patio se acuerda de su cara. Nunca se sienta de espaldas a nadie. Guarda el pan en la bota." },
+    "mateo": { "bio": "El cura. Lo dieron por muerto en el bosque y respiraba. Se une al grupo al final de la misión 02 y reza en todos los lugares que hay que bendecir. Lleva un báculo con una cruz. Si muere durante un rezo, se pierde la etapa." },
+    "the-nun": { "name": "Hermana Casilda", "bio": "Cuarenta años. La última de su convento que todavía camina. Se quedó sin lienzo limpio hace dos semanas y hierve las mismas tres vendas. Reza de a pedazos, entre una venda y la otra." },
+    "gate-guard-gaspar": { "bio": "Cincuenta y tres años, treinta en esa puerta. Cuenta los que salen y los que vuelven, y dejó de decir en voz alta el segundo número. Engrasa el trinquete con su propia ración de aceite." },
+    "gate-guard-inigo": { "bio": "Subió por el río por los mismos siete pesos que todos. Habla para no dormirse. Le gusta el ruido del puente al caer, porque por un momento no se oye nada de afuera." },
+    "the-old-man": { "bio": "Setenta y tres años, maestro. Todos los que aprendieron a leer con él están muertos o poseídos. Eligió el rincón más lejos del fuego para que nadie tuviera que hacerle lugar. Recita listas de alumnos." },
+    "the-drunk": { "bio": "Treinta y un años, artillero de una compañía que ya no existe. Dejó su puesto para ir a tomar algo y al volver no quedaba nadie. Discute con el sargento, que está muerto, y siempre pierde." },
+    "the-wounded": { "bio": "Diecinueve años. Lo mordieron en la panza hace cuatro días, en el puente. Todos miran la herida y nadie dice la palabra. Pregunta la hora porque su madre decía que la fiebre se va al amanecer, y no amanece." },
+    "the-boy": { "bio": "Ocho años. Llegó solo en un carro, con un perro que se llama Carbón. Dice que sus padres se adelantaron a buscar casa. Juega más fuerte cuando alguien llora." },
+    "the-hungry": { "bio": "Cuarenta y cuatro años, panadera. Sueña con hornos. Dice recetas en voz alta contra la pared, y los de al lado las odian y piden otra." },
+    "the-sleepless": { "bio": "Treinta y seis años, barquero. El río le llevó el bote y el hermano en la misma hora. De noche oye remos y no lo quiere decir." },
+    "the-homesick": { "bio": "Veintidós años. Tiene la llave de una casa que se quemó. Se sienta cerca del que esté más caliente y cree que nadie se da cuenta." },
+    "the-numb": { "bio": "Cincuenta y ocho años, molinero. El domingo dejó de sentir dos dedos del pie y se lo contó solo a la pared. Lleva la cuenta de los días con nudos en el cinto: van veintitrés sin sol." },
+    "porter-ruy": { "bio": "Veintisiete años. Lleva cajones de una punta del patio a la otra. Sabe que el capitán lo ordena para que no piensen." },
+    "porter-cosme": { "bio": "Cuarenta años. Tenía una mula y dos carros. Se queja de cada cajón, y se quejaría más si no hubiera ninguno." },
+    "ezequiel": { "bio": "Carretero. Junta los muertos del bosque porque nadie más quiere, a tanto por cuerpo, y cuenta por peso. Dice que los vivos también pesan, pero pagan tarde. Muere en la misión 02, al lado de su carro." },
+    "pedro": { "bio": "El padre del soldado decapitado. Se une al grupo al final de la misión 02, entrega el rifle de su hijo en la cúspide de la torre y se tira por el borde." },
+    "lead-digger": { "bio": "El enterrador del cementerio viejo. Saca el plomo de la boca de los muertos para hacer balas. Enseña a pegarles a los grandes en la rodilla." },
+    "miller": { "name": "Fermín, el molinero", "bio": "Viejo, sordo y medio ciego. Sigue moliendo hueso para un duque que murió hace dos inviernos. Cuida la compuerta porque es lo único suyo que todavía anda. No es el Fermín del fuego." },
+    "captain": { "bio": "Manda lo que queda de Maderópolis. Tiene medio cañón, un carpintero borracho y un gigante que baja cada noche." },
+    "bell-ringer": { "bio": "El campanero de la ermita. Le quedan tres dedos y no puede con la soga. Vive o muere según qué se haga primero en su desvío." },
+    "captive": { "bio": "El que Valdelodo ató al poste para que el demonio se lo llevara a él. Escapa si el grupo lo desata." },
+    "valdelodo-mayor": { "bio": "Alcalde de Valdelodo. Es amable con todos los viajeros y cuenta cuántos quedan hasta marzo." },
+    "valdelodo-hostess": { "bio": "Sirve el caldo en Valdelodo. Mira el plato, nunca el poste." },
+    "valdelodo-labourer": { "bio": "Prende los faroles de la plaza y apaga los de atrás. Una vez se equivocó." },
+    "valdelodo-gatekeeper": { "bio": "Tranca el portón de Valdelodo al anochecer. El anteúltimo del poste era su primo." },
+    "valdelodo-witness": { "bio": "El único de Valdelodo que lo dice." },
+    "doctor": { "bio": "Encerró a los sanos con los enfermos en el lazareto y se encerró él. Eran cuarenta y quedaron cuatro." },
+    "messenger": { "bio": "Llega al lazareto con la noticia de que el otro fuerte arde." },
+    "scribe": { "bio": "Hace firmar el contrato en el salón, trae la deuda en la misión 10 y el recibo al final. Lo anota todo." },
+    "the-wounded-soldier": { "bio": "Está tirado en la cuesta cuando hay que volar el viaducto. Pide que no se paren por él." }
+  },
+  "moods": {},
+  "enemies": {
+    "possessed": { "name": "Poseído", "many": "poseídos", "tip": "Solo es débil. El peligro es que te rodeen: ponelos a todos del mismo lado." },
+    "giant": { "name": "El gigante", "tip": "Es siempre el mismo y vuelve con las heridas que le hiciste: el costado en la 06, el brazo en la 10, la pierna en la 12. Su golpe mata aunque te cubras, pero avisa." },
+    "tower-demon": { "name": "Demonio de la torre", "tip": "Busca al que estás jugando. Hacelo girar mientras el resto le pega abajo." },
+    "windmill-demon": { "name": "Demonio acorazado", "many": "demonios acorazados", "tip": "Los tres del vado son de estos. Esquivá la embestida y pegales por la espalda." },
+    "quilled-demon": { "name": "Demonio de púas", "many": "demonios de púas", "tip": "Uno lo distrae de frente y otro le pega de atrás." },
+    "belly-demon": { "name": "Escupidor de la panza", "many": "escupidores de la panza", "tip": "Se ahoga antes de escupir: es el momento de pegarle en la cabeza o correrse. El escudo aguanta bien sus garras." },
+    "long-belly-demon": { "name": "Escupidor largo", "many": "escupidores largos", "tip": "Igual que el de la panza, pero más alto." },
+    "mossy-demon": { "name": "Demonio musgoso", "many": "demonios musgosos", "tip": "En Valdelodo es el que come la luz: va hacia la antorcha del señuelo." },
+    "bat-eared-demon": { "name": "Demonio de orejas de murciélago" }, "beaked-demon": { "name": "Demonio de pico" }, "belly-face-demon": { "name": "Demonio de cara en la panza" },
+    "bristle-eared-demon": { "name": "Demonio de orejas de cerda" }, "crowned-demon": { "name": "Demonio coronado" }, "curly-demon": { "name": "Demonio enrulado" }, "drooling-demon": { "name": "Demonio baboso" },
+    "egg-demon": { "name": "Demonio huevo" }, "feathered-demon": { "name": "Demonio emplumado" }, "gaping-demon": { "name": "Demonio boquiabierto" }, "gaunt-demon": { "name": "Demonio flaco" }, "grinning-demon": { "name": "Demonio sonriente" },
+    "hollow-belly-demon": { "name": "Demonio de panza hueca" }, "hooded-demon": { "name": "Demonio encapuchado" }, "horned-demon": { "name": "Demonio cornudo" }, "long-nosed-demon": { "name": "Demonio narigón" }, "maned-demon": { "name": "Demonio de melena" },
+    "mouth-demon": { "name": "La boca que camina" }, "one-horned-demon": { "name": "Demonio de un cuerno" }, "russet-demon": { "name": "Demonio rojizo" }, "serpent-eared-demon": { "name": "Demonio de orejas de serpiente" }, "shaggy-demon": { "name": "Demonio peludo" },
+    "snouted-demon": { "name": "Demonio hocicudo" }, "stump-horned-demon": { "name": "Demonio de cuernos mochos" }, "tongue-demon": { "name": "Demonio de lengua" }, "trumpet-fish-demon": { "name": "Demonio de hocico de trompeta" }, "weary-winged-demon": { "name": "Demonio alado cansado" },
+    "web-footed-demon": { "name": "Demonio de patas palmeadas" }, "whiskered-mouth-demon": { "name": "Boca con bigotes" }, "winged-demon": { "name": "Demonio alado" }, "yellow-demon": { "name": "Demonio de siete cabezas" }
+  },
+  "situations": {
+    "threatDetected": "Al ver a un enemigo", "speakerNoticed.killedEnemy": "Al matar a un enemigo", "playerNoticed.lastEnemyDown": "Cuando cae el último", "playerNoticed.packCircling": "Cuando los rodean",
+    "playerNoticed.aimedHead": "Al apuntar a la cabeza", "playerNoticed.aimedLegs": "Al apuntar a las piernas", "playerNoticed.aimedTorso": "Al apuntar al torso", "playerNoticed.shieldHesitated": "Si dudás con el escudo arriba", "speakerNoticed.targetStolen": "Si le sacás el enemigo",
+    "speakerNoticed.tooManyRats": "Al encontrar muchas ratas", "speakerNoticed.stranger": "Cuando pasa el jugador", "speakerNoticed.smallTalk": "Cuando dos vecinos se cruzan", "speakerNoticed.banterCold": "De marcha, sobre el frío", "speakerNoticed.banterPay": "De marcha, sobre la paga", "speakerNoticed.banterFog": "De marcha, sobre la niebla", "speakerNoticed.banterMarch": "De marcha, sobre el camino",
+    "speakerNoticed.enemyHeard": "Al oír a un enemigo", "playerNoticed.alertNoVisibility": "Cuando no se ve nada", "playerNoticed.squadScattered": "Cuando el grupo se separa", "speakerNoticed.corpseInspected": "Al pisar un cuerpo", "playerNoticed.safeZoneEntered": "Al llegar a un lugar seguro",
+    "speakerNoticed.heavyBleeding": "Herido, si sangra mucho", "speakerNoticed.brokenLeg": "Con una pierna rota", "speakerNoticed.brokenArm": "Con un brazo roto", "speakerNoticed.brokenHead": "Con un golpe en la cabeza", "speakerNoticed.limbRefused": "Si no puede usar una parte del cuerpo",
+    "speakerNoticed.recruitAsked": "Al reclutar: la pregunta", "speakerNoticed.recruitAnswered": "Al reclutar: acepta", "speakerNoticed.recruitInterrupted": "Al reclutar: se interrumpe", "speakerNoticed.recruitRefusedFull": "Al reclutar: el grupo está completo", "speakerNoticed.recruitRefusedHurt": "Al reclutar: está herido", "speakerNoticed.recruitRefusedResting": "Al reclutar: descansa",
+    "speakerNoticed.stayedInCamp": "Al quedarse en el campamento", "speakerNoticed.prayed": "Al terminar de rezar", "speakerNoticed.raidStarted": "Cuando atacan el campamento",
+    "speakerNoticed.beside.sits": "Sentados juntos", "speakerNoticed.beside.warmsUp": "Junto al fuego", "speakerNoticed.beside.talks": "Junto al pozo", "speakerNoticed.alone.talks": "Hablando sola", "speakerNoticed.beside.tends": "Curando a alguien", "speakerNoticed.beside.suffers": "Junto al herido", "speakerNoticed.alone.suffers": "El herido, solo", "speakerNoticed.alone.tends": "Preparando vendas",
+    "speakerNoticed.alone.raves": "Delirando", "speakerNoticed.alone.sits": "Sentado solo", "speakerNoticed.alone.sleeps": "Dormido", "speakerNoticed.alone.despairs": "Desesperado, solo", "speakerNoticed.alone.strolls": "Paseando", "speakerNoticed.alone.throws": "Jugando con el perro", "speakerNoticed.beside.throws": "Jugando, con alguien cerca", "speakerNoticed.alone.prays": "Rezando", "speakerNoticed.alone.weeps": "Llorando", "speakerNoticed.beside.weeps": "Llorando, con alguien al lado",
+    "speakerNoticed.alone.takesLoad": "Al levantar un cajón", "speakerNoticed.alone.leavesLoad": "Al dejar un cajón", "speakerNoticed.alone.warmsUp": "Solo junto al fuego", "speakerNoticed.guardDuty": "De guardia en el puente", "speakerNoticed.bridgeFalls": "Cuando baja el puente", "speakerNoticed.bridgeRises": "Cuando sube el puente", "speakerNoticed.bridgeLands": "Cuando el puente toca tierra",
+    "speakerNoticed.sulfurEntered": "Al entrar al lago de azufre", "speakerNoticed.sulfurWaded": "Caminando por el lago de azufre", "speakerNoticed.sulfurSwum": "Nadando en el lago de azufre", "speakerNoticed.sulfurLeft": "Al salir del lago de azufre"
+  }
+}
